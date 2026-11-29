@@ -1,0 +1,1635 @@
+2026-11-29 07:51:45
+20261129 084029.470 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261129 084029.472 INFO             PET0 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20261129 084029.472 INFO             PET0 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20261129 084029.472 INFO             PET0 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20261129 084029.472 INFO             PET0 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20261129 084029.472 INFO             PET0 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261129 084029.472 INFO             PET0 Running with ESMF Version   : v9.0.0b20
+20261129 084029.472 INFO             PET0 ESMF library build date/time: "Nov 29 2026" "07:50:11"
+20261129 084029.472 INFO             PET0 ESMF library build location : /usr/local/esmf/esmf-testing/gfortran_14.2.0_mpich_g_develop/esmf
+20261129 084029.472 INFO             PET0 ESMF_COMM                   : mpich
+20261129 084029.472 INFO             PET0 ESMF_MOAB                   : enabled
+20261129 084029.472 INFO             PET0 ESMF_LAPACK                 : enabled
+20261129 084029.472 INFO             PET0 ESMF_NETCDF                 : enabled
+20261129 084029.472 INFO             PET0 ESMF_PNETCDF                : disabled
+20261129 084029.472 INFO             PET0 ESMF_PIO                    : enabled
+20261129 084029.472 INFO             PET0 ESMF_YAMLCPP                : enabled
+20261129 084029.477 INFO             PET0 =============================================
+20261129 084029.477 INFO             PET0 ESMX (Earth System Model eXecutable) STARTING
+20261129 084029.477 INFO             PET0 =============================================
+20261129 084029.526 DEBUG            PET0 Generic SetVM() is executing for: ESMX_Driver
+20261129 084029.530 DEBUG            PET0 Generic SetVM() found no NUOPC Hint for: ESMX_Driver
+20261129 084029.530 DEBUG            PET0 Generic SetVM() therefore is NOT calling ESMF_GridCompSetVMMaxPEs() for: ESMX_Driver
+20261129 084029.551 INFO             PET0 ESMX_Driver: InitializeGeneric intro.
+20261129 084029.551 INFO             PET0   >>>ESMX_Driver: entered Initialize (phase=<none>) without valid internal Clock.
+20261129 084029.551 INFO             PET0   ESMX_Driver: InitializeP0 intro.
+20261129 084029.551 INFO             PET0     >>>ESMX_Driver: entered Initialize (phase=<none>) without valid internal Clock.
+20261129 084029.551 INFO             PET0     <<<ESMX_Driver: leaving Initialize (phase=<none>) without valid internal Clock.
+20261129 084029.551 INFO             PET0   ESMX_Driver: InitializeP0 extro.
+20261129 084029.551 INFO             PET0   ESMX_Driver: InitializeIPDv02p1 intro.
+20261129 084029.551 INFO             PET0     >>>ESMX_Driver: entered Initialize (phase=<none>) without valid internal Clock.
+20261129 084029.567 INFO             PET0     ESMX_Driver - Creating model component ATM with petList of size 4 :
+20261129 084029.567 INFO             PET0           3      2      1      0
+20261129 084029.567 DEBUG            PET0     Generic SetVM() is executing for: ATM
+20261129 084029.567 DEBUG            PET0     Generic SetVM() is calling ESMF_GridCompSetVMMaxPEs() for: ATM with:
+20261129 084029.567 DEBUG            PET0      -             MaxCount =          4
+20261129 084029.567 DEBUG            PET0      -       OpenMpHandling =
+20261129 084029.567 DEBUG            PET0      -     OpenMpNumThreads =         -1
+20261129 084029.567 DEBUG            PET0      -   ForceChildPthreads =          F
+20261129 084029.567 DEBUG            PET0      -  PthreadMinStackSize =         -1
+20261129 084029.568 DEBUG            PET0     vmkt_create()#229 Pthread: service=1 (0: actual PET, 1: service thread) - PTHREAD_STACK_MIN: 16384 bytes stack_size: 4194304 bytes
+20261129 084029.568 DEBUG            PET0     vmkt_create()#229 Pthread: service=1 (0: actual PET, 1: service thread) - PTHREAD_STACK_MIN: 16384 bytes stack_size: 4194304 bytes
+20261129 084029.604 INFO             PET0     ESMX_Driver - Creating model component OCN with petList of size 3 :
+20261129 084029.604 INFO             PET0           0      1      3
+20261129 084029.604 DEBUG            PET0     Generic SetVM() is executing for: OCN
+20261129 084029.618 INFO             PET0     OCN: InitializeP0 intro.
+20261129 084029.619 INFO             PET0       >>>OCN: entered Initialize (phase=<none>) without valid internal Clock.
+20261129 084029.620 INFO             PET0       <<<OCN: leaving Initialize (phase=<none>) without valid internal Clock.
+20261129 084029.620 INFO             PET0     OCN: InitializeP0 extro.
+20261129 084029.625 INFO             PET0     ESMX_Driver - Creating connector component ATM-TO-OCN with petList of size 4 :
+20261129 084029.625 INFO             PET0           3      2      1      0
+20261129 084029.637 INFO             PET0     ESMX_Driver - Setting Verbosity on created component to: low
+20261129 084029.637 INFO             PET0     ESMX_Driver - Setting Profiling on created component to:          0
+20261129 084029.638 INFO             PET0     ESMX_Driver - Creating connector component OCN-TO-ATM with petList of size 4 :
+20261129 084029.638 INFO             PET0           0      1      3      2
+20261129 084029.647 INFO             PET0     ESMX_Driver - Setting Verbosity on created component to: low
+20261129 084029.647 INFO             PET0     ESMX_Driver - Setting Profiling on created component to:          0
+20261129 084029.648 INFO             PET0     ESMX_Driver: IInitAdvertise intro.
+20261129 084029.648 INFO             PET0       >>>ESMX_Driver: entered Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084029.648 INFO             PET0       <<<ESMX_Driver: leaving Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084029.648 INFO             PET0     ESMX_Driver: IInitAdvertise extro.
+20261129 084029.661 INFO             PET0     OCN: InitializeIPDvXp01 intro.
+20261129 084029.661 INFO             PET0       >>>OCN: entered Initialize (phase=IPDvXp01) without valid internal Clock.
+20261129 084029.668 INFO             PET0       <<<OCN: leaving Initialize (phase=IPDvXp01) without valid internal Clock.
+20261129 084029.668 INFO             PET0     OCN: InitializeIPDvXp01 extro.
+20261129 084029.678 INFO             PET0     ATM-TO-OCN: InitializeIPDv05p1 intro.
+20261129 084029.702 INFO             PET0     ATM-TO-OCN: InitializeIPDv05p1 extro.
+20261129 084029.702 INFO             PET0     OCN-TO-ATM: InitializeIPDv05p1 intro.
+20261129 084029.728 INFO             PET0     OCN-TO-ATM: InitializeIPDv05p1 extro.
+20261129 084029.728 INFO             PET0     ESMX_Driver: IInitAdvertiseFinish intro.
+20261129 084029.728 INFO             PET0       >>>ESMX_Driver: entered Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084029.728 INFO             PET0       <<<ESMX_Driver: leaving Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084029.728 INFO             PET0     ESMX_Driver: IInitAdvertiseFinish extro.
+20261129 084029.729 INFO             PET0     ATM-TO-OCN: InitializeIPDv05p2a intro.
+20261129 084029.764 INFO             PET0     ATM-TO-OCN: InitializeIPDv05p2a extro.
+20261129 084029.764 INFO             PET0     OCN-TO-ATM: InitializeIPDv05p2a intro.
+20261129 084029.790 INFO             PET0     OCN-TO-ATM: InitializeIPDv05p2a extro.
+20261129 084029.790 INFO             PET0     ATM-TO-OCN: InitializeIPDv05p2b intro.
+20261129 084029.811 INFO             PET0     ATM-TO-OCN: InitializeIPDv05p2b extro.
+20261129 084029.811 INFO             PET0     OCN-TO-ATM: InitializeIPDv05p2b intro.
+20261129 084029.833 INFO             PET0     OCN-TO-ATM: InitializeIPDv05p2b extro.
+20261129 084029.834 INFO             PET0     ESMX_Driver: IInitModifyCplLists intro.
+20261129 084029.834 INFO             PET0       >>>ESMX_Driver: entered Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084029.835 INFO             PET0       <<<ESMX_Driver: leaving Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084029.835 INFO             PET0     ESMX_Driver: IInitModifyCplLists extro.
+20261129 084029.835 INFO             PET0     ATM-TO-OCN: InitializeIPDv05p3 intro.
+20261129 084029.865 INFO             PET0     ATM-TO-OCN: InitializeIPDv05p3 extro.
+20261129 084029.865 INFO             PET0     OCN-TO-ATM: InitializeIPDv05p3 intro.
+20261129 084029.882 INFO             PET0     OCN-TO-ATM: InitializeIPDv05p3 extro.
+20261129 084029.882 INFO             PET0     <<<ESMX_Driver: leaving Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084029.882 INFO             PET0   ESMX_Driver: InitializeIPDv02p1 extro.
+20261129 084029.882 INFO             PET0   ESMX_Driver: InitializeIPDv02p3 intro.
+20261129 084029.882 INFO             PET0     >>>ESMX_Driver: entered Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084029.883 INFO             PET0     ESMX_Driver: IInitCheck intro.
+20261129 084029.883 INFO             PET0       >>>ESMX_Driver: entered Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084029.883 INFO             PET0       <<<ESMX_Driver: leaving Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084029.883 INFO             PET0     ESMX_Driver: IInitCheck extro.
+20261129 084029.890 INFO             PET0     OCN: InitializeIPDvXp04 intro.
+20261129 084029.891 INFO             PET0       >>>OCN: entered Initialize (phase=IPDvXp04) without valid internal Clock.
+20261129 084029.964 INFO             PET0       <<<OCN: leaving Initialize (phase=IPDvXp04) without valid internal Clock.
+20261129 084029.964 INFO             PET0     OCN: InitializeIPDvXp04 extro.
+20261129 084029.974 INFO             PET0     ATM-TO-OCN: InitializeIPDv05p4 intro.
+20261129 084030.002 INFO             PET0     ATM-TO-OCN: InitializeIPDv05p4 extro.
+20261129 084030.002 INFO             PET0     OCN-TO-ATM: InitializeIPDv05p4 intro.
+20261129 084030.027 INFO             PET0     OCN-TO-ATM: InitializeIPDv05p4 extro.
+20261129 084030.027 INFO             PET0     ATM-TO-OCN: InitializeIPDv05p5 intro.
+20261129 084030.069 INFO             PET0     ATM-TO-OCN: InitializeIPDv05p5 extro.
+20261129 084030.069 INFO             PET0     OCN-TO-ATM: InitializeIPDv05p5 intro.
+20261129 084030.097 INFO             PET0     OCN-TO-ATM: InitializeIPDv05p5 extro.
+20261129 084030.098 INFO             PET0     ESMX_Driver: IInitRealize intro.
+20261129 084030.098 INFO             PET0       >>>ESMX_Driver: entered Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084030.098 INFO             PET0       <<<ESMX_Driver: leaving Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084030.098 INFO             PET0     ESMX_Driver: IInitRealize extro.
+20261129 084030.099 INFO             PET0     ATM-TO-OCN: InitializeIPDv05p6a intro.
+20261129 084030.145 INFO             PET0     ATM-TO-OCN: InitializeIPDv05p6a extro.
+20261129 084030.146 INFO             PET0     OCN-TO-ATM: InitializeIPDv05p6a intro.
+20261129 084030.166 INFO             PET0     OCN-TO-ATM: InitializeIPDv05p6a extro.
+20261129 084030.166 INFO             PET0     ATM-TO-OCN: InitializeIPDv05p6b intro.
+20261129 084030.825 INFO             PET0     ATM-TO-OCN: InitializeIPDv05p6b extro.
+20261129 084030.825 INFO             PET0     OCN-TO-ATM: InitializeIPDv05p6b intro.
+20261129 084031.413 INFO             PET0     OCN-TO-ATM: InitializeIPDv05p6b extro.
+20261129 084031.415 INFO             PET0     OCN: InitializeIPDvXp07 intro.
+20261129 084031.416 INFO             PET0       >>>OCN: entered Initialize (phase=IPDvXp07) without valid internal Clock.
+20261129 084031.416 INFO             PET0       <<<OCN: leaving Initialize (phase=IPDvXp07) with current time: 2012 10 24 18  0  0   0
+20261129 084031.416 INFO             PET0     OCN: InitializeIPDvXp07 extro.
+20261129 084031.416 INFO             PET0     <<<ESMX_Driver: leaving Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084031.416 INFO             PET0   ESMX_Driver: InitializeIPDv02p3 extro.
+20261129 084031.416 INFO             PET0   ESMX_Driver: InitializeIPDv02p5 intro.
+20261129 084031.416 INFO             PET0     >>>ESMX_Driver: entered Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084031.416 INFO             PET0     ESMX_Driver: InitializeIPDv02p5Data intro.
+20261129 084031.417 INFO             PET0       >>>ESMX_Driver: entered Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084031.417 INFO             PET0       ESMX_Driver: InternalInitializeComplete intro.
+20261129 084031.417 INFO             PET0         >>>ESMX_Driver: entered Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084031.417 INFO             PET0         <<<ESMX_Driver: leaving Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084031.417 INFO             PET0       ESMX_Driver: InternalInitializeComplete extro.
+20261129 084031.423 INFO             PET0       OCN: InitializeIPDv01p5 intro.
+20261129 084031.423 INFO             PET0         >>>OCN: entered Initialize (phase=IPDvXp08) with current time: 2012 10 24 18  0  0   0
+20261129 084031.423 INFO             PET0         <<<OCN: leaving Initialize (phase=IPDvXp08) with current time: 2012 10 24 18  0  0   0
+20261129 084031.423 INFO             PET0       OCN: InitializeIPDv01p5 extro.
+20261129 084031.426 INFO             PET0       ESMX_Driver: loopDataDependentInitialize intro.
+20261129 084031.426 INFO             PET0         >>>ESMX_Driver: entered Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084031.427 INFO             PET0         OCN-TO-ATM: Run intro.
+20261129 084031.427 INFO             PET0           >>>OCN-TO-ATM entered Run (phase=RunPhase1)
+20261129 084031.427 INFO             PET0           <<<OCN-TO-ATM leaving Run (phase=RunPhase1)
+20261129 084031.427 INFO             PET0         OCN-TO-ATM: Run extro.
+20261129 084031.437 INFO             PET0         <<<ESMX_Driver: leaving Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084031.437 INFO             PET0       ESMX_Driver: loopDataDependentInitialize extro.
+20261129 084031.437 INFO             PET0       <<<ESMX_Driver: leaving Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084031.437 INFO             PET0     ESMX_Driver: InitializeIPDv02p5Data extro.
+20261129 084031.437 INFO             PET0     <<<ESMX_Driver: leaving Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084031.437 INFO             PET0   ESMX_Driver: InitializeIPDv02p5 extro.
+20261129 084031.437 INFO             PET0   <<<ESMX_Driver: leaving Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084031.438 INFO             PET0 ESMX_Driver: InitializeGeneric extro.
+20261129 084031.438 INFO             PET0 ESMX_Driver: Run intro.
+20261129 084031.438 INFO             PET0   >>>ESMX_Driver: entered Run (phase=RunPhase1) with current time: 2012 10 24 18  0  0   0
+20261129 084031.439 INFO             PET0   ATM-TO-OCN: Run intro.
+20261129 084031.439 INFO             PET0     >>>ATM-TO-OCN entered Run (phase=RunPhase1)
+20261129 084031.440 INFO             PET0     <<<ATM-TO-OCN leaving Run (phase=RunPhase1)
+20261129 084031.440 INFO             PET0   ATM-TO-OCN: Run extro.
+20261129 084031.440 INFO             PET0   OCN-TO-ATM: Run intro.
+20261129 084031.440 INFO             PET0     >>>OCN-TO-ATM entered Run (phase=RunPhase1)
+20261129 084031.440 INFO             PET0     <<<OCN-TO-ATM leaving Run (phase=RunPhase1)
+20261129 084031.440 INFO             PET0   OCN-TO-ATM: Run extro.
+20261129 084031.445 INFO             PET0   OCN: Run intro.
+20261129 084031.445 INFO             PET0     >>>OCN: entered Run (phase=RunPhase1) with current time: 2012 10 24 18  0  0   0
+20261129 084031.445 INFO             PET0     LUMO Advance(): --- VMK::log() start -------------------------------------
+20261129 084031.445 INFO             PET0     LUMO Advance(): vm located at: 0xbc516c700
+20261129 084031.445 INFO             PET0     LUMO Advance(): mpionly=1 threadsflag=0
+20261129 084031.445 INFO             PET0     LUMO Advance(): ssiCount=1 localSsi=0
+20261129 084031.445 INFO             PET0     LUMO Advance(): devCount=0 ssiLocalDevCount=0
+20261129 084031.446 INFO             PET0     LUMO Advance(): petCount=3 ssiLocalPetCount=3
+20261129 084031.446 INFO             PET0     LUMO Advance(): localPet=0 mypthid=0x1fb24e180 ssiLocalPet=0 currentSsiPe=-1
+20261129 084031.446 INFO             PET0     LUMO Advance(): Current system level OMP_NUM_THREADS setting for local PET: 1
+20261129 084031.446 INFO             PET0     LUMO Advance(): Current system level OMP_NUM_PROCS setting for local PET: 8
+20261129 084031.446 INFO             PET0     LUMO Advance(): ESMF level logical PET->PE association (but consider system level affinity pinning!):
+20261129 084031.446 INFO             PET0     LUMO Advance(): PET=0 lpid=0 tid=0 pid=0 peCount=1 accCount=0
+20261129 084031.446 INFO             PET0     LUMO Advance():  PE=0 SSI=0 SSIPE=0
+20261129 084031.446 INFO             PET0     LUMO Advance(): PET=1 lpid=1 tid=0 pid=1 peCount=1 accCount=0
+20261129 084031.446 INFO             PET0     LUMO Advance():  PE=1 SSI=0 SSIPE=1
+20261129 084031.446 INFO             PET0     LUMO Advance(): PET=2 lpid=2 tid=0 pid=3 peCount=1 accCount=0
+20261129 084031.446 INFO             PET0     LUMO Advance():  PE=3 SSI=0 SSIPE=3
+20261129 084031.446 INFO             PET0     LUMO Advance(): --- VMK::log() end ---------------------------------------
+20261129 084031.447 INFO             PET0     LUMO: localPet=   0   thread_num=   0   currentSsiPe=  -1   num_threads=   1   max_threads=   1   num_procs=   8
+20261129 084031.447 INFO             PET0     ------>Advancing LUMO from: 2012 10 24 18  0  0   0
+20261129 084031.447 INFO             PET0     ---------------------> to: 2012 10 24 18  5  0   0
+20261129 084031.447 INFO             PET0     LUMO Advance(): --- VMK::log() start -------------------------------------
+20261129 084031.447 INFO             PET0     LUMO Advance(): vm located at: 0xbc516c700
+20261129 084031.447 INFO             PET0     LUMO Advance(): mpionly=1 threadsflag=0
+20261129 084031.447 INFO             PET0     LUMO Advance(): ssiCount=1 localSsi=0
+20261129 084031.447 INFO             PET0     LUMO Advance(): devCount=0 ssiLocalDevCount=0
+20261129 084031.447 INFO             PET0     LUMO Advance(): petCount=3 ssiLocalPetCount=3
+20261129 084031.447 INFO             PET0     LUMO Advance(): localPet=0 mypthid=0x1fb24e180 ssiLocalPet=0 currentSsiPe=-1
+20261129 084031.447 INFO             PET0     LUMO Advance(): Current system level OMP_NUM_THREADS setting for local PET: 1
+20261129 084031.447 INFO             PET0     LUMO Advance(): Current system level OMP_NUM_PROCS setting for local PET: 8
+20261129 084031.447 INFO             PET0     LUMO Advance(): ESMF level logical PET->PE association (but consider system level affinity pinning!):
+20261129 084031.447 INFO             PET0     LUMO Advance(): PET=0 lpid=0 tid=0 pid=0 peCount=1 accCount=0
+20261129 084031.447 INFO             PET0     LUMO Advance():  PE=0 SSI=0 SSIPE=0
+20261129 084031.447 INFO             PET0     LUMO Advance(): PET=1 lpid=1 tid=0 pid=1 peCount=1 accCount=0
+20261129 084031.447 INFO             PET0     LUMO Advance():  PE=1 SSI=0 SSIPE=1
+20261129 084031.447 INFO             PET0     LUMO Advance(): PET=2 lpid=2 tid=0 pid=3 peCount=1 accCount=0
+20261129 084031.447 INFO             PET0     LUMO Advance():  PE=3 SSI=0 SSIPE=3
+20261129 084031.447 INFO             PET0     LUMO Advance(): --- VMK::log() end ---------------------------------------
+20261129 084031.447 INFO             PET0     LUMO: localPet=   0   thread_num=   0   currentSsiPe=  -1   num_threads=   1   max_threads=   1   num_procs=   8
+20261129 084031.448 INFO             PET0     ------>Advancing LUMO from: 2012 10 24 18  5  0   0
+20261129 084031.448 INFO             PET0     ---------------------> to: 2012 10 24 18 10  0   0
+20261129 084031.448 INFO             PET0     LUMO Advance(): --- VMK::log() start -------------------------------------
+20261129 084031.448 INFO             PET0     LUMO Advance(): vm located at: 0xbc516c700
+20261129 084031.448 INFO             PET0     LUMO Advance(): mpionly=1 threadsflag=0
+20261129 084031.448 INFO             PET0     LUMO Advance(): ssiCount=1 localSsi=0
+20261129 084031.448 INFO             PET0     LUMO Advance(): devCount=0 ssiLocalDevCount=0
+20261129 084031.448 INFO             PET0     LUMO Advance(): petCount=3 ssiLocalPetCount=3
+20261129 084031.448 INFO             PET0     LUMO Advance(): localPet=0 mypthid=0x1fb24e180 ssiLocalPet=0 currentSsiPe=-1
+20261129 084031.448 INFO             PET0     LUMO Advance(): Current system level OMP_NUM_THREADS setting for local PET: 1
+20261129 084031.448 INFO             PET0     LUMO Advance(): Current system level OMP_NUM_PROCS setting for local PET: 8
+20261129 084031.448 INFO             PET0     LUMO Advance(): ESMF level logical PET->PE association (but consider system level affinity pinning!):
+20261129 084031.448 INFO             PET0     LUMO Advance(): PET=0 lpid=0 tid=0 pid=0 peCount=1 accCount=0
+20261129 084031.448 INFO             PET0     LUMO Advance():  PE=0 SSI=0 SSIPE=0
+20261129 084031.448 INFO             PET0     LUMO Advance(): PET=1 lpid=1 tid=0 pid=1 peCount=1 accCount=0
+20261129 084031.448 INFO             PET0     LUMO Advance():  PE=1 SSI=0 SSIPE=1
+20261129 084031.448 INFO             PET0     LUMO Advance(): PET=2 lpid=2 tid=0 pid=3 peCount=1 accCount=0
+20261129 084031.448 INFO             PET0     LUMO Advance():  PE=3 SSI=0 SSIPE=3
+20261129 084031.448 INFO             PET0     LUMO Advance(): --- VMK::log() end ---------------------------------------
+20261129 084031.448 INFO             PET0     LUMO: localPet=   0   thread_num=   0   currentSsiPe=  -1   num_threads=   1   max_threads=   1   num_procs=   8
+20261129 084031.448 INFO             PET0     ------>Advancing LUMO from: 2012 10 24 18 10  0   0
+20261129 084031.448 INFO             PET0     ---------------------> to: 2012 10 24 18 15  0   0
+20261129 084031.448 INFO             PET0     <<<OCN: leaving Run (phase=RunPhase1) with current time: 2012 10 24 18 15  0   0
+20261129 084031.448 INFO             PET0   OCN: Run extro.
+20261129 084031.448 INFO             PET0   ATM-TO-OCN: Run intro.
+20261129 084031.448 INFO             PET0     >>>ATM-TO-OCN entered Run (phase=RunPhase1)
+20261129 084031.456 INFO             PET0     <<<ATM-TO-OCN leaving Run (phase=RunPhase1)
+20261129 084031.456 INFO             PET0   ATM-TO-OCN: Run extro.
+20261129 084031.456 INFO             PET0   OCN-TO-ATM: Run intro.
+20261129 084031.456 INFO             PET0     >>>OCN-TO-ATM entered Run (phase=RunPhase1)
+20261129 084031.456 INFO             PET0     <<<OCN-TO-ATM leaving Run (phase=RunPhase1)
+20261129 084031.456 INFO             PET0   OCN-TO-ATM: Run extro.
+20261129 084031.462 INFO             PET0   OCN: Run intro.
+20261129 084031.462 INFO             PET0     >>>OCN: entered Run (phase=RunPhase1) with current time: 2012 10 24 18 15  0   0
+20261129 084031.462 INFO             PET0     LUMO Advance(): --- VMK::log() start -------------------------------------
+20261129 084031.462 INFO             PET0     LUMO Advance(): vm located at: 0xbc516c700
+20261129 084031.462 INFO             PET0     LUMO Advance(): mpionly=1 threadsflag=0
+20261129 084031.462 INFO             PET0     LUMO Advance(): ssiCount=1 localSsi=0
+20261129 084031.462 INFO             PET0     LUMO Advance(): devCount=0 ssiLocalDevCount=0
+20261129 084031.463 INFO             PET0     LUMO Advance(): petCount=3 ssiLocalPetCount=3
+20261129 084031.463 INFO             PET0     LUMO Advance(): localPet=0 mypthid=0x1fb24e180 ssiLocalPet=0 currentSsiPe=-1
+20261129 084031.463 INFO             PET0     LUMO Advance(): Current system level OMP_NUM_THREADS setting for local PET: 1
+20261129 084031.463 INFO             PET0     LUMO Advance(): Current system level OMP_NUM_PROCS setting for local PET: 8
+20261129 084031.463 INFO             PET0     LUMO Advance(): ESMF level logical PET->PE association (but consider system level affinity pinning!):
+20261129 084031.463 INFO             PET0     LUMO Advance(): PET=0 lpid=0 tid=0 pid=0 peCount=1 accCount=0
+20261129 084031.463 INFO             PET0     LUMO Advance():  PE=0 SSI=0 SSIPE=0
+20261129 084031.463 INFO             PET0     LUMO Advance(): PET=1 lpid=1 tid=0 pid=1 peCount=1 accCount=0
+20261129 084031.463 INFO             PET0     LUMO Advance():  PE=1 SSI=0 SSIPE=1
+20261129 084031.463 INFO             PET0     LUMO Advance(): PET=2 lpid=2 tid=0 pid=3 peCount=1 accCount=0
+20261129 084031.463 INFO             PET0     LUMO Advance():  PE=3 SSI=0 SSIPE=3
+20261129 084031.463 INFO             PET0     LUMO Advance(): --- VMK::log() end ---------------------------------------
+20261129 084031.463 INFO             PET0     LUMO: localPet=   0   thread_num=   0   currentSsiPe=  -1   num_threads=   1   max_threads=   1   num_procs=   8
+20261129 084031.463 INFO             PET0     ------>Advancing LUMO from: 2012 10 24 18 15  0   0
+20261129 084031.463 INFO             PET0     ---------------------> to: 2012 10 24 18 20  0   0
+20261129 084031.463 INFO             PET0     LUMO Advance(): --- VMK::log() start -------------------------------------
+20261129 084031.463 INFO             PET0     LUMO Advance(): vm located at: 0xbc516c700
+20261129 084031.463 INFO             PET0     LUMO Advance(): mpionly=1 threadsflag=0
+20261129 084031.463 INFO             PET0     LUMO Advance(): ssiCount=1 localSsi=0
+20261129 084031.463 INFO             PET0     LUMO Advance(): devCount=0 ssiLocalDevCount=0
+20261129 084031.463 INFO             PET0     LUMO Advance(): petCount=3 ssiLocalPetCount=3
+20261129 084031.463 INFO             PET0     LUMO Advance(): localPet=0 mypthid=0x1fb24e180 ssiLocalPet=0 currentSsiPe=-1
+20261129 084031.463 INFO             PET0     LUMO Advance(): Current system level OMP_NUM_THREADS setting for local PET: 1
+20261129 084031.463 INFO             PET0     LUMO Advance(): Current system level OMP_NUM_PROCS setting for local PET: 8
+20261129 084031.463 INFO             PET0     LUMO Advance(): ESMF level logical PET->PE association (but consider system level affinity pinning!):
+20261129 084031.463 INFO             PET0     LUMO Advance(): PET=0 lpid=0 tid=0 pid=0 peCount=1 accCount=0
+20261129 084031.463 INFO             PET0     LUMO Advance():  PE=0 SSI=0 SSIPE=0
+20261129 084031.463 INFO             PET0     LUMO Advance(): PET=1 lpid=1 tid=0 pid=1 peCount=1 accCount=0
+20261129 084031.463 INFO             PET0     LUMO Advance():  PE=1 SSI=0 SSIPE=1
+20261129 084031.464 INFO             PET0     LUMO Advance(): PET=2 lpid=2 tid=0 pid=3 peCount=1 accCount=0
+20261129 084031.464 INFO             PET0     LUMO Advance():  PE=3 SSI=0 SSIPE=3
+20261129 084031.464 INFO             PET0     LUMO Advance(): --- VMK::log() end ---------------------------------------
+20261129 084031.464 INFO             PET0     LUMO: localPet=   0   thread_num=   0   currentSsiPe=  -1   num_threads=   1   max_threads=   1   num_procs=   8
+20261129 084031.464 INFO             PET0     ------>Advancing LUMO from: 2012 10 24 18 20  0   0
+20261129 084031.464 INFO             PET0     ---------------------> to: 2012 10 24 18 25  0   0
+20261129 084031.464 INFO             PET0     LUMO Advance(): --- VMK::log() start -------------------------------------
+20261129 084031.464 INFO             PET0     LUMO Advance(): vm located at: 0xbc516c700
+20261129 084031.464 INFO             PET0     LUMO Advance(): mpionly=1 threadsflag=0
+20261129 084031.464 INFO             PET0     LUMO Advance(): ssiCount=1 localSsi=0
+20261129 084031.464 INFO             PET0     LUMO Advance(): devCount=0 ssiLocalDevCount=0
+20261129 084031.464 INFO             PET0     LUMO Advance(): petCount=3 ssiLocalPetCount=3
+20261129 084031.464 INFO             PET0     LUMO Advance(): localPet=0 mypthid=0x1fb24e180 ssiLocalPet=0 currentSsiPe=-1
+20261129 084031.464 INFO             PET0     LUMO Advance(): Current system level OMP_NUM_THREADS setting for local PET: 1
+20261129 084031.464 INFO             PET0     LUMO Advance(): Current system level OMP_NUM_PROCS setting for local PET: 8
+20261129 084031.464 INFO             PET0     LUMO Advance(): ESMF level logical PET->PE association (but consider system level affinity pinning!):
+20261129 084031.464 INFO             PET0     LUMO Advance(): PET=0 lpid=0 tid=0 pid=0 peCount=1 accCount=0
+20261129 084031.464 INFO             PET0     LUMO Advance():  PE=0 SSI=0 SSIPE=0
+20261129 084031.464 INFO             PET0     LUMO Advance(): PET=1 lpid=1 tid=0 pid=1 peCount=1 accCount=0
+20261129 084031.464 INFO             PET0     LUMO Advance():  PE=1 SSI=0 SSIPE=1
+20261129 084031.464 INFO             PET0     LUMO Advance(): PET=2 lpid=2 tid=0 pid=3 peCount=1 accCount=0
+20261129 084031.464 INFO             PET0     LUMO Advance():  PE=3 SSI=0 SSIPE=3
+20261129 084031.464 INFO             PET0     LUMO Advance(): --- VMK::log() end ---------------------------------------
+20261129 084031.464 INFO             PET0     LUMO: localPet=   0   thread_num=   0   currentSsiPe=  -1   num_threads=   1   max_threads=   1   num_procs=   8
+20261129 084031.464 INFO             PET0     ------>Advancing LUMO from: 2012 10 24 18 25  0   0
+20261129 084031.464 INFO             PET0     ---------------------> to: 2012 10 24 18 30  0   0
+20261129 084031.464 INFO             PET0     <<<OCN: leaving Run (phase=RunPhase1) with current time: 2012 10 24 18 30  0   0
+20261129 084031.464 INFO             PET0   OCN: Run extro.
+20261129 084031.465 INFO             PET0   ATM-TO-OCN: Run intro.
+20261129 084031.465 INFO             PET0     >>>ATM-TO-OCN entered Run (phase=RunPhase1)
+20261129 084031.465 INFO             PET0     <<<ATM-TO-OCN leaving Run (phase=RunPhase1)
+20261129 084031.465 INFO             PET0   ATM-TO-OCN: Run extro.
+20261129 084031.465 INFO             PET0   OCN-TO-ATM: Run intro.
+20261129 084031.465 INFO             PET0     >>>OCN-TO-ATM entered Run (phase=RunPhase1)
+20261129 084031.465 INFO             PET0     <<<OCN-TO-ATM leaving Run (phase=RunPhase1)
+20261129 084031.466 INFO             PET0   OCN-TO-ATM: Run extro.
+20261129 084031.473 INFO             PET0   OCN: Run intro.
+20261129 084031.473 INFO             PET0     >>>OCN: entered Run (phase=RunPhase1) with current time: 2012 10 24 18 30  0   0
+20261129 084031.474 INFO             PET0     LUMO Advance(): --- VMK::log() start -------------------------------------
+20261129 084031.474 INFO             PET0     LUMO Advance(): vm located at: 0xbc516c700
+20261129 084031.474 INFO             PET0     LUMO Advance(): mpionly=1 threadsflag=0
+20261129 084031.474 INFO             PET0     LUMO Advance(): ssiCount=1 localSsi=0
+20261129 084031.474 INFO             PET0     LUMO Advance(): devCount=0 ssiLocalDevCount=0
+20261129 084031.474 INFO             PET0     LUMO Advance(): petCount=3 ssiLocalPetCount=3
+20261129 084031.474 INFO             PET0     LUMO Advance(): localPet=0 mypthid=0x1fb24e180 ssiLocalPet=0 currentSsiPe=-1
+20261129 084031.474 INFO             PET0     LUMO Advance(): Current system level OMP_NUM_THREADS setting for local PET: 1
+20261129 084031.474 INFO             PET0     LUMO Advance(): Current system level OMP_NUM_PROCS setting for local PET: 8
+20261129 084031.474 INFO             PET0     LUMO Advance(): ESMF level logical PET->PE association (but consider system level affinity pinning!):
+20261129 084031.474 INFO             PET0     LUMO Advance(): PET=0 lpid=0 tid=0 pid=0 peCount=1 accCount=0
+20261129 084031.474 INFO             PET0     LUMO Advance():  PE=0 SSI=0 SSIPE=0
+20261129 084031.474 INFO             PET0     LUMO Advance(): PET=1 lpid=1 tid=0 pid=1 peCount=1 accCount=0
+20261129 084031.474 INFO             PET0     LUMO Advance():  PE=1 SSI=0 SSIPE=1
+20261129 084031.474 INFO             PET0     LUMO Advance(): PET=2 lpid=2 tid=0 pid=3 peCount=1 accCount=0
+20261129 084031.474 INFO             PET0     LUMO Advance():  PE=3 SSI=0 SSIPE=3
+20261129 084031.474 INFO             PET0     LUMO Advance(): --- VMK::log() end ---------------------------------------
+20261129 084031.474 INFO             PET0     LUMO: localPet=   0   thread_num=   0   currentSsiPe=  -1   num_threads=   1   max_threads=   1   num_procs=   8
+20261129 084031.474 INFO             PET0     ------>Advancing LUMO from: 2012 10 24 18 30  0   0
+20261129 084031.474 INFO             PET0     ---------------------> to: 2012 10 24 18 35  0   0
+20261129 084031.474 INFO             PET0     LUMO Advance(): --- VMK::log() start -------------------------------------
+20261129 084031.474 INFO             PET0     LUMO Advance(): vm located at: 0xbc516c700
+20261129 084031.474 INFO             PET0     LUMO Advance(): mpionly=1 threadsflag=0
+20261129 084031.474 INFO             PET0     LUMO Advance(): ssiCount=1 localSsi=0
+20261129 084031.474 INFO             PET0     LUMO Advance(): devCount=0 ssiLocalDevCount=0
+20261129 084031.474 INFO             PET0     LUMO Advance(): petCount=3 ssiLocalPetCount=3
+20261129 084031.474 INFO             PET0     LUMO Advance(): localPet=0 mypthid=0x1fb24e180 ssiLocalPet=0 currentSsiPe=-1
+20261129 084031.474 INFO             PET0     LUMO Advance(): Current system level OMP_NUM_THREADS setting for local PET: 1
+20261129 084031.474 INFO             PET0     LUMO Advance(): Current system level OMP_NUM_PROCS setting for local PET: 8
+20261129 084031.474 INFO             PET0     LUMO Advance(): ESMF level logical PET->PE association (but consider system level affinity pinning!):
+20261129 084031.474 INFO             PET0     LUMO Advance(): PET=0 lpid=0 tid=0 pid=0 peCount=1 accCount=0
+20261129 084031.474 INFO             PET0     LUMO Advance():  PE=0 SSI=0 SSIPE=0
+20261129 084031.474 INFO             PET0     LUMO Advance(): PET=1 lpid=1 tid=0 pid=1 peCount=1 accCount=0
+20261129 084031.475 INFO             PET0     LUMO Advance():  PE=1 SSI=0 SSIPE=1
+20261129 084031.475 INFO             PET0     LUMO Advance(): PET=2 lpid=2 tid=0 pid=3 peCount=1 accCount=0
+20261129 084031.475 INFO             PET0     LUMO Advance():  PE=3 SSI=0 SSIPE=3
+20261129 084031.475 INFO             PET0     LUMO Advance(): --- VMK::log() end ---------------------------------------
+20261129 084031.475 INFO             PET0     LUMO: localPet=   0   thread_num=   0   currentSsiPe=  -1   num_threads=   1   max_threads=   1   num_procs=   8
+20261129 084031.475 INFO             PET0     ------>Advancing LUMO from: 2012 10 24 18 35  0   0
+20261129 084031.475 INFO             PET0     ---------------------> to: 2012 10 24 18 40  0   0
+20261129 084031.475 INFO             PET0     LUMO Advance(): --- VMK::log() start -------------------------------------
+20261129 084031.475 INFO             PET0     LUMO Advance(): vm located at: 0xbc516c700
+20261129 084031.475 INFO             PET0     LUMO Advance(): mpionly=1 threadsflag=0
+20261129 084031.475 INFO             PET0     LUMO Advance(): ssiCount=1 localSsi=0
+20261129 084031.475 INFO             PET0     LUMO Advance(): devCount=0 ssiLocalDevCount=0
+20261129 084031.475 INFO             PET0     LUMO Advance(): petCount=3 ssiLocalPetCount=3
+20261129 084031.475 INFO             PET0     LUMO Advance(): localPet=0 mypthid=0x1fb24e180 ssiLocalPet=0 currentSsiPe=-1
+20261129 084031.475 INFO             PET0     LUMO Advance(): Current system level OMP_NUM_THREADS setting for local PET: 1
+20261129 084031.475 INFO             PET0     LUMO Advance(): Current system level OMP_NUM_PROCS setting for local PET: 8
+20261129 084031.475 INFO             PET0     LUMO Advance(): ESMF level logical PET->PE association (but consider system level affinity pinning!):
+20261129 084031.475 INFO             PET0     LUMO Advance(): PET=0 lpid=0 tid=0 pid=0 peCount=1 accCount=0
+20261129 084031.475 INFO             PET0     LUMO Advance():  PE=0 SSI=0 SSIPE=0
+20261129 084031.475 INFO             PET0     LUMO Advance(): PET=1 lpid=1 tid=0 pid=1 peCount=1 accCount=0
+20261129 084031.475 INFO             PET0     LUMO Advance():  PE=1 SSI=0 SSIPE=1
+20261129 084031.475 INFO             PET0     LUMO Advance(): PET=2 lpid=2 tid=0 pid=3 peCount=1 accCount=0
+20261129 084031.475 INFO             PET0     LUMO Advance():  PE=3 SSI=0 SSIPE=3
+20261129 084031.475 INFO             PET0     LUMO Advance(): --- VMK::log() end ---------------------------------------
+20261129 084031.475 INFO             PET0     LUMO: localPet=   0   thread_num=   0   currentSsiPe=  -1   num_threads=   1   max_threads=   1   num_procs=   8
+20261129 084031.475 INFO             PET0     ------>Advancing LUMO from: 2012 10 24 18 40  0   0
+20261129 084031.475 INFO             PET0     ---------------------> to: 2012 10 24 18 45  0   0
+20261129 084031.475 INFO             PET0     <<<OCN: leaving Run (phase=RunPhase1) with current time: 2012 10 24 18 45  0   0
+20261129 084031.476 INFO             PET0   OCN: Run extro.
+20261129 084031.476 INFO             PET0   ATM-TO-OCN: Run intro.
+20261129 084031.476 INFO             PET0     >>>ATM-TO-OCN entered Run (phase=RunPhase1)
+20261129 084031.476 INFO             PET0     <<<ATM-TO-OCN leaving Run (phase=RunPhase1)
+20261129 084031.476 INFO             PET0   ATM-TO-OCN: Run extro.
+20261129 084031.476 INFO             PET0   OCN-TO-ATM: Run intro.
+20261129 084031.476 INFO             PET0     >>>OCN-TO-ATM entered Run (phase=RunPhase1)
+20261129 084031.477 INFO             PET0     <<<OCN-TO-ATM leaving Run (phase=RunPhase1)
+20261129 084031.477 INFO             PET0   OCN-TO-ATM: Run extro.
+20261129 084031.480 INFO             PET0   OCN: Run intro.
+20261129 084031.480 INFO             PET0     >>>OCN: entered Run (phase=RunPhase1) with current time: 2012 10 24 18 45  0   0
+20261129 084031.480 INFO             PET0     LUMO Advance(): --- VMK::log() start -------------------------------------
+20261129 084031.480 INFO             PET0     LUMO Advance(): vm located at: 0xbc516c700
+20261129 084031.480 INFO             PET0     LUMO Advance(): mpionly=1 threadsflag=0
+20261129 084031.480 INFO             PET0     LUMO Advance(): ssiCount=1 localSsi=0
+20261129 084031.480 INFO             PET0     LUMO Advance(): devCount=0 ssiLocalDevCount=0
+20261129 084031.481 INFO             PET0     LUMO Advance(): petCount=3 ssiLocalPetCount=3
+20261129 084031.481 INFO             PET0     LUMO Advance(): localPet=0 mypthid=0x1fb24e180 ssiLocalPet=0 currentSsiPe=-1
+20261129 084031.481 INFO             PET0     LUMO Advance(): Current system level OMP_NUM_THREADS setting for local PET: 1
+20261129 084031.481 INFO             PET0     LUMO Advance(): Current system level OMP_NUM_PROCS setting for local PET: 8
+20261129 084031.481 INFO             PET0     LUMO Advance(): ESMF level logical PET->PE association (but consider system level affinity pinning!):
+20261129 084031.481 INFO             PET0     LUMO Advance(): PET=0 lpid=0 tid=0 pid=0 peCount=1 accCount=0
+20261129 084031.481 INFO             PET0     LUMO Advance():  PE=0 SSI=0 SSIPE=0
+20261129 084031.481 INFO             PET0     LUMO Advance(): PET=1 lpid=1 tid=0 pid=1 peCount=1 accCount=0
+20261129 084031.481 INFO             PET0     LUMO Advance():  PE=1 SSI=0 SSIPE=1
+20261129 084031.481 INFO             PET0     LUMO Advance(): PET=2 lpid=2 tid=0 pid=3 peCount=1 accCount=0
+20261129 084031.481 INFO             PET0     LUMO Advance():  PE=3 SSI=0 SSIPE=3
+20261129 084031.481 INFO             PET0     LUMO Advance(): --- VMK::log() end ---------------------------------------
+20261129 084031.481 INFO             PET0     LUMO: localPet=   0   thread_num=   0   currentSsiPe=  -1   num_threads=   1   max_threads=   1   num_procs=   8
+20261129 084031.481 INFO             PET0     ------>Advancing LUMO from: 2012 10 24 18 45  0   0
+20261129 084031.481 INFO             PET0     ---------------------> to: 2012 10 24 18 50  0   0
+20261129 084031.481 INFO             PET0     LUMO Advance(): --- VMK::log() start -------------------------------------
+20261129 084031.481 INFO             PET0     LUMO Advance(): vm located at: 0xbc516c700
+20261129 084031.481 INFO             PET0     LUMO Advance(): mpionly=1 threadsflag=0
+20261129 084031.481 INFO             PET0     LUMO Advance(): ssiCount=1 localSsi=0
+20261129 084031.482 INFO             PET0     LUMO Advance(): devCount=0 ssiLocalDevCount=0
+20261129 084031.482 INFO             PET0     LUMO Advance(): petCount=3 ssiLocalPetCount=3
+20261129 084031.482 INFO             PET0     LUMO Advance(): localPet=0 mypthid=0x1fb24e180 ssiLocalPet=0 currentSsiPe=-1
+20261129 084031.482 INFO             PET0     LUMO Advance(): Current system level OMP_NUM_THREADS setting for local PET: 1
+20261129 084031.482 INFO             PET0     LUMO Advance(): Current system level OMP_NUM_PROCS setting for local PET: 8
+20261129 084031.482 INFO             PET0     LUMO Advance(): ESMF level logical PET->PE association (but consider system level affinity pinning!):
+20261129 084031.482 INFO             PET0     LUMO Advance(): PET=0 lpid=0 tid=0 pid=0 peCount=1 accCount=0
+20261129 084031.482 INFO             PET0     LUMO Advance():  PE=0 SSI=0 SSIPE=0
+20261129 084031.482 INFO             PET0     LUMO Advance(): PET=1 lpid=1 tid=0 pid=1 peCount=1 accCount=0
+20261129 084031.482 INFO             PET0     LUMO Advance():  PE=1 SSI=0 SSIPE=1
+20261129 084031.482 INFO             PET0     LUMO Advance(): PET=2 lpid=2 tid=0 pid=3 peCount=1 accCount=0
+20261129 084031.482 INFO             PET0     LUMO Advance():  PE=3 SSI=0 SSIPE=3
+20261129 084031.482 INFO             PET0     LUMO Advance(): --- VMK::log() end ---------------------------------------
+20261129 084031.482 INFO             PET0     LUMO: localPet=   0   thread_num=   0   currentSsiPe=  -1   num_threads=   1   max_threads=   1   num_procs=   8
+20261129 084031.482 INFO             PET0     ------>Advancing LUMO from: 2012 10 24 18 50  0   0
+20261129 084031.482 INFO             PET0     ---------------------> to: 2012 10 24 18 55  0   0
+20261129 084031.482 INFO             PET0     LUMO Advance(): --- VMK::log() start -------------------------------------
+20261129 084031.482 INFO             PET0     LUMO Advance(): vm located at: 0xbc516c700
+20261129 084031.482 INFO             PET0     LUMO Advance(): mpionly=1 threadsflag=0
+20261129 084031.482 INFO             PET0     LUMO Advance(): ssiCount=1 localSsi=0
+20261129 084031.482 INFO             PET0     LUMO Advance(): devCount=0 ssiLocalDevCount=0
+20261129 084031.482 INFO             PET0     LUMO Advance(): petCount=3 ssiLocalPetCount=3
+20261129 084031.482 INFO             PET0     LUMO Advance(): localPet=0 mypthid=0x1fb24e180 ssiLocalPet=0 currentSsiPe=-1
+20261129 084031.482 INFO             PET0     LUMO Advance(): Current system level OMP_NUM_THREADS setting for local PET: 1
+20261129 084031.482 INFO             PET0     LUMO Advance(): Current system level OMP_NUM_PROCS setting for local PET: 8
+20261129 084031.482 INFO             PET0     LUMO Advance(): ESMF level logical PET->PE association (but consider system level affinity pinning!):
+20261129 084031.482 INFO             PET0     LUMO Advance(): PET=0 lpid=0 tid=0 pid=0 peCount=1 accCount=0
+20261129 084031.482 INFO             PET0     LUMO Advance():  PE=0 SSI=0 SSIPE=0
+20261129 084031.482 INFO             PET0     LUMO Advance(): PET=1 lpid=1 tid=0 pid=1 peCount=1 accCount=0
+20261129 084031.482 INFO             PET0     LUMO Advance():  PE=1 SSI=0 SSIPE=1
+20261129 084031.482 INFO             PET0     LUMO Advance(): PET=2 lpid=2 tid=0 pid=3 peCount=1 accCount=0
+20261129 084031.482 INFO             PET0     LUMO Advance():  PE=3 SSI=0 SSIPE=3
+20261129 084031.482 INFO             PET0     LUMO Advance(): --- VMK::log() end ---------------------------------------
+20261129 084031.482 INFO             PET0     LUMO: localPet=   0   thread_num=   0   currentSsiPe=  -1   num_threads=   1   max_threads=   1   num_procs=   8
+20261129 084031.482 INFO             PET0     ------>Advancing LUMO from: 2012 10 24 18 55  0   0
+20261129 084031.482 INFO             PET0     ---------------------> to: 2012 10 24 19  0  0   0
+20261129 084031.482 INFO             PET0     <<<OCN: leaving Run (phase=RunPhase1) with current time: 2012 10 24 19  0  0   0
+20261129 084031.483 INFO             PET0   OCN: Run extro.
+20261129 084031.483 INFO             PET0   <<<ESMX_Driver: leaving Run (phase=RunPhase1) with current time: 2012 10 24 19  0  0   0
+20261129 084031.483 INFO             PET0 ESMX_Driver: Run extro.
+20261129 084031.483 INFO             PET0 ESMX_Driver: Finalize intro.
+20261129 084031.483 INFO             PET0   >>>ESMX_Driver: entered Finalize (phase=FinalizePhase1) with current time: 2012 10 24 19  0  0   0
+20261129 084031.483 INFO             PET0   Calling Finalize phase 1 for connectorComp: ATM-TO-OCN
+20261129 084031.483 INFO             PET0   ATM-TO-OCN: Finalize intro.
+20261129 084031.483 INFO             PET0   ATM-TO-OCN: Finalize extro.
+20261129 084031.483 INFO             PET0   Calling Finalize phase 1 for connectorComp: OCN-TO-ATM
+20261129 084031.483 INFO             PET0   OCN-TO-ATM: Finalize intro.
+20261129 084031.483 INFO             PET0   OCN-TO-ATM: Finalize extro.
+20261129 084031.483 INFO             PET0   Calling Finalize phase 1 for modelComp: ATM
+20261129 084031.491 INFO             PET0   Calling Finalize phase 1 for modelComp: OCN
+20261129 084031.492 INFO             PET0   OCN: Finalize intro.
+20261129 084031.492 INFO             PET0     >>>OCN: entered Finalize (phase=FinalizePhase1) with current time: 2012 10 24 19  0  0   0
+20261129 084031.492 INFO             PET0     <<<OCN: leaving Finalize (phase=FinalizePhase1) with current time: 2012 10 24 19  0  0   0
+20261129 084031.492 INFO             PET0   OCN: Finalize extro.
+20261129 084031.492 INFO             PET0   Delete modelComp: ATM
+20261129 084031.492 INFO             PET0   Delete modelComp: OCN
+20261129 084031.492 INFO             PET0   Delete connectorComp: ATM-TO-OCN
+20261129 084031.492 INFO             PET0   Delete connectorComp: OCN-TO-ATM
+20261129 084031.493 INFO             PET0   <<<ESMX_Driver: leaving Finalize (phase=FinalizePhase1) with current time: 2012 10 24 19  0  0   0
+20261129 084031.493 INFO             PET0 ESMX_Driver: Finalize extro.
+20261129 084031.493 INFO             PET0 =============================================
+20261129 084031.493 INFO             PET0 ESMX (Earth System Model eXecutable) FINISHED
+20261129 084031.493 INFO             PET0 =============================================
+20261129 084031.493 INFO             PET0  Finalizing ESMF
+20261129 084029.463 INFO             PET1 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261129 084029.464 INFO             PET1 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20261129 084029.464 INFO             PET1 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20261129 084029.464 INFO             PET1 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20261129 084029.464 INFO             PET1 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20261129 084029.464 INFO             PET1 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261129 084029.464 INFO             PET1 Running with ESMF Version   : v9.0.0b20
+20261129 084029.464 INFO             PET1 ESMF library build date/time: "Nov 29 2026" "07:50:11"
+20261129 084029.464 INFO             PET1 ESMF library build location : /usr/local/esmf/esmf-testing/gfortran_14.2.0_mpich_g_develop/esmf
+20261129 084029.464 INFO             PET1 ESMF_COMM                   : mpich
+20261129 084029.464 INFO             PET1 ESMF_MOAB                   : enabled
+20261129 084029.464 INFO             PET1 ESMF_LAPACK                 : enabled
+20261129 084029.464 INFO             PET1 ESMF_NETCDF                 : enabled
+20261129 084029.464 INFO             PET1 ESMF_PNETCDF                : disabled
+20261129 084029.464 INFO             PET1 ESMF_PIO                    : enabled
+20261129 084029.464 INFO             PET1 ESMF_YAMLCPP                : enabled
+20261129 084029.476 INFO             PET1 =============================================
+20261129 084029.476 INFO             PET1 ESMX (Earth System Model eXecutable) STARTING
+20261129 084029.476 INFO             PET1 =============================================
+20261129 084029.523 DEBUG            PET1 Generic SetVM() is executing for: ESMX_Driver
+20261129 084029.526 DEBUG            PET1 Generic SetVM() found no NUOPC Hint for: ESMX_Driver
+20261129 084029.526 DEBUG            PET1 Generic SetVM() therefore is NOT calling ESMF_GridCompSetVMMaxPEs() for: ESMX_Driver
+20261129 084029.548 INFO             PET1 ESMX_Driver: InitializeGeneric intro.
+20261129 084029.548 INFO             PET1   >>>ESMX_Driver: entered Initialize (phase=<none>) without valid internal Clock.
+20261129 084029.548 INFO             PET1   ESMX_Driver: InitializeP0 intro.
+20261129 084029.548 INFO             PET1     >>>ESMX_Driver: entered Initialize (phase=<none>) without valid internal Clock.
+20261129 084029.548 INFO             PET1     <<<ESMX_Driver: leaving Initialize (phase=<none>) without valid internal Clock.
+20261129 084029.548 INFO             PET1   ESMX_Driver: InitializeP0 extro.
+20261129 084029.548 INFO             PET1   ESMX_Driver: InitializeIPDv02p1 intro.
+20261129 084029.548 INFO             PET1     >>>ESMX_Driver: entered Initialize (phase=<none>) without valid internal Clock.
+20261129 084029.567 INFO             PET1     ESMX_Driver - Creating model component ATM with petList of size 4 :
+20261129 084029.567 INFO             PET1           3      2      1      0
+20261129 084029.571 DEBUG            PET1     Generic SetVM() is executing for: ATM
+20261129 084029.571 DEBUG            PET1     Generic SetVM() is calling ESMF_GridCompSetVMMaxPEs() for: ATM with:
+20261129 084029.571 DEBUG            PET1      -             MaxCount =          4
+20261129 084029.571 DEBUG            PET1      -       OpenMpHandling =
+20261129 084029.571 DEBUG            PET1      -     OpenMpNumThreads =         -1
+20261129 084029.571 DEBUG            PET1      -   ForceChildPthreads =          F
+20261129 084029.571 DEBUG            PET1      -  PthreadMinStackSize =         -1
+20261129 084029.572 DEBUG            PET1     vmkt_create()#229 Pthread: service=1 (0: actual PET, 1: service thread) - PTHREAD_STACK_MIN: 16384 bytes stack_size: 4194304 bytes
+20261129 084029.575 DEBUG            PET1     vmkt_create()#229 Pthread: service=1 (0: actual PET, 1: service thread) - PTHREAD_STACK_MIN: 16384 bytes stack_size: 4194304 bytes
+20261129 084029.604 INFO             PET1     ESMX_Driver - Creating model component OCN with petList of size 3 :
+20261129 084029.604 INFO             PET1           0      1      3
+20261129 084029.605 DEBUG            PET1     Generic SetVM() is executing for: OCN
+20261129 084029.618 INFO             PET1     OCN: InitializeP0 intro.
+20261129 084029.618 INFO             PET1       >>>OCN: entered Initialize (phase=<none>) without valid internal Clock.
+20261129 084029.620 INFO             PET1       <<<OCN: leaving Initialize (phase=<none>) without valid internal Clock.
+20261129 084029.620 INFO             PET1     OCN: InitializeP0 extro.
+20261129 084029.624 INFO             PET1     ESMX_Driver - Creating connector component ATM-TO-OCN with petList of size 4 :
+20261129 084029.624 INFO             PET1           3      2      1      0
+20261129 084029.637 INFO             PET1     ESMX_Driver - Setting Verbosity on created component to: low
+20261129 084029.637 INFO             PET1     ESMX_Driver - Setting Profiling on created component to:          0
+20261129 084029.637 INFO             PET1     ESMX_Driver - Creating connector component OCN-TO-ATM with petList of size 4 :
+20261129 084029.637 INFO             PET1           0      1      3      2
+20261129 084029.650 INFO             PET1     ESMX_Driver - Setting Verbosity on created component to: low
+20261129 084029.650 INFO             PET1     ESMX_Driver - Setting Profiling on created component to:          0
+20261129 084029.651 INFO             PET1     ESMX_Driver: IInitAdvertise intro.
+20261129 084029.651 INFO             PET1       >>>ESMX_Driver: entered Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084029.651 INFO             PET1       <<<ESMX_Driver: leaving Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084029.651 INFO             PET1     ESMX_Driver: IInitAdvertise extro.
+20261129 084029.661 INFO             PET1     OCN: InitializeIPDvXp01 intro.
+20261129 084029.661 INFO             PET1       >>>OCN: entered Initialize (phase=IPDvXp01) without valid internal Clock.
+20261129 084029.666 INFO             PET1       <<<OCN: leaving Initialize (phase=IPDvXp01) without valid internal Clock.
+20261129 084029.666 INFO             PET1     OCN: InitializeIPDvXp01 extro.
+20261129 084029.681 INFO             PET1     ATM-TO-OCN: InitializeIPDv05p1 intro.
+20261129 084029.702 INFO             PET1     ATM-TO-OCN: InitializeIPDv05p1 extro.
+20261129 084029.702 INFO             PET1     OCN-TO-ATM: InitializeIPDv05p1 intro.
+20261129 084029.732 INFO             PET1     OCN-TO-ATM: InitializeIPDv05p1 extro.
+20261129 084029.732 INFO             PET1     ESMX_Driver: IInitAdvertiseFinish intro.
+20261129 084029.733 INFO             PET1       >>>ESMX_Driver: entered Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084029.733 INFO             PET1       <<<ESMX_Driver: leaving Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084029.733 INFO             PET1     ESMX_Driver: IInitAdvertiseFinish extro.
+20261129 084029.733 INFO             PET1     ATM-TO-OCN: InitializeIPDv05p2a intro.
+20261129 084029.764 INFO             PET1     ATM-TO-OCN: InitializeIPDv05p2a extro.
+20261129 084029.765 INFO             PET1     OCN-TO-ATM: InitializeIPDv05p2a intro.
+20261129 084029.790 INFO             PET1     OCN-TO-ATM: InitializeIPDv05p2a extro.
+20261129 084029.791 INFO             PET1     ATM-TO-OCN: InitializeIPDv05p2b intro.
+20261129 084029.811 INFO             PET1     ATM-TO-OCN: InitializeIPDv05p2b extro.
+20261129 084029.811 INFO             PET1     OCN-TO-ATM: InitializeIPDv05p2b intro.
+20261129 084029.833 INFO             PET1     OCN-TO-ATM: InitializeIPDv05p2b extro.
+20261129 084029.834 INFO             PET1     ESMX_Driver: IInitModifyCplLists intro.
+20261129 084029.834 INFO             PET1       >>>ESMX_Driver: entered Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084029.834 INFO             PET1       <<<ESMX_Driver: leaving Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084029.834 INFO             PET1     ESMX_Driver: IInitModifyCplLists extro.
+20261129 084029.835 INFO             PET1     ATM-TO-OCN: InitializeIPDv05p3 intro.
+20261129 084029.865 INFO             PET1     ATM-TO-OCN: InitializeIPDv05p3 extro.
+20261129 084029.865 INFO             PET1     OCN-TO-ATM: InitializeIPDv05p3 intro.
+20261129 084029.883 INFO             PET1     OCN-TO-ATM: InitializeIPDv05p3 extro.
+20261129 084029.883 INFO             PET1     <<<ESMX_Driver: leaving Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084029.884 INFO             PET1   ESMX_Driver: InitializeIPDv02p1 extro.
+20261129 084029.884 INFO             PET1   ESMX_Driver: InitializeIPDv02p3 intro.
+20261129 084029.884 INFO             PET1     >>>ESMX_Driver: entered Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084029.884 INFO             PET1     ESMX_Driver: IInitCheck intro.
+20261129 084029.884 INFO             PET1       >>>ESMX_Driver: entered Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084029.884 INFO             PET1       <<<ESMX_Driver: leaving Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084029.884 INFO             PET1     ESMX_Driver: IInitCheck extro.
+20261129 084029.894 INFO             PET1     OCN: InitializeIPDvXp04 intro.
+20261129 084029.895 INFO             PET1       >>>OCN: entered Initialize (phase=IPDvXp04) without valid internal Clock.
+20261129 084029.973 INFO             PET1       <<<OCN: leaving Initialize (phase=IPDvXp04) without valid internal Clock.
+20261129 084029.973 INFO             PET1     OCN: InitializeIPDvXp04 extro.
+20261129 084029.974 INFO             PET1     ATM-TO-OCN: InitializeIPDv05p4 intro.
+20261129 084030.002 INFO             PET1     ATM-TO-OCN: InitializeIPDv05p4 extro.
+20261129 084030.002 INFO             PET1     OCN-TO-ATM: InitializeIPDv05p4 intro.
+20261129 084030.035 INFO             PET1     OCN-TO-ATM: InitializeIPDv05p4 extro.
+20261129 084030.035 INFO             PET1     ATM-TO-OCN: InitializeIPDv05p5 intro.
+20261129 084030.069 INFO             PET1     ATM-TO-OCN: InitializeIPDv05p5 extro.
+20261129 084030.069 INFO             PET1     OCN-TO-ATM: InitializeIPDv05p5 intro.
+20261129 084030.095 INFO             PET1     OCN-TO-ATM: InitializeIPDv05p5 extro.
+20261129 084030.095 INFO             PET1     ESMX_Driver: IInitRealize intro.
+20261129 084030.095 INFO             PET1       >>>ESMX_Driver: entered Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084030.095 INFO             PET1       <<<ESMX_Driver: leaving Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084030.095 INFO             PET1     ESMX_Driver: IInitRealize extro.
+20261129 084030.095 INFO             PET1     ATM-TO-OCN: InitializeIPDv05p6a intro.
+20261129 084030.145 INFO             PET1     ATM-TO-OCN: InitializeIPDv05p6a extro.
+20261129 084030.145 INFO             PET1     OCN-TO-ATM: InitializeIPDv05p6a intro.
+20261129 084030.167 INFO             PET1     OCN-TO-ATM: InitializeIPDv05p6a extro.
+20261129 084030.168 INFO             PET1     ATM-TO-OCN: InitializeIPDv05p6b intro.
+20261129 084030.825 INFO             PET1     ATM-TO-OCN: InitializeIPDv05p6b extro.
+20261129 084030.825 INFO             PET1     OCN-TO-ATM: InitializeIPDv05p6b intro.
+20261129 084031.413 INFO             PET1     OCN-TO-ATM: InitializeIPDv05p6b extro.
+20261129 084031.415 INFO             PET1     OCN: InitializeIPDvXp07 intro.
+20261129 084031.415 INFO             PET1       >>>OCN: entered Initialize (phase=IPDvXp07) without valid internal Clock.
+20261129 084031.415 INFO             PET1       <<<OCN: leaving Initialize (phase=IPDvXp07) with current time: 2012 10 24 18  0  0   0
+20261129 084031.415 INFO             PET1     OCN: InitializeIPDvXp07 extro.
+20261129 084031.415 INFO             PET1     <<<ESMX_Driver: leaving Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084031.415 INFO             PET1   ESMX_Driver: InitializeIPDv02p3 extro.
+20261129 084031.416 INFO             PET1   ESMX_Driver: InitializeIPDv02p5 intro.
+20261129 084031.416 INFO             PET1     >>>ESMX_Driver: entered Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084031.416 INFO             PET1     ESMX_Driver: InitializeIPDv02p5Data intro.
+20261129 084031.416 INFO             PET1       >>>ESMX_Driver: entered Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084031.416 INFO             PET1       ESMX_Driver: InternalInitializeComplete intro.
+20261129 084031.416 INFO             PET1         >>>ESMX_Driver: entered Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084031.416 INFO             PET1         <<<ESMX_Driver: leaving Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084031.417 INFO             PET1       ESMX_Driver: InternalInitializeComplete extro.
+20261129 084031.423 INFO             PET1       OCN: InitializeIPDv01p5 intro.
+20261129 084031.423 INFO             PET1         >>>OCN: entered Initialize (phase=IPDvXp08) with current time: 2012 10 24 18  0  0   0
+20261129 084031.424 INFO             PET1         <<<OCN: leaving Initialize (phase=IPDvXp08) with current time: 2012 10 24 18  0  0   0
+20261129 084031.424 INFO             PET1       OCN: InitializeIPDv01p5 extro.
+20261129 084031.426 INFO             PET1       ESMX_Driver: loopDataDependentInitialize intro.
+20261129 084031.426 INFO             PET1         >>>ESMX_Driver: entered Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084031.427 INFO             PET1         OCN-TO-ATM: Run intro.
+20261129 084031.427 INFO             PET1           >>>OCN-TO-ATM entered Run (phase=RunPhase1)
+20261129 084031.427 INFO             PET1           <<<OCN-TO-ATM leaving Run (phase=RunPhase1)
+20261129 084031.427 INFO             PET1         OCN-TO-ATM: Run extro.
+20261129 084031.437 INFO             PET1         <<<ESMX_Driver: leaving Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084031.437 INFO             PET1       ESMX_Driver: loopDataDependentInitialize extro.
+20261129 084031.437 INFO             PET1       <<<ESMX_Driver: leaving Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084031.437 INFO             PET1     ESMX_Driver: InitializeIPDv02p5Data extro.
+20261129 084031.437 INFO             PET1     <<<ESMX_Driver: leaving Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084031.437 INFO             PET1   ESMX_Driver: InitializeIPDv02p5 extro.
+20261129 084031.437 INFO             PET1   <<<ESMX_Driver: leaving Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084031.438 INFO             PET1 ESMX_Driver: InitializeGeneric extro.
+20261129 084031.438 INFO             PET1 ESMX_Driver: Run intro.
+20261129 084031.438 INFO             PET1   >>>ESMX_Driver: entered Run (phase=RunPhase1) with current time: 2012 10 24 18  0  0   0
+20261129 084031.439 INFO             PET1   ATM-TO-OCN: Run intro.
+20261129 084031.439 INFO             PET1     >>>ATM-TO-OCN entered Run (phase=RunPhase1)
+20261129 084031.440 INFO             PET1     <<<ATM-TO-OCN leaving Run (phase=RunPhase1)
+20261129 084031.440 INFO             PET1   ATM-TO-OCN: Run extro.
+20261129 084031.440 INFO             PET1   OCN-TO-ATM: Run intro.
+20261129 084031.440 INFO             PET1     >>>OCN-TO-ATM entered Run (phase=RunPhase1)
+20261129 084031.440 INFO             PET1     <<<OCN-TO-ATM leaving Run (phase=RunPhase1)
+20261129 084031.440 INFO             PET1   OCN-TO-ATM: Run extro.
+20261129 084031.445 INFO             PET1   OCN: Run intro.
+20261129 084031.445 INFO             PET1     >>>OCN: entered Run (phase=RunPhase1) with current time: 2012 10 24 18  0  0   0
+20261129 084031.445 INFO             PET1     LUMO Advance(): --- VMK::log() start -------------------------------------
+20261129 084031.446 INFO             PET1     LUMO Advance(): vm located at: 0x9010c1500
+20261129 084031.446 INFO             PET1     LUMO Advance(): mpionly=1 threadsflag=0
+20261129 084031.446 INFO             PET1     LUMO Advance(): ssiCount=1 localSsi=0
+20261129 084031.446 INFO             PET1     LUMO Advance(): devCount=0 ssiLocalDevCount=0
+20261129 084031.446 INFO             PET1     LUMO Advance(): petCount=3 ssiLocalPetCount=3
+20261129 084031.446 INFO             PET1     LUMO Advance(): localPet=1 mypthid=0x1fb24e180 ssiLocalPet=1 currentSsiPe=-1
+20261129 084031.446 INFO             PET1     LUMO Advance(): Current system level OMP_NUM_THREADS setting for local PET: 1
+20261129 084031.446 INFO             PET1     LUMO Advance(): Current system level OMP_NUM_PROCS setting for local PET: 8
+20261129 084031.446 INFO             PET1     LUMO Advance(): ESMF level logical PET->PE association (but consider system level affinity pinning!):
+20261129 084031.446 INFO             PET1     LUMO Advance(): PET=0 lpid=0 tid=0 pid=0 peCount=1 accCount=0
+20261129 084031.447 INFO             PET1     LUMO Advance():  PE=0 SSI=0 SSIPE=0
+20261129 084031.447 INFO             PET1     LUMO Advance(): PET=1 lpid=1 tid=0 pid=1 peCount=1 accCount=0
+20261129 084031.447 INFO             PET1     LUMO Advance():  PE=1 SSI=0 SSIPE=1
+20261129 084031.447 INFO             PET1     LUMO Advance(): PET=2 lpid=2 tid=0 pid=3 peCount=1 accCount=0
+20261129 084031.447 INFO             PET1     LUMO Advance():  PE=3 SSI=0 SSIPE=3
+20261129 084031.447 INFO             PET1     LUMO Advance(): --- VMK::log() end ---------------------------------------
+20261129 084031.448 INFO             PET1     LUMO: localPet=   1   thread_num=   0   currentSsiPe=  -1   num_threads=   1   max_threads=   1   num_procs=   8
+20261129 084031.448 INFO             PET1     ------>Advancing LUMO from: 2012 10 24 18  0  0   0
+20261129 084031.448 INFO             PET1     ---------------------> to: 2012 10 24 18  5  0   0
+20261129 084031.448 INFO             PET1     LUMO Advance(): --- VMK::log() start -------------------------------------
+20261129 084031.448 INFO             PET1     LUMO Advance(): vm located at: 0x9010c1500
+20261129 084031.448 INFO             PET1     LUMO Advance(): mpionly=1 threadsflag=0
+20261129 084031.448 INFO             PET1     LUMO Advance(): ssiCount=1 localSsi=0
+20261129 084031.448 INFO             PET1     LUMO Advance(): devCount=0 ssiLocalDevCount=0
+20261129 084031.448 INFO             PET1     LUMO Advance(): petCount=3 ssiLocalPetCount=3
+20261129 084031.448 INFO             PET1     LUMO Advance(): localPet=1 mypthid=0x1fb24e180 ssiLocalPet=1 currentSsiPe=-1
+20261129 084031.448 INFO             PET1     LUMO Advance(): Current system level OMP_NUM_THREADS setting for local PET: 1
+20261129 084031.448 INFO             PET1     LUMO Advance(): Current system level OMP_NUM_PROCS setting for local PET: 8
+20261129 084031.448 INFO             PET1     LUMO Advance(): ESMF level logical PET->PE association (but consider system level affinity pinning!):
+20261129 084031.448 INFO             PET1     LUMO Advance(): PET=0 lpid=0 tid=0 pid=0 peCount=1 accCount=0
+20261129 084031.448 INFO             PET1     LUMO Advance():  PE=0 SSI=0 SSIPE=0
+20261129 084031.448 INFO             PET1     LUMO Advance(): PET=1 lpid=1 tid=0 pid=1 peCount=1 accCount=0
+20261129 084031.448 INFO             PET1     LUMO Advance():  PE=1 SSI=0 SSIPE=1
+20261129 084031.449 INFO             PET1     LUMO Advance(): PET=2 lpid=2 tid=0 pid=3 peCount=1 accCount=0
+20261129 084031.449 INFO             PET1     LUMO Advance():  PE=3 SSI=0 SSIPE=3
+20261129 084031.449 INFO             PET1     LUMO Advance(): --- VMK::log() end ---------------------------------------
+20261129 084031.449 INFO             PET1     LUMO: localPet=   1   thread_num=   0   currentSsiPe=  -1   num_threads=   1   max_threads=   1   num_procs=   8
+20261129 084031.449 INFO             PET1     ------>Advancing LUMO from: 2012 10 24 18  5  0   0
+20261129 084031.449 INFO             PET1     ---------------------> to: 2012 10 24 18 10  0   0
+20261129 084031.449 INFO             PET1     LUMO Advance(): --- VMK::log() start -------------------------------------
+20261129 084031.449 INFO             PET1     LUMO Advance(): vm located at: 0x9010c1500
+20261129 084031.449 INFO             PET1     LUMO Advance(): mpionly=1 threadsflag=0
+20261129 084031.449 INFO             PET1     LUMO Advance(): ssiCount=1 localSsi=0
+20261129 084031.449 INFO             PET1     LUMO Advance(): devCount=0 ssiLocalDevCount=0
+20261129 084031.449 INFO             PET1     LUMO Advance(): petCount=3 ssiLocalPetCount=3
+20261129 084031.449 INFO             PET1     LUMO Advance(): localPet=1 mypthid=0x1fb24e180 ssiLocalPet=1 currentSsiPe=-1
+20261129 084031.449 INFO             PET1     LUMO Advance(): Current system level OMP_NUM_THREADS setting for local PET: 1
+20261129 084031.449 INFO             PET1     LUMO Advance(): Current system level OMP_NUM_PROCS setting for local PET: 8
+20261129 084031.449 INFO             PET1     LUMO Advance(): ESMF level logical PET->PE association (but consider system level affinity pinning!):
+20261129 084031.449 INFO             PET1     LUMO Advance(): PET=0 lpid=0 tid=0 pid=0 peCount=1 accCount=0
+20261129 084031.449 INFO             PET1     LUMO Advance():  PE=0 SSI=0 SSIPE=0
+20261129 084031.449 INFO             PET1     LUMO Advance(): PET=1 lpid=1 tid=0 pid=1 peCount=1 accCount=0
+20261129 084031.449 INFO             PET1     LUMO Advance():  PE=1 SSI=0 SSIPE=1
+20261129 084031.449 INFO             PET1     LUMO Advance(): PET=2 lpid=2 tid=0 pid=3 peCount=1 accCount=0
+20261129 084031.449 INFO             PET1     LUMO Advance():  PE=3 SSI=0 SSIPE=3
+20261129 084031.449 INFO             PET1     LUMO Advance(): --- VMK::log() end ---------------------------------------
+20261129 084031.449 INFO             PET1     LUMO: localPet=   1   thread_num=   0   currentSsiPe=  -1   num_threads=   1   max_threads=   1   num_procs=   8
+20261129 084031.449 INFO             PET1     ------>Advancing LUMO from: 2012 10 24 18 10  0   0
+20261129 084031.449 INFO             PET1     ---------------------> to: 2012 10 24 18 15  0   0
+20261129 084031.450 INFO             PET1     <<<OCN: leaving Run (phase=RunPhase1) with current time: 2012 10 24 18 15  0   0
+20261129 084031.450 INFO             PET1   OCN: Run extro.
+20261129 084031.450 INFO             PET1   ATM-TO-OCN: Run intro.
+20261129 084031.450 INFO             PET1     >>>ATM-TO-OCN entered Run (phase=RunPhase1)
+20261129 084031.455 INFO             PET1     <<<ATM-TO-OCN leaving Run (phase=RunPhase1)
+20261129 084031.455 INFO             PET1   ATM-TO-OCN: Run extro.
+20261129 084031.455 INFO             PET1   OCN-TO-ATM: Run intro.
+20261129 084031.455 INFO             PET1     >>>OCN-TO-ATM entered Run (phase=RunPhase1)
+20261129 084031.455 INFO             PET1     <<<OCN-TO-ATM leaving Run (phase=RunPhase1)
+20261129 084031.455 INFO             PET1   OCN-TO-ATM: Run extro.
+20261129 084031.462 INFO             PET1   OCN: Run intro.
+20261129 084031.462 INFO             PET1     >>>OCN: entered Run (phase=RunPhase1) with current time: 2012 10 24 18 15  0   0
+20261129 084031.462 INFO             PET1     LUMO Advance(): --- VMK::log() start -------------------------------------
+20261129 084031.462 INFO             PET1     LUMO Advance(): vm located at: 0x9010c1500
+20261129 084031.462 INFO             PET1     LUMO Advance(): mpionly=1 threadsflag=0
+20261129 084031.462 INFO             PET1     LUMO Advance(): ssiCount=1 localSsi=0
+20261129 084031.462 INFO             PET1     LUMO Advance(): devCount=0 ssiLocalDevCount=0
+20261129 084031.462 INFO             PET1     LUMO Advance(): petCount=3 ssiLocalPetCount=3
+20261129 084031.462 INFO             PET1     LUMO Advance(): localPet=1 mypthid=0x1fb24e180 ssiLocalPet=1 currentSsiPe=-1
+20261129 084031.462 INFO             PET1     LUMO Advance(): Current system level OMP_NUM_THREADS setting for local PET: 1
+20261129 084031.462 INFO             PET1     LUMO Advance(): Current system level OMP_NUM_PROCS setting for local PET: 8
+20261129 084031.462 INFO             PET1     LUMO Advance(): ESMF level logical PET->PE association (but consider system level affinity pinning!):
+20261129 084031.462 INFO             PET1     LUMO Advance(): PET=0 lpid=0 tid=0 pid=0 peCount=1 accCount=0
+20261129 084031.462 INFO             PET1     LUMO Advance():  PE=0 SSI=0 SSIPE=0
+20261129 084031.462 INFO             PET1     LUMO Advance(): PET=1 lpid=1 tid=0 pid=1 peCount=1 accCount=0
+20261129 084031.462 INFO             PET1     LUMO Advance():  PE=1 SSI=0 SSIPE=1
+20261129 084031.462 INFO             PET1     LUMO Advance(): PET=2 lpid=2 tid=0 pid=3 peCount=1 accCount=0
+20261129 084031.462 INFO             PET1     LUMO Advance():  PE=3 SSI=0 SSIPE=3
+20261129 084031.462 INFO             PET1     LUMO Advance(): --- VMK::log() end ---------------------------------------
+20261129 084031.462 INFO             PET1     LUMO: localPet=   1   thread_num=   0   currentSsiPe=  -1   num_threads=   1   max_threads=   1   num_procs=   8
+20261129 084031.462 INFO             PET1     ------>Advancing LUMO from: 2012 10 24 18 15  0   0
+20261129 084031.462 INFO             PET1     ---------------------> to: 2012 10 24 18 20  0   0
+20261129 084031.462 INFO             PET1     LUMO Advance(): --- VMK::log() start -------------------------------------
+20261129 084031.463 INFO             PET1     LUMO Advance(): vm located at: 0x9010c1500
+20261129 084031.463 INFO             PET1     LUMO Advance(): mpionly=1 threadsflag=0
+20261129 084031.463 INFO             PET1     LUMO Advance(): ssiCount=1 localSsi=0
+20261129 084031.463 INFO             PET1     LUMO Advance(): devCount=0 ssiLocalDevCount=0
+20261129 084031.463 INFO             PET1     LUMO Advance(): petCount=3 ssiLocalPetCount=3
+20261129 084031.463 INFO             PET1     LUMO Advance(): localPet=1 mypthid=0x1fb24e180 ssiLocalPet=1 currentSsiPe=-1
+20261129 084031.463 INFO             PET1     LUMO Advance(): Current system level OMP_NUM_THREADS setting for local PET: 1
+20261129 084031.463 INFO             PET1     LUMO Advance(): Current system level OMP_NUM_PROCS setting for local PET: 8
+20261129 084031.463 INFO             PET1     LUMO Advance(): ESMF level logical PET->PE association (but consider system level affinity pinning!):
+20261129 084031.463 INFO             PET1     LUMO Advance(): PET=0 lpid=0 tid=0 pid=0 peCount=1 accCount=0
+20261129 084031.463 INFO             PET1     LUMO Advance():  PE=0 SSI=0 SSIPE=0
+20261129 084031.463 INFO             PET1     LUMO Advance(): PET=1 lpid=1 tid=0 pid=1 peCount=1 accCount=0
+20261129 084031.463 INFO             PET1     LUMO Advance():  PE=1 SSI=0 SSIPE=1
+20261129 084031.463 INFO             PET1     LUMO Advance(): PET=2 lpid=2 tid=0 pid=3 peCount=1 accCount=0
+20261129 084031.463 INFO             PET1     LUMO Advance():  PE=3 SSI=0 SSIPE=3
+20261129 084031.463 INFO             PET1     LUMO Advance(): --- VMK::log() end ---------------------------------------
+20261129 084031.463 INFO             PET1     LUMO: localPet=   1   thread_num=   0   currentSsiPe=  -1   num_threads=   1   max_threads=   1   num_procs=   8
+20261129 084031.463 INFO             PET1     ------>Advancing LUMO from: 2012 10 24 18 20  0   0
+20261129 084031.463 INFO             PET1     ---------------------> to: 2012 10 24 18 25  0   0
+20261129 084031.463 INFO             PET1     LUMO Advance(): --- VMK::log() start -------------------------------------
+20261129 084031.463 INFO             PET1     LUMO Advance(): vm located at: 0x9010c1500
+20261129 084031.463 INFO             PET1     LUMO Advance(): mpionly=1 threadsflag=0
+20261129 084031.463 INFO             PET1     LUMO Advance(): ssiCount=1 localSsi=0
+20261129 084031.463 INFO             PET1     LUMO Advance(): devCount=0 ssiLocalDevCount=0
+20261129 084031.463 INFO             PET1     LUMO Advance(): petCount=3 ssiLocalPetCount=3
+20261129 084031.463 INFO             PET1     LUMO Advance(): localPet=1 mypthid=0x1fb24e180 ssiLocalPet=1 currentSsiPe=-1
+20261129 084031.463 INFO             PET1     LUMO Advance(): Current system level OMP_NUM_THREADS setting for local PET: 1
+20261129 084031.463 INFO             PET1     LUMO Advance(): Current system level OMP_NUM_PROCS setting for local PET: 8
+20261129 084031.463 INFO             PET1     LUMO Advance(): ESMF level logical PET->PE association (but consider system level affinity pinning!):
+20261129 084031.463 INFO             PET1     LUMO Advance(): PET=0 lpid=0 tid=0 pid=0 peCount=1 accCount=0
+20261129 084031.463 INFO             PET1     LUMO Advance():  PE=0 SSI=0 SSIPE=0
+20261129 084031.463 INFO             PET1     LUMO Advance(): PET=1 lpid=1 tid=0 pid=1 peCount=1 accCount=0
+20261129 084031.463 INFO             PET1     LUMO Advance():  PE=1 SSI=0 SSIPE=1
+20261129 084031.463 INFO             PET1     LUMO Advance(): PET=2 lpid=2 tid=0 pid=3 peCount=1 accCount=0
+20261129 084031.463 INFO             PET1     LUMO Advance():  PE=3 SSI=0 SSIPE=3
+20261129 084031.464 INFO             PET1     LUMO Advance(): --- VMK::log() end ---------------------------------------
+20261129 084031.464 INFO             PET1     LUMO: localPet=   1   thread_num=   0   currentSsiPe=  -1   num_threads=   1   max_threads=   1   num_procs=   8
+20261129 084031.464 INFO             PET1     ------>Advancing LUMO from: 2012 10 24 18 25  0   0
+20261129 084031.464 INFO             PET1     ---------------------> to: 2012 10 24 18 30  0   0
+20261129 084031.464 INFO             PET1     <<<OCN: leaving Run (phase=RunPhase1) with current time: 2012 10 24 18 30  0   0
+20261129 084031.464 INFO             PET1   OCN: Run extro.
+20261129 084031.464 INFO             PET1   ATM-TO-OCN: Run intro.
+20261129 084031.464 INFO             PET1     >>>ATM-TO-OCN entered Run (phase=RunPhase1)
+20261129 084031.464 INFO             PET1     <<<ATM-TO-OCN leaving Run (phase=RunPhase1)
+20261129 084031.464 INFO             PET1   ATM-TO-OCN: Run extro.
+20261129 084031.465 INFO             PET1   OCN-TO-ATM: Run intro.
+20261129 084031.465 INFO             PET1     >>>OCN-TO-ATM entered Run (phase=RunPhase1)
+20261129 084031.465 INFO             PET1     <<<OCN-TO-ATM leaving Run (phase=RunPhase1)
+20261129 084031.465 INFO             PET1   OCN-TO-ATM: Run extro.
+20261129 084031.472 INFO             PET1   OCN: Run intro.
+20261129 084031.472 INFO             PET1     >>>OCN: entered Run (phase=RunPhase1) with current time: 2012 10 24 18 30  0   0
+20261129 084031.473 INFO             PET1     LUMO Advance(): --- VMK::log() start -------------------------------------
+20261129 084031.473 INFO             PET1     LUMO Advance(): vm located at: 0x9010c1500
+20261129 084031.473 INFO             PET1     LUMO Advance(): mpionly=1 threadsflag=0
+20261129 084031.473 INFO             PET1     LUMO Advance(): ssiCount=1 localSsi=0
+20261129 084031.473 INFO             PET1     LUMO Advance(): devCount=0 ssiLocalDevCount=0
+20261129 084031.473 INFO             PET1     LUMO Advance(): petCount=3 ssiLocalPetCount=3
+20261129 084031.473 INFO             PET1     LUMO Advance(): localPet=1 mypthid=0x1fb24e180 ssiLocalPet=1 currentSsiPe=-1
+20261129 084031.473 INFO             PET1     LUMO Advance(): Current system level OMP_NUM_THREADS setting for local PET: 1
+20261129 084031.473 INFO             PET1     LUMO Advance(): Current system level OMP_NUM_PROCS setting for local PET: 8
+20261129 084031.473 INFO             PET1     LUMO Advance(): ESMF level logical PET->PE association (but consider system level affinity pinning!):
+20261129 084031.473 INFO             PET1     LUMO Advance(): PET=0 lpid=0 tid=0 pid=0 peCount=1 accCount=0
+20261129 084031.473 INFO             PET1     LUMO Advance():  PE=0 SSI=0 SSIPE=0
+20261129 084031.473 INFO             PET1     LUMO Advance(): PET=1 lpid=1 tid=0 pid=1 peCount=1 accCount=0
+20261129 084031.473 INFO             PET1     LUMO Advance():  PE=1 SSI=0 SSIPE=1
+20261129 084031.473 INFO             PET1     LUMO Advance(): PET=2 lpid=2 tid=0 pid=3 peCount=1 accCount=0
+20261129 084031.473 INFO             PET1     LUMO Advance():  PE=3 SSI=0 SSIPE=3
+20261129 084031.473 INFO             PET1     LUMO Advance(): --- VMK::log() end ---------------------------------------
+20261129 084031.473 INFO             PET1     LUMO: localPet=   1   thread_num=   0   currentSsiPe=  -1   num_threads=   1   max_threads=   1   num_procs=   8
+20261129 084031.473 INFO             PET1     ------>Advancing LUMO from: 2012 10 24 18 30  0   0
+20261129 084031.473 INFO             PET1     ---------------------> to: 2012 10 24 18 35  0   0
+20261129 084031.474 INFO             PET1     LUMO Advance(): --- VMK::log() start -------------------------------------
+20261129 084031.474 INFO             PET1     LUMO Advance(): vm located at: 0x9010c1500
+20261129 084031.474 INFO             PET1     LUMO Advance(): mpionly=1 threadsflag=0
+20261129 084031.474 INFO             PET1     LUMO Advance(): ssiCount=1 localSsi=0
+20261129 084031.474 INFO             PET1     LUMO Advance(): devCount=0 ssiLocalDevCount=0
+20261129 084031.474 INFO             PET1     LUMO Advance(): petCount=3 ssiLocalPetCount=3
+20261129 084031.474 INFO             PET1     LUMO Advance(): localPet=1 mypthid=0x1fb24e180 ssiLocalPet=1 currentSsiPe=-1
+20261129 084031.474 INFO             PET1     LUMO Advance(): Current system level OMP_NUM_THREADS setting for local PET: 1
+20261129 084031.474 INFO             PET1     LUMO Advance(): Current system level OMP_NUM_PROCS setting for local PET: 8
+20261129 084031.474 INFO             PET1     LUMO Advance(): ESMF level logical PET->PE association (but consider system level affinity pinning!):
+20261129 084031.474 INFO             PET1     LUMO Advance(): PET=0 lpid=0 tid=0 pid=0 peCount=1 accCount=0
+20261129 084031.474 INFO             PET1     LUMO Advance():  PE=0 SSI=0 SSIPE=0
+20261129 084031.474 INFO             PET1     LUMO Advance(): PET=1 lpid=1 tid=0 pid=1 peCount=1 accCount=0
+20261129 084031.474 INFO             PET1     LUMO Advance():  PE=1 SSI=0 SSIPE=1
+20261129 084031.474 INFO             PET1     LUMO Advance(): PET=2 lpid=2 tid=0 pid=3 peCount=1 accCount=0
+20261129 084031.474 INFO             PET1     LUMO Advance():  PE=3 SSI=0 SSIPE=3
+20261129 084031.474 INFO             PET1     LUMO Advance(): --- VMK::log() end ---------------------------------------
+20261129 084031.474 INFO             PET1     LUMO: localPet=   1   thread_num=   0   currentSsiPe=  -1   num_threads=   1   max_threads=   1   num_procs=   8
+20261129 084031.474 INFO             PET1     ------>Advancing LUMO from: 2012 10 24 18 35  0   0
+20261129 084031.474 INFO             PET1     ---------------------> to: 2012 10 24 18 40  0   0
+20261129 084031.474 INFO             PET1     LUMO Advance(): --- VMK::log() start -------------------------------------
+20261129 084031.474 INFO             PET1     LUMO Advance(): vm located at: 0x9010c1500
+20261129 084031.474 INFO             PET1     LUMO Advance(): mpionly=1 threadsflag=0
+20261129 084031.474 INFO             PET1     LUMO Advance(): ssiCount=1 localSsi=0
+20261129 084031.474 INFO             PET1     LUMO Advance(): devCount=0 ssiLocalDevCount=0
+20261129 084031.474 INFO             PET1     LUMO Advance(): petCount=3 ssiLocalPetCount=3
+20261129 084031.474 INFO             PET1     LUMO Advance(): localPet=1 mypthid=0x1fb24e180 ssiLocalPet=1 currentSsiPe=-1
+20261129 084031.474 INFO             PET1     LUMO Advance(): Current system level OMP_NUM_THREADS setting for local PET: 1
+20261129 084031.474 INFO             PET1     LUMO Advance(): Current system level OMP_NUM_PROCS setting for local PET: 8
+20261129 084031.474 INFO             PET1     LUMO Advance(): ESMF level logical PET->PE association (but consider system level affinity pinning!):
+20261129 084031.474 INFO             PET1     LUMO Advance(): PET=0 lpid=0 tid=0 pid=0 peCount=1 accCount=0
+20261129 084031.474 INFO             PET1     LUMO Advance():  PE=0 SSI=0 SSIPE=0
+20261129 084031.474 INFO             PET1     LUMO Advance(): PET=1 lpid=1 tid=0 pid=1 peCount=1 accCount=0
+20261129 084031.474 INFO             PET1     LUMO Advance():  PE=1 SSI=0 SSIPE=1
+20261129 084031.474 INFO             PET1     LUMO Advance(): PET=2 lpid=2 tid=0 pid=3 peCount=1 accCount=0
+20261129 084031.474 INFO             PET1     LUMO Advance():  PE=3 SSI=0 SSIPE=3
+20261129 084031.474 INFO             PET1     LUMO Advance(): --- VMK::log() end ---------------------------------------
+20261129 084031.475 INFO             PET1     LUMO: localPet=   1   thread_num=   0   currentSsiPe=  -1   num_threads=   1   max_threads=   1   num_procs=   8
+20261129 084031.475 INFO             PET1     ------>Advancing LUMO from: 2012 10 24 18 40  0   0
+20261129 084031.475 INFO             PET1     ---------------------> to: 2012 10 24 18 45  0   0
+20261129 084031.475 INFO             PET1     <<<OCN: leaving Run (phase=RunPhase1) with current time: 2012 10 24 18 45  0   0
+20261129 084031.475 INFO             PET1   OCN: Run extro.
+20261129 084031.475 INFO             PET1   ATM-TO-OCN: Run intro.
+20261129 084031.475 INFO             PET1     >>>ATM-TO-OCN entered Run (phase=RunPhase1)
+20261129 084031.475 INFO             PET1     <<<ATM-TO-OCN leaving Run (phase=RunPhase1)
+20261129 084031.475 INFO             PET1   ATM-TO-OCN: Run extro.
+20261129 084031.476 INFO             PET1   OCN-TO-ATM: Run intro.
+20261129 084031.476 INFO             PET1     >>>OCN-TO-ATM entered Run (phase=RunPhase1)
+20261129 084031.476 INFO             PET1     <<<OCN-TO-ATM leaving Run (phase=RunPhase1)
+20261129 084031.476 INFO             PET1   OCN-TO-ATM: Run extro.
+20261129 084031.481 INFO             PET1   OCN: Run intro.
+20261129 084031.481 INFO             PET1     >>>OCN: entered Run (phase=RunPhase1) with current time: 2012 10 24 18 45  0   0
+20261129 084031.481 INFO             PET1     LUMO Advance(): --- VMK::log() start -------------------------------------
+20261129 084031.481 INFO             PET1     LUMO Advance(): vm located at: 0x9010c1500
+20261129 084031.481 INFO             PET1     LUMO Advance(): mpionly=1 threadsflag=0
+20261129 084031.481 INFO             PET1     LUMO Advance(): ssiCount=1 localSsi=0
+20261129 084031.481 INFO             PET1     LUMO Advance(): devCount=0 ssiLocalDevCount=0
+20261129 084031.481 INFO             PET1     LUMO Advance(): petCount=3 ssiLocalPetCount=3
+20261129 084031.481 INFO             PET1     LUMO Advance(): localPet=1 mypthid=0x1fb24e180 ssiLocalPet=1 currentSsiPe=-1
+20261129 084031.481 INFO             PET1     LUMO Advance(): Current system level OMP_NUM_THREADS setting for local PET: 1
+20261129 084031.482 INFO             PET1     LUMO Advance(): Current system level OMP_NUM_PROCS setting for local PET: 8
+20261129 084031.482 INFO             PET1     LUMO Advance(): ESMF level logical PET->PE association (but consider system level affinity pinning!):
+20261129 084031.482 INFO             PET1     LUMO Advance(): PET=0 lpid=0 tid=0 pid=0 peCount=1 accCount=0
+20261129 084031.482 INFO             PET1     LUMO Advance():  PE=0 SSI=0 SSIPE=0
+20261129 084031.482 INFO             PET1     LUMO Advance(): PET=1 lpid=1 tid=0 pid=1 peCount=1 accCount=0
+20261129 084031.482 INFO             PET1     LUMO Advance():  PE=1 SSI=0 SSIPE=1
+20261129 084031.482 INFO             PET1     LUMO Advance(): PET=2 lpid=2 tid=0 pid=3 peCount=1 accCount=0
+20261129 084031.482 INFO             PET1     LUMO Advance():  PE=3 SSI=0 SSIPE=3
+20261129 084031.482 INFO             PET1     LUMO Advance(): --- VMK::log() end ---------------------------------------
+20261129 084031.482 INFO             PET1     LUMO: localPet=   1   thread_num=   0   currentSsiPe=  -1   num_threads=   1   max_threads=   1   num_procs=   8
+20261129 084031.482 INFO             PET1     ------>Advancing LUMO from: 2012 10 24 18 45  0   0
+20261129 084031.482 INFO             PET1     ---------------------> to: 2012 10 24 18 50  0   0
+20261129 084031.482 INFO             PET1     LUMO Advance(): --- VMK::log() start -------------------------------------
+20261129 084031.482 INFO             PET1     LUMO Advance(): vm located at: 0x9010c1500
+20261129 084031.482 INFO             PET1     LUMO Advance(): mpionly=1 threadsflag=0
+20261129 084031.482 INFO             PET1     LUMO Advance(): ssiCount=1 localSsi=0
+20261129 084031.482 INFO             PET1     LUMO Advance(): devCount=0 ssiLocalDevCount=0
+20261129 084031.482 INFO             PET1     LUMO Advance(): petCount=3 ssiLocalPetCount=3
+20261129 084031.482 INFO             PET1     LUMO Advance(): localPet=1 mypthid=0x1fb24e180 ssiLocalPet=1 currentSsiPe=-1
+20261129 084031.482 INFO             PET1     LUMO Advance(): Current system level OMP_NUM_THREADS setting for local PET: 1
+20261129 084031.482 INFO             PET1     LUMO Advance(): Current system level OMP_NUM_PROCS setting for local PET: 8
+20261129 084031.482 INFO             PET1     LUMO Advance(): ESMF level logical PET->PE association (but consider system level affinity pinning!):
+20261129 084031.482 INFO             PET1     LUMO Advance(): PET=0 lpid=0 tid=0 pid=0 peCount=1 accCount=0
+20261129 084031.482 INFO             PET1     LUMO Advance():  PE=0 SSI=0 SSIPE=0
+20261129 084031.482 INFO             PET1     LUMO Advance(): PET=1 lpid=1 tid=0 pid=1 peCount=1 accCount=0
+20261129 084031.482 INFO             PET1     LUMO Advance():  PE=1 SSI=0 SSIPE=1
+20261129 084031.482 INFO             PET1     LUMO Advance(): PET=2 lpid=2 tid=0 pid=3 peCount=1 accCount=0
+20261129 084031.482 INFO             PET1     LUMO Advance():  PE=3 SSI=0 SSIPE=3
+20261129 084031.483 INFO             PET1     LUMO Advance(): --- VMK::log() end ---------------------------------------
+20261129 084031.483 INFO             PET1     LUMO: localPet=   1   thread_num=   0   currentSsiPe=  -1   num_threads=   1   max_threads=   1   num_procs=   8
+20261129 084031.483 INFO             PET1     ------>Advancing LUMO from: 2012 10 24 18 50  0   0
+20261129 084031.483 INFO             PET1     ---------------------> to: 2012 10 24 18 55  0   0
+20261129 084031.483 INFO             PET1     LUMO Advance(): --- VMK::log() start -------------------------------------
+20261129 084031.483 INFO             PET1     LUMO Advance(): vm located at: 0x9010c1500
+20261129 084031.483 INFO             PET1     LUMO Advance(): mpionly=1 threadsflag=0
+20261129 084031.483 INFO             PET1     LUMO Advance(): ssiCount=1 localSsi=0
+20261129 084031.483 INFO             PET1     LUMO Advance(): devCount=0 ssiLocalDevCount=0
+20261129 084031.483 INFO             PET1     LUMO Advance(): petCount=3 ssiLocalPetCount=3
+20261129 084031.483 INFO             PET1     LUMO Advance(): localPet=1 mypthid=0x1fb24e180 ssiLocalPet=1 currentSsiPe=-1
+20261129 084031.483 INFO             PET1     LUMO Advance(): Current system level OMP_NUM_THREADS setting for local PET: 1
+20261129 084031.483 INFO             PET1     LUMO Advance(): Current system level OMP_NUM_PROCS setting for local PET: 8
+20261129 084031.483 INFO             PET1     LUMO Advance(): ESMF level logical PET->PE association (but consider system level affinity pinning!):
+20261129 084031.483 INFO             PET1     LUMO Advance(): PET=0 lpid=0 tid=0 pid=0 peCount=1 accCount=0
+20261129 084031.483 INFO             PET1     LUMO Advance():  PE=0 SSI=0 SSIPE=0
+20261129 084031.483 INFO             PET1     LUMO Advance(): PET=1 lpid=1 tid=0 pid=1 peCount=1 accCount=0
+20261129 084031.483 INFO             PET1     LUMO Advance():  PE=1 SSI=0 SSIPE=1
+20261129 084031.483 INFO             PET1     LUMO Advance(): PET=2 lpid=2 tid=0 pid=3 peCount=1 accCount=0
+20261129 084031.483 INFO             PET1     LUMO Advance():  PE=3 SSI=0 SSIPE=3
+20261129 084031.483 INFO             PET1     LUMO Advance(): --- VMK::log() end ---------------------------------------
+20261129 084031.483 INFO             PET1     LUMO: localPet=   1   thread_num=   0   currentSsiPe=  -1   num_threads=   1   max_threads=   1   num_procs=   8
+20261129 084031.483 INFO             PET1     ------>Advancing LUMO from: 2012 10 24 18 55  0   0
+20261129 084031.483 INFO             PET1     ---------------------> to: 2012 10 24 19  0  0   0
+20261129 084031.483 INFO             PET1     <<<OCN: leaving Run (phase=RunPhase1) with current time: 2012 10 24 19  0  0   0
+20261129 084031.483 INFO             PET1   OCN: Run extro.
+20261129 084031.483 INFO             PET1   <<<ESMX_Driver: leaving Run (phase=RunPhase1) with current time: 2012 10 24 19  0  0   0
+20261129 084031.484 INFO             PET1 ESMX_Driver: Run extro.
+20261129 084031.484 INFO             PET1 ESMX_Driver: Finalize intro.
+20261129 084031.484 INFO             PET1   >>>ESMX_Driver: entered Finalize (phase=FinalizePhase1) with current time: 2012 10 24 19  0  0   0
+20261129 084031.484 INFO             PET1   Calling Finalize phase 1 for connectorComp: ATM-TO-OCN
+20261129 084031.484 INFO             PET1   ATM-TO-OCN: Finalize intro.
+20261129 084031.484 INFO             PET1   ATM-TO-OCN: Finalize extro.
+20261129 084031.484 INFO             PET1   Calling Finalize phase 1 for connectorComp: OCN-TO-ATM
+20261129 084031.485 INFO             PET1   OCN-TO-ATM: Finalize intro.
+20261129 084031.485 INFO             PET1   OCN-TO-ATM: Finalize extro.
+20261129 084031.485 INFO             PET1   Calling Finalize phase 1 for modelComp: ATM
+20261129 084031.491 INFO             PET1   Calling Finalize phase 1 for modelComp: OCN
+20261129 084031.491 INFO             PET1   OCN: Finalize intro.
+20261129 084031.491 INFO             PET1     >>>OCN: entered Finalize (phase=FinalizePhase1) with current time: 2012 10 24 19  0  0   0
+20261129 084031.491 INFO             PET1     <<<OCN: leaving Finalize (phase=FinalizePhase1) with current time: 2012 10 24 19  0  0   0
+20261129 084031.491 INFO             PET1   OCN: Finalize extro.
+20261129 084031.491 INFO             PET1   Delete modelComp: ATM
+20261129 084031.492 INFO             PET1   Delete modelComp: OCN
+20261129 084031.492 INFO             PET1   Delete connectorComp: ATM-TO-OCN
+20261129 084031.492 INFO             PET1   Delete connectorComp: OCN-TO-ATM
+20261129 084031.492 INFO             PET1   <<<ESMX_Driver: leaving Finalize (phase=FinalizePhase1) with current time: 2012 10 24 19  0  0   0
+20261129 084031.492 INFO             PET1 ESMX_Driver: Finalize extro.
+20261129 084031.492 INFO             PET1 =============================================
+20261129 084031.492 INFO             PET1 ESMX (Earth System Model eXecutable) FINISHED
+20261129 084031.492 INFO             PET1 =============================================
+20261129 084031.492 INFO             PET1  Finalizing ESMF
+20261129 084029.463 INFO             PET2 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261129 084029.464 INFO             PET2 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20261129 084029.464 INFO             PET2 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20261129 084029.464 INFO             PET2 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20261129 084029.464 INFO             PET2 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20261129 084029.464 INFO             PET2 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261129 084029.464 INFO             PET2 Running with ESMF Version   : v9.0.0b20
+20261129 084029.464 INFO             PET2 ESMF library build date/time: "Nov 29 2026" "07:50:11"
+20261129 084029.464 INFO             PET2 ESMF library build location : /usr/local/esmf/esmf-testing/gfortran_14.2.0_mpich_g_develop/esmf
+20261129 084029.464 INFO             PET2 ESMF_COMM                   : mpich
+20261129 084029.464 INFO             PET2 ESMF_MOAB                   : enabled
+20261129 084029.464 INFO             PET2 ESMF_LAPACK                 : enabled
+20261129 084029.464 INFO             PET2 ESMF_NETCDF                 : enabled
+20261129 084029.464 INFO             PET2 ESMF_PNETCDF                : disabled
+20261129 084029.464 INFO             PET2 ESMF_PIO                    : enabled
+20261129 084029.464 INFO             PET2 ESMF_YAMLCPP                : enabled
+20261129 084029.483 INFO             PET2 =============================================
+20261129 084029.483 INFO             PET2 ESMX (Earth System Model eXecutable) STARTING
+20261129 084029.483 INFO             PET2 =============================================
+20261129 084029.517 DEBUG            PET2 Generic SetVM() is executing for: ESMX_Driver
+20261129 084029.524 DEBUG            PET2 Generic SetVM() found no NUOPC Hint for: ESMX_Driver
+20261129 084029.524 DEBUG            PET2 Generic SetVM() therefore is NOT calling ESMF_GridCompSetVMMaxPEs() for: ESMX_Driver
+20261129 084029.541 INFO             PET2 ESMX_Driver: InitializeGeneric intro.
+20261129 084029.541 INFO             PET2   >>>ESMX_Driver: entered Initialize (phase=<none>) without valid internal Clock.
+20261129 084029.541 INFO             PET2   ESMX_Driver: InitializeP0 intro.
+20261129 084029.541 INFO             PET2     >>>ESMX_Driver: entered Initialize (phase=<none>) without valid internal Clock.
+20261129 084029.541 INFO             PET2     <<<ESMX_Driver: leaving Initialize (phase=<none>) without valid internal Clock.
+20261129 084029.541 INFO             PET2   ESMX_Driver: InitializeP0 extro.
+20261129 084029.541 INFO             PET2   ESMX_Driver: InitializeIPDv02p1 intro.
+20261129 084029.541 INFO             PET2     >>>ESMX_Driver: entered Initialize (phase=<none>) without valid internal Clock.
+20261129 084029.567 INFO             PET2     ESMX_Driver - Creating model component ATM with petList of size 4 :
+20261129 084029.567 INFO             PET2           3      2      1      0
+20261129 084029.568 DEBUG            PET2     Generic SetVM() is executing for: ATM
+20261129 084029.568 DEBUG            PET2     Generic SetVM() is calling ESMF_GridCompSetVMMaxPEs() for: ATM with:
+20261129 084029.568 DEBUG            PET2      -             MaxCount =          4
+20261129 084029.568 DEBUG            PET2      -       OpenMpHandling =
+20261129 084029.568 DEBUG            PET2      -     OpenMpNumThreads =         -1
+20261129 084029.568 DEBUG            PET2      -   ForceChildPthreads =          F
+20261129 084029.568 DEBUG            PET2      -  PthreadMinStackSize =         -1
+20261129 084029.569 DEBUG            PET2     vmkt_create()#229 Pthread: service=1 (0: actual PET, 1: service thread) - PTHREAD_STACK_MIN: 16384 bytes stack_size: 4194304 bytes
+20261129 084029.572 DEBUG            PET2     vmkt_create()#229 Pthread: service=1 (0: actual PET, 1: service thread) - PTHREAD_STACK_MIN: 16384 bytes stack_size: 4194304 bytes
+20261129 084029.604 INFO             PET2     ESMX_Driver - Creating model component OCN with petList of size 3 :
+20261129 084029.604 INFO             PET2           0      1      3
+20261129 084029.605 DEBUG            PET2     Generic SetVM() is executing for: OCN
+20261129 084029.624 INFO             PET2     ESMX_Driver - Creating connector component ATM-TO-OCN with petList of size 4 :
+20261129 084029.624 INFO             PET2           3      2      1      0
+20261129 084029.637 INFO             PET2     ESMX_Driver - Setting Verbosity on created component to: low
+20261129 084029.637 INFO             PET2     ESMX_Driver - Setting Profiling on created component to:          0
+20261129 084029.637 INFO             PET2     ESMX_Driver - Creating connector component OCN-TO-ATM with petList of size 4 :
+20261129 084029.637 INFO             PET2           0      1      3      2
+20261129 084029.647 INFO             PET2     ESMX_Driver - Setting Verbosity on created component to: low
+20261129 084029.647 INFO             PET2     ESMX_Driver - Setting Profiling on created component to:          0
+20261129 084029.650 INFO             PET2     ESMX_Driver: IInitAdvertise intro.
+20261129 084029.650 INFO             PET2       >>>ESMX_Driver: entered Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084029.650 INFO             PET2       <<<ESMX_Driver: leaving Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084029.650 INFO             PET2     ESMX_Driver: IInitAdvertise extro.
+20261129 084029.678 INFO             PET2     ATM-TO-OCN: InitializeIPDv05p1 intro.
+20261129 084029.704 INFO             PET2     ATM-TO-OCN: InitializeIPDv05p1 extro.
+20261129 084029.704 INFO             PET2     OCN-TO-ATM: InitializeIPDv05p1 intro.
+20261129 084029.732 INFO             PET2     OCN-TO-ATM: InitializeIPDv05p1 extro.
+20261129 084029.732 INFO             PET2     ESMX_Driver: IInitAdvertiseFinish intro.
+20261129 084029.732 INFO             PET2       >>>ESMX_Driver: entered Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084029.732 INFO             PET2       <<<ESMX_Driver: leaving Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084029.732 INFO             PET2     ESMX_Driver: IInitAdvertiseFinish extro.
+20261129 084029.733 INFO             PET2     ATM-TO-OCN: InitializeIPDv05p2a intro.
+20261129 084029.767 INFO             PET2     ATM-TO-OCN: InitializeIPDv05p2a extro.
+20261129 084029.767 INFO             PET2     OCN-TO-ATM: InitializeIPDv05p2a intro.
+20261129 084029.793 INFO             PET2     OCN-TO-ATM: InitializeIPDv05p2a extro.
+20261129 084029.793 INFO             PET2     ATM-TO-OCN: InitializeIPDv05p2b intro.
+20261129 084029.811 INFO             PET2     ATM-TO-OCN: InitializeIPDv05p2b extro.
+20261129 084029.811 INFO             PET2     OCN-TO-ATM: InitializeIPDv05p2b intro.
+20261129 084029.837 INFO             PET2     OCN-TO-ATM: InitializeIPDv05p2b extro.
+20261129 084029.838 INFO             PET2     ESMX_Driver: IInitModifyCplLists intro.
+20261129 084029.838 INFO             PET2       >>>ESMX_Driver: entered Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084029.838 INFO             PET2       <<<ESMX_Driver: leaving Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084029.838 INFO             PET2     ESMX_Driver: IInitModifyCplLists extro.
+20261129 084029.839 INFO             PET2     ATM-TO-OCN: InitializeIPDv05p3 intro.
+20261129 084029.870 INFO             PET2     ATM-TO-OCN: InitializeIPDv05p3 extro.
+20261129 084029.870 INFO             PET2     OCN-TO-ATM: InitializeIPDv05p3 intro.
+20261129 084029.883 INFO             PET2     OCN-TO-ATM: InitializeIPDv05p3 extro.
+20261129 084029.883 INFO             PET2     <<<ESMX_Driver: leaving Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084029.883 INFO             PET2   ESMX_Driver: InitializeIPDv02p1 extro.
+20261129 084029.883 INFO             PET2   ESMX_Driver: InitializeIPDv02p3 intro.
+20261129 084029.883 INFO             PET2     >>>ESMX_Driver: entered Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084029.883 INFO             PET2     ESMX_Driver: IInitCheck intro.
+20261129 084029.883 INFO             PET2       >>>ESMX_Driver: entered Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084029.884 INFO             PET2       <<<ESMX_Driver: leaving Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084029.884 INFO             PET2     ESMX_Driver: IInitCheck extro.
+20261129 084029.976 INFO             PET2     ATM-TO-OCN: InitializeIPDv05p4 intro.
+20261129 084030.002 INFO             PET2     ATM-TO-OCN: InitializeIPDv05p4 extro.
+20261129 084030.002 INFO             PET2     OCN-TO-ATM: InitializeIPDv05p4 intro.
+20261129 084030.029 INFO             PET2     OCN-TO-ATM: InitializeIPDv05p4 extro.
+20261129 084030.029 INFO             PET2     ATM-TO-OCN: InitializeIPDv05p5 intro.
+20261129 084030.070 INFO             PET2     ATM-TO-OCN: InitializeIPDv05p5 extro.
+20261129 084030.070 INFO             PET2     OCN-TO-ATM: InitializeIPDv05p5 intro.
+20261129 084030.097 INFO             PET2     OCN-TO-ATM: InitializeIPDv05p5 extro.
+20261129 084030.098 INFO             PET2     ESMX_Driver: IInitRealize intro.
+20261129 084030.098 INFO             PET2       >>>ESMX_Driver: entered Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084030.098 INFO             PET2       <<<ESMX_Driver: leaving Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084030.098 INFO             PET2     ESMX_Driver: IInitRealize extro.
+20261129 084030.098 INFO             PET2     ATM-TO-OCN: InitializeIPDv05p6a intro.
+20261129 084030.150 INFO             PET2     ATM-TO-OCN: InitializeIPDv05p6a extro.
+20261129 084030.150 INFO             PET2     OCN-TO-ATM: InitializeIPDv05p6a intro.
+20261129 084030.167 INFO             PET2     OCN-TO-ATM: InitializeIPDv05p6a extro.
+20261129 084030.168 INFO             PET2     ATM-TO-OCN: InitializeIPDv05p6b intro.
+20261129 084030.825 INFO             PET2     ATM-TO-OCN: InitializeIPDv05p6b extro.
+20261129 084030.825 INFO             PET2     OCN-TO-ATM: InitializeIPDv05p6b intro.
+20261129 084031.413 INFO             PET2     OCN-TO-ATM: InitializeIPDv05p6b extro.
+20261129 084031.414 INFO             PET2     <<<ESMX_Driver: leaving Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084031.414 INFO             PET2   ESMX_Driver: InitializeIPDv02p3 extro.
+20261129 084031.415 INFO             PET2   ESMX_Driver: InitializeIPDv02p5 intro.
+20261129 084031.415 INFO             PET2     >>>ESMX_Driver: entered Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084031.415 INFO             PET2     ESMX_Driver: InitializeIPDv02p5Data intro.
+20261129 084031.415 INFO             PET2       >>>ESMX_Driver: entered Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084031.416 INFO             PET2       ESMX_Driver: InternalInitializeComplete intro.
+20261129 084031.416 INFO             PET2         >>>ESMX_Driver: entered Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084031.416 INFO             PET2         <<<ESMX_Driver: leaving Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084031.416 INFO             PET2       ESMX_Driver: InternalInitializeComplete extro.
+20261129 084031.426 INFO             PET2       ESMX_Driver: loopDataDependentInitialize intro.
+20261129 084031.426 INFO             PET2         >>>ESMX_Driver: entered Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084031.426 INFO             PET2         OCN-TO-ATM: Run intro.
+20261129 084031.426 INFO             PET2           >>>OCN-TO-ATM entered Run (phase=RunPhase1)
+20261129 084031.427 INFO             PET2           <<<OCN-TO-ATM leaving Run (phase=RunPhase1)
+20261129 084031.427 INFO             PET2         OCN-TO-ATM: Run extro.
+20261129 084031.437 INFO             PET2         <<<ESMX_Driver: leaving Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084031.437 INFO             PET2       ESMX_Driver: loopDataDependentInitialize extro.
+20261129 084031.437 INFO             PET2       <<<ESMX_Driver: leaving Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084031.437 INFO             PET2     ESMX_Driver: InitializeIPDv02p5Data extro.
+20261129 084031.437 INFO             PET2     <<<ESMX_Driver: leaving Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084031.437 INFO             PET2   ESMX_Driver: InitializeIPDv02p5 extro.
+20261129 084031.438 INFO             PET2   <<<ESMX_Driver: leaving Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084031.438 INFO             PET2 ESMX_Driver: InitializeGeneric extro.
+20261129 084031.440 INFO             PET2 ESMX_Driver: Run intro.
+20261129 084031.440 INFO             PET2   >>>ESMX_Driver: entered Run (phase=RunPhase1) with current time: 2012 10 24 18  0  0   0
+20261129 084031.441 INFO             PET2   ATM-TO-OCN: Run intro.
+20261129 084031.441 INFO             PET2     >>>ATM-TO-OCN entered Run (phase=RunPhase1)
+20261129 084031.441 INFO             PET2     <<<ATM-TO-OCN leaving Run (phase=RunPhase1)
+20261129 084031.441 INFO             PET2   ATM-TO-OCN: Run extro.
+20261129 084031.441 INFO             PET2   OCN-TO-ATM: Run intro.
+20261129 084031.441 INFO             PET2     >>>OCN-TO-ATM entered Run (phase=RunPhase1)
+20261129 084031.441 INFO             PET2     <<<OCN-TO-ATM leaving Run (phase=RunPhase1)
+20261129 084031.441 INFO             PET2   OCN-TO-ATM: Run extro.
+20261129 084031.445 INFO             PET2   ATM-TO-OCN: Run intro.
+20261129 084031.446 INFO             PET2     >>>ATM-TO-OCN entered Run (phase=RunPhase1)
+20261129 084031.446 INFO             PET2     <<<ATM-TO-OCN leaving Run (phase=RunPhase1)
+20261129 084031.446 INFO             PET2   ATM-TO-OCN: Run extro.
+20261129 084031.446 INFO             PET2   OCN-TO-ATM: Run intro.
+20261129 084031.446 INFO             PET2     >>>OCN-TO-ATM entered Run (phase=RunPhase1)
+20261129 084031.447 INFO             PET2     <<<OCN-TO-ATM leaving Run (phase=RunPhase1)
+20261129 084031.447 INFO             PET2   OCN-TO-ATM: Run extro.
+20261129 084031.459 INFO             PET2   ATM-TO-OCN: Run intro.
+20261129 084031.460 INFO             PET2     >>>ATM-TO-OCN entered Run (phase=RunPhase1)
+20261129 084031.460 INFO             PET2     <<<ATM-TO-OCN leaving Run (phase=RunPhase1)
+20261129 084031.460 INFO             PET2   ATM-TO-OCN: Run extro.
+20261129 084031.460 INFO             PET2   OCN-TO-ATM: Run intro.
+20261129 084031.460 INFO             PET2     >>>OCN-TO-ATM entered Run (phase=RunPhase1)
+20261129 084031.460 INFO             PET2     <<<OCN-TO-ATM leaving Run (phase=RunPhase1)
+20261129 084031.460 INFO             PET2   OCN-TO-ATM: Run extro.
+20261129 084031.472 INFO             PET2   ATM-TO-OCN: Run intro.
+20261129 084031.472 INFO             PET2     >>>ATM-TO-OCN entered Run (phase=RunPhase1)
+20261129 084031.472 INFO             PET2     <<<ATM-TO-OCN leaving Run (phase=RunPhase1)
+20261129 084031.472 INFO             PET2   ATM-TO-OCN: Run extro.
+20261129 084031.473 INFO             PET2   OCN-TO-ATM: Run intro.
+20261129 084031.473 INFO             PET2     >>>OCN-TO-ATM entered Run (phase=RunPhase1)
+20261129 084031.473 INFO             PET2     <<<OCN-TO-ATM leaving Run (phase=RunPhase1)
+20261129 084031.473 INFO             PET2   OCN-TO-ATM: Run extro.
+20261129 084031.479 INFO             PET2   <<<ESMX_Driver: leaving Run (phase=RunPhase1) with current time: 2012 10 24 19  0  0   0
+20261129 084031.479 INFO             PET2 ESMX_Driver: Run extro.
+20261129 084031.480 INFO             PET2 ESMX_Driver: Finalize intro.
+20261129 084031.480 INFO             PET2   >>>ESMX_Driver: entered Finalize (phase=FinalizePhase1) with current time: 2012 10 24 19  0  0   0
+20261129 084031.480 INFO             PET2   Calling Finalize phase 1 for connectorComp: ATM-TO-OCN
+20261129 084031.480 INFO             PET2   ATM-TO-OCN: Finalize intro.
+20261129 084031.480 INFO             PET2   ATM-TO-OCN: Finalize extro.
+20261129 084031.480 INFO             PET2   Calling Finalize phase 1 for connectorComp: OCN-TO-ATM
+20261129 084031.481 INFO             PET2   OCN-TO-ATM: Finalize intro.
+20261129 084031.481 INFO             PET2   OCN-TO-ATM: Finalize extro.
+20261129 084031.481 INFO             PET2   Calling Finalize phase 1 for modelComp: ATM
+20261129 084031.486 INFO             PET2   Calling Finalize phase 1 for modelComp: OCN
+20261129 084031.486 INFO             PET2   Delete modelComp: ATM
+20261129 084031.486 INFO             PET2   Delete modelComp: OCN
+20261129 084031.486 INFO             PET2   Delete connectorComp: ATM-TO-OCN
+20261129 084031.486 INFO             PET2   Delete connectorComp: OCN-TO-ATM
+20261129 084031.486 INFO             PET2   <<<ESMX_Driver: leaving Finalize (phase=FinalizePhase1) with current time: 2012 10 24 19  0  0   0
+20261129 084031.486 INFO             PET2 ESMX_Driver: Finalize extro.
+20261129 084031.486 INFO             PET2 =============================================
+20261129 084031.486 INFO             PET2 ESMX (Earth System Model eXecutable) FINISHED
+20261129 084031.486 INFO             PET2 =============================================
+20261129 084031.486 INFO             PET2  Finalizing ESMF
+20261129 084029.463 INFO             PET3 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261129 084029.463 INFO             PET3 !!! THE ESMF_LOG IS SET TO OUTPUT ALL LOG MESSAGES !!!
+20261129 084029.463 INFO             PET3 !!!     THIS MAY CAUSE SLOWDOWN IN PERFORMANCE     !!!
+20261129 084029.463 INFO             PET3 !!! FOR PRODUCTION RUNS, USE:                      !!!
+20261129 084029.463 INFO             PET3 !!!                   ESMF_LOGKIND_Multi_On_Error  !!!
+20261129 084029.463 INFO             PET3 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+20261129 084029.463 INFO             PET3 Running with ESMF Version   : v9.0.0b20
+20261129 084029.466 INFO             PET3 ESMF library build date/time: "Nov 29 2026" "07:50:11"
+20261129 084029.466 INFO             PET3 ESMF library build location : /usr/local/esmf/esmf-testing/gfortran_14.2.0_mpich_g_develop/esmf
+20261129 084029.466 INFO             PET3 ESMF_COMM                   : mpich
+20261129 084029.466 INFO             PET3 ESMF_MOAB                   : enabled
+20261129 084029.466 INFO             PET3 ESMF_LAPACK                 : enabled
+20261129 084029.466 INFO             PET3 ESMF_NETCDF                 : enabled
+20261129 084029.466 INFO             PET3 ESMF_PNETCDF                : disabled
+20261129 084029.466 INFO             PET3 ESMF_PIO                    : enabled
+20261129 084029.466 INFO             PET3 ESMF_YAMLCPP                : enabled
+20261129 084029.487 INFO             PET3 =============================================
+20261129 084029.487 INFO             PET3 ESMX (Earth System Model eXecutable) STARTING
+20261129 084029.487 INFO             PET3 =============================================
+20261129 084029.516 DEBUG            PET3 Generic SetVM() is executing for: ESMX_Driver
+20261129 084029.524 DEBUG            PET3 Generic SetVM() found no NUOPC Hint for: ESMX_Driver
+20261129 084029.525 DEBUG            PET3 Generic SetVM() therefore is NOT calling ESMF_GridCompSetVMMaxPEs() for: ESMX_Driver
+20261129 084029.550 INFO             PET3 ESMX_Driver: InitializeGeneric intro.
+20261129 084029.550 INFO             PET3   >>>ESMX_Driver: entered Initialize (phase=<none>) without valid internal Clock.
+20261129 084029.550 INFO             PET3   ESMX_Driver: InitializeP0 intro.
+20261129 084029.550 INFO             PET3     >>>ESMX_Driver: entered Initialize (phase=<none>) without valid internal Clock.
+20261129 084029.550 INFO             PET3     <<<ESMX_Driver: leaving Initialize (phase=<none>) without valid internal Clock.
+20261129 084029.550 INFO             PET3   ESMX_Driver: InitializeP0 extro.
+20261129 084029.551 INFO             PET3   ESMX_Driver: InitializeIPDv02p1 intro.
+20261129 084029.551 INFO             PET3     >>>ESMX_Driver: entered Initialize (phase=<none>) without valid internal Clock.
+20261129 084029.567 INFO             PET3     ESMX_Driver - Creating model component ATM with petList of size 4 :
+20261129 084029.567 INFO             PET3           3      2      1      0
+20261129 084029.567 DEBUG            PET3     Generic SetVM() is executing for: ATM
+20261129 084029.567 DEBUG            PET3     Generic SetVM() is calling ESMF_GridCompSetVMMaxPEs() for: ATM with:
+20261129 084029.567 DEBUG            PET3      -             MaxCount =          4
+20261129 084029.567 DEBUG            PET3      -       OpenMpHandling =
+20261129 084029.567 DEBUG            PET3      -     OpenMpNumThreads =         -1
+20261129 084029.567 DEBUG            PET3      -   ForceChildPthreads =          F
+20261129 084029.567 DEBUG            PET3      -  PthreadMinStackSize =         -1
+20261129 084029.605 INFO             PET3     ESMX_Driver - Creating model component OCN with petList of size 3 :
+20261129 084029.605 INFO             PET3           0      1      3
+20261129 084029.605 DEBUG            PET3     Generic SetVM() is executing for: OCN
+20261129 084029.617 INFO             PET3     ATM: InitializeP0 intro.
+20261129 084029.617 INFO             PET3       >>>ATM: entered Initialize (phase=<none>) without valid internal Clock.
+20261129 084029.617 INFO             PET3       <<<ATM: leaving Initialize (phase=<none>) without valid internal Clock.
+20261129 084029.617 INFO             PET3     ATM: InitializeP0 extro.
+20261129 084029.618 INFO             PET3     OCN: InitializeP0 intro.
+20261129 084029.618 INFO             PET3       >>>OCN: entered Initialize (phase=<none>) without valid internal Clock.
+20261129 084029.618 INFO             PET3       <<<OCN: leaving Initialize (phase=<none>) without valid internal Clock.
+20261129 084029.618 INFO             PET3     OCN: InitializeP0 extro.
+20261129 084029.624 INFO             PET3     ESMX_Driver - Creating connector component ATM-TO-OCN with petList of size 4 :
+20261129 084029.624 INFO             PET3           3      2      1      0
+20261129 084029.637 INFO             PET3     ESMX_Driver - Setting Verbosity on created component to: low
+20261129 084029.637 INFO             PET3     ESMX_Driver - Setting Profiling on created component to:          0
+20261129 084029.637 INFO             PET3     ESMX_Driver - Creating connector component OCN-TO-ATM with petList of size 4 :
+20261129 084029.637 INFO             PET3           0      1      3      2
+20261129 084029.651 INFO             PET3     ESMX_Driver - Setting Verbosity on created component to: low
+20261129 084029.651 INFO             PET3     ESMX_Driver - Setting Profiling on created component to:          0
+20261129 084029.655 INFO             PET3     ESMX_Driver: IInitAdvertise intro.
+20261129 084029.655 INFO             PET3       >>>ESMX_Driver: entered Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084029.655 INFO             PET3       <<<ESMX_Driver: leaving Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084029.655 INFO             PET3     ESMX_Driver: IInitAdvertise extro.
+20261129 084029.655 INFO             PET3     ATM: InitializeIPDvXp01 intro.
+20261129 084029.655 INFO             PET3       >>>ATM: entered Initialize (phase=IPDvXp01) without valid internal Clock.
+20261129 084029.660 INFO             PET3       <<<ATM: leaving Initialize (phase=IPDvXp01) without valid internal Clock.
+20261129 084029.660 INFO             PET3     ATM: InitializeIPDvXp01 extro.
+20261129 084029.660 INFO             PET3     OCN: InitializeIPDvXp01 intro.
+20261129 084029.660 INFO             PET3       >>>OCN: entered Initialize (phase=IPDvXp01) without valid internal Clock.
+20261129 084029.675 INFO             PET3       <<<OCN: leaving Initialize (phase=IPDvXp01) without valid internal Clock.
+20261129 084029.675 INFO             PET3     OCN: InitializeIPDvXp01 extro.
+20261129 084029.678 INFO             PET3     ATM-TO-OCN: InitializeIPDv05p1 intro.
+20261129 084029.702 INFO             PET3     ATM-TO-OCN: InitializeIPDv05p1 extro.
+20261129 084029.702 INFO             PET3     OCN-TO-ATM: InitializeIPDv05p1 intro.
+20261129 084029.727 INFO             PET3     OCN-TO-ATM: InitializeIPDv05p1 extro.
+20261129 084029.727 INFO             PET3     ESMX_Driver: IInitAdvertiseFinish intro.
+20261129 084029.727 INFO             PET3       >>>ESMX_Driver: entered Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084029.727 INFO             PET3       <<<ESMX_Driver: leaving Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084029.727 INFO             PET3     ESMX_Driver: IInitAdvertiseFinish extro.
+20261129 084029.727 INFO             PET3     ATM-TO-OCN: InitializeIPDv05p2a intro.
+20261129 084029.764 INFO             PET3     ATM-TO-OCN: InitializeIPDv05p2a extro.
+20261129 084029.764 INFO             PET3     OCN-TO-ATM: InitializeIPDv05p2a intro.
+20261129 084029.790 INFO             PET3     OCN-TO-ATM: InitializeIPDv05p2a extro.
+20261129 084029.790 INFO             PET3     ATM-TO-OCN: InitializeIPDv05p2b intro.
+20261129 084029.811 INFO             PET3     ATM-TO-OCN: InitializeIPDv05p2b extro.
+20261129 084029.811 INFO             PET3     OCN-TO-ATM: InitializeIPDv05p2b intro.
+20261129 084029.832 INFO             PET3     OCN-TO-ATM: InitializeIPDv05p2b extro.
+20261129 084029.832 INFO             PET3     ESMX_Driver: IInitModifyCplLists intro.
+20261129 084029.832 INFO             PET3       >>>ESMX_Driver: entered Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084029.833 INFO             PET3       <<<ESMX_Driver: leaving Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084029.833 INFO             PET3     ESMX_Driver: IInitModifyCplLists extro.
+20261129 084029.833 INFO             PET3     ATM-TO-OCN: InitializeIPDv05p3 intro.
+20261129 084029.865 INFO             PET3     ATM-TO-OCN: InitializeIPDv05p3 extro.
+20261129 084029.865 INFO             PET3     OCN-TO-ATM: InitializeIPDv05p3 intro.
+20261129 084029.882 INFO             PET3     OCN-TO-ATM: InitializeIPDv05p3 extro.
+20261129 084029.882 INFO             PET3     <<<ESMX_Driver: leaving Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084029.882 INFO             PET3   ESMX_Driver: InitializeIPDv02p1 extro.
+20261129 084029.882 INFO             PET3   ESMX_Driver: InitializeIPDv02p3 intro.
+20261129 084029.882 INFO             PET3     >>>ESMX_Driver: entered Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084029.882 INFO             PET3     ESMX_Driver: IInitCheck intro.
+20261129 084029.882 INFO             PET3       >>>ESMX_Driver: entered Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084029.882 INFO             PET3       <<<ESMX_Driver: leaving Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084029.882 INFO             PET3     ESMX_Driver: IInitCheck extro.
+20261129 084029.884 INFO             PET3     ATM: InitializeIPDvXp04 intro.
+20261129 084029.884 INFO             PET3       >>>ATM: entered Initialize (phase=IPDvXp04) without valid internal Clock.
+20261129 084029.890 INFO             PET3       <<<ATM: leaving Initialize (phase=IPDvXp04) without valid internal Clock.
+20261129 084029.890 INFO             PET3     ATM: InitializeIPDvXp04 extro.
+20261129 084029.890 INFO             PET3     OCN: InitializeIPDvXp04 intro.
+20261129 084029.890 INFO             PET3       >>>OCN: entered Initialize (phase=IPDvXp04) without valid internal Clock.
+20261129 084029.973 INFO             PET3       <<<OCN: leaving Initialize (phase=IPDvXp04) without valid internal Clock.
+20261129 084029.973 INFO             PET3     OCN: InitializeIPDvXp04 extro.
+20261129 084029.978 INFO             PET3     ATM-TO-OCN: InitializeIPDv05p4 intro.
+20261129 084030.001 INFO             PET3     ATM-TO-OCN: InitializeIPDv05p4 extro.
+20261129 084030.002 INFO             PET3     OCN-TO-ATM: InitializeIPDv05p4 intro.
+20261129 084030.027 INFO             PET3     OCN-TO-ATM: InitializeIPDv05p4 extro.
+20261129 084030.027 INFO             PET3     ATM-TO-OCN: InitializeIPDv05p5 intro.
+20261129 084030.070 INFO             PET3     ATM-TO-OCN: InitializeIPDv05p5 extro.
+20261129 084030.070 INFO             PET3     OCN-TO-ATM: InitializeIPDv05p5 intro.
+20261129 084030.094 INFO             PET3     OCN-TO-ATM: InitializeIPDv05p5 extro.
+20261129 084030.094 INFO             PET3     ESMX_Driver: IInitRealize intro.
+20261129 084030.094 INFO             PET3       >>>ESMX_Driver: entered Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084030.095 INFO             PET3       <<<ESMX_Driver: leaving Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084030.095 INFO             PET3     ESMX_Driver: IInitRealize extro.
+20261129 084030.097 INFO             PET3     ATM-TO-OCN: InitializeIPDv05p6a intro.
+20261129 084030.148 INFO             PET3     ATM-TO-OCN: InitializeIPDv05p6a extro.
+20261129 084030.148 INFO             PET3     OCN-TO-ATM: InitializeIPDv05p6a intro.
+20261129 084030.165 INFO             PET3     OCN-TO-ATM: InitializeIPDv05p6a extro.
+20261129 084030.166 INFO             PET3     ATM-TO-OCN: InitializeIPDv05p6b intro.
+20261129 084030.825 INFO             PET3     ATM-TO-OCN: InitializeIPDv05p6b extro.
+20261129 084030.825 INFO             PET3     OCN-TO-ATM: InitializeIPDv05p6b intro.
+20261129 084031.413 INFO             PET3     OCN-TO-ATM: InitializeIPDv05p6b extro.
+20261129 084031.414 INFO             PET3     ATM: InitializeIPDvXp07 intro.
+20261129 084031.414 INFO             PET3       >>>ATM: entered Initialize (phase=IPDvXp07) without valid internal Clock.
+20261129 084031.414 INFO             PET3       <<<ATM: leaving Initialize (phase=IPDvXp07) with current time: 2012 10 24 18  0  0   0
+20261129 084031.414 INFO             PET3     ATM: InitializeIPDvXp07 extro.
+20261129 084031.414 INFO             PET3     OCN: InitializeIPDvXp07 intro.
+20261129 084031.414 INFO             PET3       >>>OCN: entered Initialize (phase=IPDvXp07) without valid internal Clock.
+20261129 084031.414 INFO             PET3       <<<OCN: leaving Initialize (phase=IPDvXp07) with current time: 2012 10 24 18  0  0   0
+20261129 084031.414 INFO             PET3     OCN: InitializeIPDvXp07 extro.
+20261129 084031.415 INFO             PET3     <<<ESMX_Driver: leaving Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084031.415 INFO             PET3   ESMX_Driver: InitializeIPDv02p3 extro.
+20261129 084031.415 INFO             PET3   ESMX_Driver: InitializeIPDv02p5 intro.
+20261129 084031.415 INFO             PET3     >>>ESMX_Driver: entered Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084031.415 INFO             PET3     ESMX_Driver: InitializeIPDv02p5Data intro.
+20261129 084031.415 INFO             PET3       >>>ESMX_Driver: entered Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084031.415 INFO             PET3       ESMX_Driver: InternalInitializeComplete intro.
+20261129 084031.415 INFO             PET3         >>>ESMX_Driver: entered Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084031.415 INFO             PET3         <<<ESMX_Driver: leaving Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084031.415 INFO             PET3       ESMX_Driver: InternalInitializeComplete extro.
+20261129 084031.417 INFO             PET3       ATM: InitializeIPDvXp08 intro.
+20261129 084031.417 INFO             PET3         >>>ATM: entered Initialize (phase=IPDv05p8) with current time: 2012 10 24 18  0  0   0
+20261129 084031.421 INFO             PET3         <<<ATM: leaving Initialize (phase=IPDv05p8) with current time: 2012 10 24 18  0  0   0
+20261129 084031.421 INFO             PET3       ATM: InitializeIPDvXp08 extro.
+20261129 084031.421 INFO             PET3       OCN: InitializeIPDv01p5 intro.
+20261129 084031.421 INFO             PET3         >>>OCN: entered Initialize (phase=IPDvXp08) with current time: 2012 10 24 18  0  0   0
+20261129 084031.421 INFO             PET3         <<<OCN: leaving Initialize (phase=IPDvXp08) with current time: 2012 10 24 18  0  0   0
+20261129 084031.421 INFO             PET3       OCN: InitializeIPDv01p5 extro.
+20261129 084031.426 INFO             PET3       ESMX_Driver: loopDataDependentInitialize intro.
+20261129 084031.426 INFO             PET3         >>>ESMX_Driver: entered Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084031.426 INFO             PET3         OCN-TO-ATM: Run intro.
+20261129 084031.426 INFO             PET3           >>>OCN-TO-ATM entered Run (phase=RunPhase1)
+20261129 084031.427 INFO             PET3           <<<OCN-TO-ATM leaving Run (phase=RunPhase1)
+20261129 084031.427 INFO             PET3         OCN-TO-ATM: Run extro.
+20261129 084031.427 INFO             PET3         ATM: InitializeIPDvXp08 intro.
+20261129 084031.427 INFO             PET3           >>>ATM: entered Initialize (phase=IPDv05p8) with current time: 2012 10 24 18  0  0   0
+20261129 084031.429 INFO             PET3           <<<ATM: leaving Initialize (phase=IPDv05p8) with current time: 2012 10 24 18  0  0   0
+20261129 084031.429 INFO             PET3         ATM: InitializeIPDvXp08 extro.
+20261129 084031.437 INFO             PET3         <<<ESMX_Driver: leaving Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084031.437 INFO             PET3       ESMX_Driver: loopDataDependentInitialize extro.
+20261129 084031.437 INFO             PET3       <<<ESMX_Driver: leaving Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084031.437 INFO             PET3     ESMX_Driver: InitializeIPDv02p5Data extro.
+20261129 084031.437 INFO             PET3     <<<ESMX_Driver: leaving Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084031.437 INFO             PET3   ESMX_Driver: InitializeIPDv02p5 extro.
+20261129 084031.438 INFO             PET3   <<<ESMX_Driver: leaving Initialize (phase=<none>) with current time: 2012 10 24 18  0  0   0
+20261129 084031.438 INFO             PET3 ESMX_Driver: InitializeGeneric extro.
+20261129 084031.438 INFO             PET3 ESMX_Driver: Run intro.
+20261129 084031.439 INFO             PET3   >>>ESMX_Driver: entered Run (phase=RunPhase1) with current time: 2012 10 24 18  0  0   0
+20261129 084031.439 INFO             PET3   ATM-TO-OCN: Run intro.
+20261129 084031.439 INFO             PET3     >>>ATM-TO-OCN entered Run (phase=RunPhase1)
+20261129 084031.440 INFO             PET3     <<<ATM-TO-OCN leaving Run (phase=RunPhase1)
+20261129 084031.440 INFO             PET3   ATM-TO-OCN: Run extro.
+20261129 084031.440 INFO             PET3   OCN-TO-ATM: Run intro.
+20261129 084031.440 INFO             PET3     >>>OCN-TO-ATM entered Run (phase=RunPhase1)
+20261129 084031.440 INFO             PET3     <<<OCN-TO-ATM leaving Run (phase=RunPhase1)
+20261129 084031.440 INFO             PET3   OCN-TO-ATM: Run extro.
+20261129 084031.442 INFO             PET3   ATM: Run intro.
+20261129 084031.442 INFO             PET3     >>>ATM: entered Run (phase=RunPhase1) with current time: 2012 10 24 18  0  0   0
+20261129 084031.444 INFO             PET3     <<<ATM: leaving Run (phase=RunPhase1) with current time: 2012 10 24 18 15  0   0
+20261129 084031.444 INFO             PET3   ATM: Run extro.
+20261129 084031.444 INFO             PET3   OCN: Run intro.
+20261129 084031.444 INFO             PET3     >>>OCN: entered Run (phase=RunPhase1) with current time: 2012 10 24 18  0  0   0
+20261129 084031.444 INFO             PET3     LUMO Advance(): --- VMK::log() start -------------------------------------
+20261129 084031.444 INFO             PET3     LUMO Advance(): vm located at: 0x99d1d9880
+20261129 084031.444 INFO             PET3     LUMO Advance(): mpionly=1 threadsflag=0
+20261129 084031.444 INFO             PET3     LUMO Advance(): ssiCount=1 localSsi=0
+20261129 084031.444 INFO             PET3     LUMO Advance(): devCount=0 ssiLocalDevCount=0
+20261129 084031.444 INFO             PET3     LUMO Advance(): petCount=3 ssiLocalPetCount=3
+20261129 084031.444 INFO             PET3     LUMO Advance(): localPet=2 mypthid=0x1fb24e180 ssiLocalPet=2 currentSsiPe=-1
+20261129 084031.444 INFO             PET3     LUMO Advance(): Current system level OMP_NUM_THREADS setting for local PET: 1
+20261129 084031.444 INFO             PET3     LUMO Advance(): Current system level OMP_NUM_PROCS setting for local PET: 8
+20261129 084031.444 INFO             PET3     LUMO Advance(): ESMF level logical PET->PE association (but consider system level affinity pinning!):
+20261129 084031.444 INFO             PET3     LUMO Advance(): PET=0 lpid=0 tid=0 pid=0 peCount=1 accCount=0
+20261129 084031.444 INFO             PET3     LUMO Advance():  PE=0 SSI=0 SSIPE=0
+20261129 084031.444 INFO             PET3     LUMO Advance(): PET=1 lpid=1 tid=0 pid=1 peCount=1 accCount=0
+20261129 084031.444 INFO             PET3     LUMO Advance():  PE=1 SSI=0 SSIPE=1
+20261129 084031.444 INFO             PET3     LUMO Advance(): PET=2 lpid=2 tid=0 pid=3 peCount=1 accCount=0
+20261129 084031.444 INFO             PET3     LUMO Advance():  PE=3 SSI=0 SSIPE=3
+20261129 084031.444 INFO             PET3     LUMO Advance(): --- VMK::log() end ---------------------------------------
+20261129 084031.452 INFO             PET3     LUMO: localPet=   2   thread_num=   0   currentSsiPe=  -1   num_threads=   1   max_threads=   1   num_procs=   8
+20261129 084031.452 INFO             PET3     ------>Advancing LUMO from: 2012 10 24 18  0  0   0
+20261129 084031.452 INFO             PET3     ---------------------> to: 2012 10 24 18  5  0   0
+20261129 084031.452 INFO             PET3     LUMO Advance(): --- VMK::log() start -------------------------------------
+20261129 084031.452 INFO             PET3     LUMO Advance(): vm located at: 0x99d1d9880
+20261129 084031.452 INFO             PET3     LUMO Advance(): mpionly=1 threadsflag=0
+20261129 084031.452 INFO             PET3     LUMO Advance(): ssiCount=1 localSsi=0
+20261129 084031.453 INFO             PET3     LUMO Advance(): devCount=0 ssiLocalDevCount=0
+20261129 084031.453 INFO             PET3     LUMO Advance(): petCount=3 ssiLocalPetCount=3
+20261129 084031.453 INFO             PET3     LUMO Advance(): localPet=2 mypthid=0x1fb24e180 ssiLocalPet=2 currentSsiPe=-1
+20261129 084031.453 INFO             PET3     LUMO Advance(): Current system level OMP_NUM_THREADS setting for local PET: 1
+20261129 084031.453 INFO             PET3     LUMO Advance(): Current system level OMP_NUM_PROCS setting for local PET: 8
+20261129 084031.453 INFO             PET3     LUMO Advance(): ESMF level logical PET->PE association (but consider system level affinity pinning!):
+20261129 084031.453 INFO             PET3     LUMO Advance(): PET=0 lpid=0 tid=0 pid=0 peCount=1 accCount=0
+20261129 084031.453 INFO             PET3     LUMO Advance():  PE=0 SSI=0 SSIPE=0
+20261129 084031.453 INFO             PET3     LUMO Advance(): PET=1 lpid=1 tid=0 pid=1 peCount=1 accCount=0
+20261129 084031.453 INFO             PET3     LUMO Advance():  PE=1 SSI=0 SSIPE=1
+20261129 084031.453 INFO             PET3     LUMO Advance(): PET=2 lpid=2 tid=0 pid=3 peCount=1 accCount=0
+20261129 084031.453 INFO             PET3     LUMO Advance():  PE=3 SSI=0 SSIPE=3
+20261129 084031.453 INFO             PET3     LUMO Advance(): --- VMK::log() end ---------------------------------------
+20261129 084031.453 INFO             PET3     LUMO: localPet=   2   thread_num=   0   currentSsiPe=  -1   num_threads=   1   max_threads=   1   num_procs=   8
+20261129 084031.453 INFO             PET3     ------>Advancing LUMO from: 2012 10 24 18  5  0   0
+20261129 084031.453 INFO             PET3     ---------------------> to: 2012 10 24 18 10  0   0
+20261129 084031.453 INFO             PET3     LUMO Advance(): --- VMK::log() start -------------------------------------
+20261129 084031.453 INFO             PET3     LUMO Advance(): vm located at: 0x99d1d9880
+20261129 084031.453 INFO             PET3     LUMO Advance(): mpionly=1 threadsflag=0
+20261129 084031.453 INFO             PET3     LUMO Advance(): ssiCount=1 localSsi=0
+20261129 084031.453 INFO             PET3     LUMO Advance(): devCount=0 ssiLocalDevCount=0
+20261129 084031.453 INFO             PET3     LUMO Advance(): petCount=3 ssiLocalPetCount=3
+20261129 084031.453 INFO             PET3     LUMO Advance(): localPet=2 mypthid=0x1fb24e180 ssiLocalPet=2 currentSsiPe=-1
+20261129 084031.453 INFO             PET3     LUMO Advance(): Current system level OMP_NUM_THREADS setting for local PET: 1
+20261129 084031.453 INFO             PET3     LUMO Advance(): Current system level OMP_NUM_PROCS setting for local PET: 8
+20261129 084031.453 INFO             PET3     LUMO Advance(): ESMF level logical PET->PE association (but consider system level affinity pinning!):
+20261129 084031.454 INFO             PET3     LUMO Advance(): PET=0 lpid=0 tid=0 pid=0 peCount=1 accCount=0
+20261129 084031.454 INFO             PET3     LUMO Advance():  PE=0 SSI=0 SSIPE=0
+20261129 084031.454 INFO             PET3     LUMO Advance(): PET=1 lpid=1 tid=0 pid=1 peCount=1 accCount=0
+20261129 084031.454 INFO             PET3     LUMO Advance():  PE=1 SSI=0 SSIPE=1
+20261129 084031.454 INFO             PET3     LUMO Advance(): PET=2 lpid=2 tid=0 pid=3 peCount=1 accCount=0
+20261129 084031.454 INFO             PET3     LUMO Advance():  PE=3 SSI=0 SSIPE=3
+20261129 084031.454 INFO             PET3     LUMO Advance(): --- VMK::log() end ---------------------------------------
+20261129 084031.454 INFO             PET3     LUMO: localPet=   2   thread_num=   0   currentSsiPe=  -1   num_threads=   1   max_threads=   1   num_procs=   8
+20261129 084031.454 INFO             PET3     ------>Advancing LUMO from: 2012 10 24 18 10  0   0
+20261129 084031.454 INFO             PET3     ---------------------> to: 2012 10 24 18 15  0   0
+20261129 084031.454 INFO             PET3     <<<OCN: leaving Run (phase=RunPhase1) with current time: 2012 10 24 18 15  0   0
+20261129 084031.454 INFO             PET3   OCN: Run extro.
+20261129 084031.455 INFO             PET3   ATM-TO-OCN: Run intro.
+20261129 084031.455 INFO             PET3     >>>ATM-TO-OCN entered Run (phase=RunPhase1)
+20261129 084031.455 INFO             PET3     <<<ATM-TO-OCN leaving Run (phase=RunPhase1)
+20261129 084031.455 INFO             PET3   ATM-TO-OCN: Run extro.
+20261129 084031.455 INFO             PET3   OCN-TO-ATM: Run intro.
+20261129 084031.455 INFO             PET3     >>>OCN-TO-ATM entered Run (phase=RunPhase1)
+20261129 084031.456 INFO             PET3     <<<OCN-TO-ATM leaving Run (phase=RunPhase1)
+20261129 084031.456 INFO             PET3   OCN-TO-ATM: Run extro.
+20261129 084031.457 INFO             PET3   ATM: Run intro.
+20261129 084031.457 INFO             PET3     >>>ATM: entered Run (phase=RunPhase1) with current time: 2012 10 24 18 15  0   0
+20261129 084031.459 INFO             PET3     <<<ATM: leaving Run (phase=RunPhase1) with current time: 2012 10 24 18 30  0   0
+20261129 084031.459 INFO             PET3   ATM: Run extro.
+20261129 084031.459 INFO             PET3   OCN: Run intro.
+20261129 084031.459 INFO             PET3     >>>OCN: entered Run (phase=RunPhase1) with current time: 2012 10 24 18 15  0   0
+20261129 084031.459 INFO             PET3     LUMO Advance(): --- VMK::log() start -------------------------------------
+20261129 084031.459 INFO             PET3     LUMO Advance(): vm located at: 0x99d1d9880
+20261129 084031.459 INFO             PET3     LUMO Advance(): mpionly=1 threadsflag=0
+20261129 084031.459 INFO             PET3     LUMO Advance(): ssiCount=1 localSsi=0
+20261129 084031.459 INFO             PET3     LUMO Advance(): devCount=0 ssiLocalDevCount=0
+20261129 084031.459 INFO             PET3     LUMO Advance(): petCount=3 ssiLocalPetCount=3
+20261129 084031.459 INFO             PET3     LUMO Advance(): localPet=2 mypthid=0x1fb24e180 ssiLocalPet=2 currentSsiPe=-1
+20261129 084031.459 INFO             PET3     LUMO Advance(): Current system level OMP_NUM_THREADS setting for local PET: 1
+20261129 084031.459 INFO             PET3     LUMO Advance(): Current system level OMP_NUM_PROCS setting for local PET: 8
+20261129 084031.459 INFO             PET3     LUMO Advance(): ESMF level logical PET->PE association (but consider system level affinity pinning!):
+20261129 084031.459 INFO             PET3     LUMO Advance(): PET=0 lpid=0 tid=0 pid=0 peCount=1 accCount=0
+20261129 084031.459 INFO             PET3     LUMO Advance():  PE=0 SSI=0 SSIPE=0
+20261129 084031.459 INFO             PET3     LUMO Advance(): PET=1 lpid=1 tid=0 pid=1 peCount=1 accCount=0
+20261129 084031.459 INFO             PET3     LUMO Advance():  PE=1 SSI=0 SSIPE=1
+20261129 084031.459 INFO             PET3     LUMO Advance(): PET=2 lpid=2 tid=0 pid=3 peCount=1 accCount=0
+20261129 084031.459 INFO             PET3     LUMO Advance():  PE=3 SSI=0 SSIPE=3
+20261129 084031.459 INFO             PET3     LUMO Advance(): --- VMK::log() end ---------------------------------------
+20261129 084031.459 INFO             PET3     LUMO: localPet=   2   thread_num=   0   currentSsiPe=  -1   num_threads=   1   max_threads=   1   num_procs=   8
+20261129 084031.459 INFO             PET3     ------>Advancing LUMO from: 2012 10 24 18 15  0   0
+20261129 084031.459 INFO             PET3     ---------------------> to: 2012 10 24 18 20  0   0
+20261129 084031.459 INFO             PET3     LUMO Advance(): --- VMK::log() start -------------------------------------
+20261129 084031.459 INFO             PET3     LUMO Advance(): vm located at: 0x99d1d9880
+20261129 084031.459 INFO             PET3     LUMO Advance(): mpionly=1 threadsflag=0
+20261129 084031.459 INFO             PET3     LUMO Advance(): ssiCount=1 localSsi=0
+20261129 084031.459 INFO             PET3     LUMO Advance(): devCount=0 ssiLocalDevCount=0
+20261129 084031.459 INFO             PET3     LUMO Advance(): petCount=3 ssiLocalPetCount=3
+20261129 084031.459 INFO             PET3     LUMO Advance(): localPet=2 mypthid=0x1fb24e180 ssiLocalPet=2 currentSsiPe=-1
+20261129 084031.459 INFO             PET3     LUMO Advance(): Current system level OMP_NUM_THREADS setting for local PET: 1
+20261129 084031.459 INFO             PET3     LUMO Advance(): Current system level OMP_NUM_PROCS setting for local PET: 8
+20261129 084031.459 INFO             PET3     LUMO Advance(): ESMF level logical PET->PE association (but consider system level affinity pinning!):
+20261129 084031.459 INFO             PET3     LUMO Advance(): PET=0 lpid=0 tid=0 pid=0 peCount=1 accCount=0
+20261129 084031.459 INFO             PET3     LUMO Advance():  PE=0 SSI=0 SSIPE=0
+20261129 084031.459 INFO             PET3     LUMO Advance(): PET=1 lpid=1 tid=0 pid=1 peCount=1 accCount=0
+20261129 084031.459 INFO             PET3     LUMO Advance():  PE=1 SSI=0 SSIPE=1
+20261129 084031.459 INFO             PET3     LUMO Advance(): PET=2 lpid=2 tid=0 pid=3 peCount=1 accCount=0
+20261129 084031.459 INFO             PET3     LUMO Advance():  PE=3 SSI=0 SSIPE=3
+20261129 084031.459 INFO             PET3     LUMO Advance(): --- VMK::log() end ---------------------------------------
+20261129 084031.459 INFO             PET3     LUMO: localPet=   2   thread_num=   0   currentSsiPe=  -1   num_threads=   1   max_threads=   1   num_procs=   8
+20261129 084031.459 INFO             PET3     ------>Advancing LUMO from: 2012 10 24 18 20  0   0
+20261129 084031.459 INFO             PET3     ---------------------> to: 2012 10 24 18 25  0   0
+20261129 084031.460 INFO             PET3     LUMO Advance(): --- VMK::log() start -------------------------------------
+20261129 084031.460 INFO             PET3     LUMO Advance(): vm located at: 0x99d1d9880
+20261129 084031.460 INFO             PET3     LUMO Advance(): mpionly=1 threadsflag=0
+20261129 084031.460 INFO             PET3     LUMO Advance(): ssiCount=1 localSsi=0
+20261129 084031.460 INFO             PET3     LUMO Advance(): devCount=0 ssiLocalDevCount=0
+20261129 084031.460 INFO             PET3     LUMO Advance(): petCount=3 ssiLocalPetCount=3
+20261129 084031.460 INFO             PET3     LUMO Advance(): localPet=2 mypthid=0x1fb24e180 ssiLocalPet=2 currentSsiPe=-1
+20261129 084031.460 INFO             PET3     LUMO Advance(): Current system level OMP_NUM_THREADS setting for local PET: 1
+20261129 084031.460 INFO             PET3     LUMO Advance(): Current system level OMP_NUM_PROCS setting for local PET: 8
+20261129 084031.460 INFO             PET3     LUMO Advance(): ESMF level logical PET->PE association (but consider system level affinity pinning!):
+20261129 084031.460 INFO             PET3     LUMO Advance(): PET=0 lpid=0 tid=0 pid=0 peCount=1 accCount=0
+20261129 084031.460 INFO             PET3     LUMO Advance():  PE=0 SSI=0 SSIPE=0
+20261129 084031.460 INFO             PET3     LUMO Advance(): PET=1 lpid=1 tid=0 pid=1 peCount=1 accCount=0
+20261129 084031.460 INFO             PET3     LUMO Advance():  PE=1 SSI=0 SSIPE=1
+20261129 084031.460 INFO             PET3     LUMO Advance(): PET=2 lpid=2 tid=0 pid=3 peCount=1 accCount=0
+20261129 084031.460 INFO             PET3     LUMO Advance():  PE=3 SSI=0 SSIPE=3
+20261129 084031.460 INFO             PET3     LUMO Advance(): --- VMK::log() end ---------------------------------------
+20261129 084031.460 INFO             PET3     LUMO: localPet=   2   thread_num=   0   currentSsiPe=  -1   num_threads=   1   max_threads=   1   num_procs=   8
+20261129 084031.460 INFO             PET3     ------>Advancing LUMO from: 2012 10 24 18 25  0   0
+20261129 084031.460 INFO             PET3     ---------------------> to: 2012 10 24 18 30  0   0
+20261129 084031.460 INFO             PET3     <<<OCN: leaving Run (phase=RunPhase1) with current time: 2012 10 24 18 30  0   0
+20261129 084031.460 INFO             PET3   OCN: Run extro.
+20261129 084031.460 INFO             PET3   ATM-TO-OCN: Run intro.
+20261129 084031.460 INFO             PET3     >>>ATM-TO-OCN entered Run (phase=RunPhase1)
+20261129 084031.460 INFO             PET3     <<<ATM-TO-OCN leaving Run (phase=RunPhase1)
+20261129 084031.460 INFO             PET3   ATM-TO-OCN: Run extro.
+20261129 084031.460 INFO             PET3   OCN-TO-ATM: Run intro.
+20261129 084031.460 INFO             PET3     >>>OCN-TO-ATM entered Run (phase=RunPhase1)
+20261129 084031.466 INFO             PET3     <<<OCN-TO-ATM leaving Run (phase=RunPhase1)
+20261129 084031.466 INFO             PET3   OCN-TO-ATM: Run extro.
+20261129 084031.466 INFO             PET3   ATM: Run intro.
+20261129 084031.466 INFO             PET3     >>>ATM: entered Run (phase=RunPhase1) with current time: 2012 10 24 18 30  0   0
+20261129 084031.471 INFO             PET3     <<<ATM: leaving Run (phase=RunPhase1) with current time: 2012 10 24 18 45  0   0
+20261129 084031.471 INFO             PET3   ATM: Run extro.
+20261129 084031.471 INFO             PET3   OCN: Run intro.
+20261129 084031.471 INFO             PET3     >>>OCN: entered Run (phase=RunPhase1) with current time: 2012 10 24 18 30  0   0
+20261129 084031.471 INFO             PET3     LUMO Advance(): --- VMK::log() start -------------------------------------
+20261129 084031.472 INFO             PET3     LUMO Advance(): vm located at: 0x99d1d9880
+20261129 084031.472 INFO             PET3     LUMO Advance(): mpionly=1 threadsflag=0
+20261129 084031.472 INFO             PET3     LUMO Advance(): ssiCount=1 localSsi=0
+20261129 084031.472 INFO             PET3     LUMO Advance(): devCount=0 ssiLocalDevCount=0
+20261129 084031.472 INFO             PET3     LUMO Advance(): petCount=3 ssiLocalPetCount=3
+20261129 084031.472 INFO             PET3     LUMO Advance(): localPet=2 mypthid=0x1fb24e180 ssiLocalPet=2 currentSsiPe=-1
+20261129 084031.472 INFO             PET3     LUMO Advance(): Current system level OMP_NUM_THREADS setting for local PET: 1
+20261129 084031.472 INFO             PET3     LUMO Advance(): Current system level OMP_NUM_PROCS setting for local PET: 8
+20261129 084031.472 INFO             PET3     LUMO Advance(): ESMF level logical PET->PE association (but consider system level affinity pinning!):
+20261129 084031.472 INFO             PET3     LUMO Advance(): PET=0 lpid=0 tid=0 pid=0 peCount=1 accCount=0
+20261129 084031.472 INFO             PET3     LUMO Advance():  PE=0 SSI=0 SSIPE=0
+20261129 084031.472 INFO             PET3     LUMO Advance(): PET=1 lpid=1 tid=0 pid=1 peCount=1 accCount=0
+20261129 084031.472 INFO             PET3     LUMO Advance():  PE=1 SSI=0 SSIPE=1
+20261129 084031.472 INFO             PET3     LUMO Advance(): PET=2 lpid=2 tid=0 pid=3 peCount=1 accCount=0
+20261129 084031.472 INFO             PET3     LUMO Advance():  PE=3 SSI=0 SSIPE=3
+20261129 084031.472 INFO             PET3     LUMO Advance(): --- VMK::log() end ---------------------------------------
+20261129 084031.472 INFO             PET3     LUMO: localPet=   2   thread_num=   0   currentSsiPe=  -1   num_threads=   1   max_threads=   1   num_procs=   8
+20261129 084031.472 INFO             PET3     ------>Advancing LUMO from: 2012 10 24 18 30  0   0
+20261129 084031.472 INFO             PET3     ---------------------> to: 2012 10 24 18 35  0   0
+20261129 084031.472 INFO             PET3     LUMO Advance(): --- VMK::log() start -------------------------------------
+20261129 084031.472 INFO             PET3     LUMO Advance(): vm located at: 0x99d1d9880
+20261129 084031.472 INFO             PET3     LUMO Advance(): mpionly=1 threadsflag=0
+20261129 084031.472 INFO             PET3     LUMO Advance(): ssiCount=1 localSsi=0
+20261129 084031.472 INFO             PET3     LUMO Advance(): devCount=0 ssiLocalDevCount=0
+20261129 084031.472 INFO             PET3     LUMO Advance(): petCount=3 ssiLocalPetCount=3
+20261129 084031.472 INFO             PET3     LUMO Advance(): localPet=2 mypthid=0x1fb24e180 ssiLocalPet=2 currentSsiPe=-1
+20261129 084031.472 INFO             PET3     LUMO Advance(): Current system level OMP_NUM_THREADS setting for local PET: 1
+20261129 084031.472 INFO             PET3     LUMO Advance(): Current system level OMP_NUM_PROCS setting for local PET: 8
+20261129 084031.472 INFO             PET3     LUMO Advance(): ESMF level logical PET->PE association (but consider system level affinity pinning!):
+20261129 084031.472 INFO             PET3     LUMO Advance(): PET=0 lpid=0 tid=0 pid=0 peCount=1 accCount=0
+20261129 084031.472 INFO             PET3     LUMO Advance():  PE=0 SSI=0 SSIPE=0
+20261129 084031.472 INFO             PET3     LUMO Advance(): PET=1 lpid=1 tid=0 pid=1 peCount=1 accCount=0
+20261129 084031.472 INFO             PET3     LUMO Advance():  PE=1 SSI=0 SSIPE=1
+20261129 084031.472 INFO             PET3     LUMO Advance(): PET=2 lpid=2 tid=0 pid=3 peCount=1 accCount=0
+20261129 084031.472 INFO             PET3     LUMO Advance():  PE=3 SSI=0 SSIPE=3
+20261129 084031.472 INFO             PET3     LUMO Advance(): --- VMK::log() end ---------------------------------------
+20261129 084031.472 INFO             PET3     LUMO: localPet=   2   thread_num=   0   currentSsiPe=  -1   num_threads=   1   max_threads=   1   num_procs=   8
+20261129 084031.472 INFO             PET3     ------>Advancing LUMO from: 2012 10 24 18 35  0   0
+20261129 084031.472 INFO             PET3     ---------------------> to: 2012 10 24 18 40  0   0
+20261129 084031.472 INFO             PET3     LUMO Advance(): --- VMK::log() start -------------------------------------
+20261129 084031.472 INFO             PET3     LUMO Advance(): vm located at: 0x99d1d9880
+20261129 084031.472 INFO             PET3     LUMO Advance(): mpionly=1 threadsflag=0
+20261129 084031.472 INFO             PET3     LUMO Advance(): ssiCount=1 localSsi=0
+20261129 084031.472 INFO             PET3     LUMO Advance(): devCount=0 ssiLocalDevCount=0
+20261129 084031.472 INFO             PET3     LUMO Advance(): petCount=3 ssiLocalPetCount=3
+20261129 084031.472 INFO             PET3     LUMO Advance(): localPet=2 mypthid=0x1fb24e180 ssiLocalPet=2 currentSsiPe=-1
+20261129 084031.472 INFO             PET3     LUMO Advance(): Current system level OMP_NUM_THREADS setting for local PET: 1
+20261129 084031.472 INFO             PET3     LUMO Advance(): Current system level OMP_NUM_PROCS setting for local PET: 8
+20261129 084031.472 INFO             PET3     LUMO Advance(): ESMF level logical PET->PE association (but consider system level affinity pinning!):
+20261129 084031.472 INFO             PET3     LUMO Advance(): PET=0 lpid=0 tid=0 pid=0 peCount=1 accCount=0
+20261129 084031.472 INFO             PET3     LUMO Advance():  PE=0 SSI=0 SSIPE=0
+20261129 084031.472 INFO             PET3     LUMO Advance(): PET=1 lpid=1 tid=0 pid=1 peCount=1 accCount=0
+20261129 084031.472 INFO             PET3     LUMO Advance():  PE=1 SSI=0 SSIPE=1
+20261129 084031.472 INFO             PET3     LUMO Advance(): PET=2 lpid=2 tid=0 pid=3 peCount=1 accCount=0
+20261129 084031.472 INFO             PET3     LUMO Advance():  PE=3 SSI=0 SSIPE=3
+20261129 084031.472 INFO             PET3     LUMO Advance(): --- VMK::log() end ---------------------------------------
+20261129 084031.472 INFO             PET3     LUMO: localPet=   2   thread_num=   0   currentSsiPe=  -1   num_threads=   1   max_threads=   1   num_procs=   8
+20261129 084031.472 INFO             PET3     ------>Advancing LUMO from: 2012 10 24 18 40  0   0
+20261129 084031.472 INFO             PET3     ---------------------> to: 2012 10 24 18 45  0   0
+20261129 084031.472 INFO             PET3     <<<OCN: leaving Run (phase=RunPhase1) with current time: 2012 10 24 18 45  0   0
+20261129 084031.472 INFO             PET3   OCN: Run extro.
+20261129 084031.472 INFO             PET3   ATM-TO-OCN: Run intro.
+20261129 084031.472 INFO             PET3     >>>ATM-TO-OCN entered Run (phase=RunPhase1)
+20261129 084031.472 INFO             PET3     <<<ATM-TO-OCN leaving Run (phase=RunPhase1)
+20261129 084031.472 INFO             PET3   ATM-TO-OCN: Run extro.
+20261129 084031.472 INFO             PET3   OCN-TO-ATM: Run intro.
+20261129 084031.472 INFO             PET3     >>>OCN-TO-ATM entered Run (phase=RunPhase1)
+20261129 084031.477 INFO             PET3     <<<OCN-TO-ATM leaving Run (phase=RunPhase1)
+20261129 084031.477 INFO             PET3   OCN-TO-ATM: Run extro.
+20261129 084031.477 INFO             PET3   ATM: Run intro.
+20261129 084031.477 INFO             PET3     >>>ATM: entered Run (phase=RunPhase1) with current time: 2012 10 24 18 45  0   0
+20261129 084031.479 INFO             PET3     <<<ATM: leaving Run (phase=RunPhase1) with current time: 2012 10 24 19  0  0   0
+20261129 084031.479 INFO             PET3   ATM: Run extro.
+20261129 084031.479 INFO             PET3   OCN: Run intro.
+20261129 084031.479 INFO             PET3     >>>OCN: entered Run (phase=RunPhase1) with current time: 2012 10 24 18 45  0   0
+20261129 084031.479 INFO             PET3     LUMO Advance(): --- VMK::log() start -------------------------------------
+20261129 084031.479 INFO             PET3     LUMO Advance(): vm located at: 0x99d1d9880
+20261129 084031.479 INFO             PET3     LUMO Advance(): mpionly=1 threadsflag=0
+20261129 084031.479 INFO             PET3     LUMO Advance(): ssiCount=1 localSsi=0
+20261129 084031.479 INFO             PET3     LUMO Advance(): devCount=0 ssiLocalDevCount=0
+20261129 084031.479 INFO             PET3     LUMO Advance(): petCount=3 ssiLocalPetCount=3
+20261129 084031.479 INFO             PET3     LUMO Advance(): localPet=2 mypthid=0x1fb24e180 ssiLocalPet=2 currentSsiPe=-1
+20261129 084031.479 INFO             PET3     LUMO Advance(): Current system level OMP_NUM_THREADS setting for local PET: 1
+20261129 084031.479 INFO             PET3     LUMO Advance(): Current system level OMP_NUM_PROCS setting for local PET: 8
+20261129 084031.479 INFO             PET3     LUMO Advance(): ESMF level logical PET->PE association (but consider system level affinity pinning!):
+20261129 084031.479 INFO             PET3     LUMO Advance(): PET=0 lpid=0 tid=0 pid=0 peCount=1 accCount=0
+20261129 084031.479 INFO             PET3     LUMO Advance():  PE=0 SSI=0 SSIPE=0
+20261129 084031.479 INFO             PET3     LUMO Advance(): PET=1 lpid=1 tid=0 pid=1 peCount=1 accCount=0
+20261129 084031.479 INFO             PET3     LUMO Advance():  PE=1 SSI=0 SSIPE=1
+20261129 084031.479 INFO             PET3     LUMO Advance(): PET=2 lpid=2 tid=0 pid=3 peCount=1 accCount=0
+20261129 084031.479 INFO             PET3     LUMO Advance():  PE=3 SSI=0 SSIPE=3
+20261129 084031.479 INFO             PET3     LUMO Advance(): --- VMK::log() end ---------------------------------------
+20261129 084031.479 INFO             PET3     LUMO: localPet=   2   thread_num=   0   currentSsiPe=  -1   num_threads=   1   max_threads=   1   num_procs=   8
+20261129 084031.479 INFO             PET3     ------>Advancing LUMO from: 2012 10 24 18 45  0   0
+20261129 084031.479 INFO             PET3     ---------------------> to: 2012 10 24 18 50  0   0
+20261129 084031.479 INFO             PET3     LUMO Advance(): --- VMK::log() start -------------------------------------
+20261129 084031.479 INFO             PET3     LUMO Advance(): vm located at: 0x99d1d9880
+20261129 084031.479 INFO             PET3     LUMO Advance(): mpionly=1 threadsflag=0
+20261129 084031.479 INFO             PET3     LUMO Advance(): ssiCount=1 localSsi=0
+20261129 084031.479 INFO             PET3     LUMO Advance(): devCount=0 ssiLocalDevCount=0
+20261129 084031.479 INFO             PET3     LUMO Advance(): petCount=3 ssiLocalPetCount=3
+20261129 084031.479 INFO             PET3     LUMO Advance(): localPet=2 mypthid=0x1fb24e180 ssiLocalPet=2 currentSsiPe=-1
+20261129 084031.479 INFO             PET3     LUMO Advance(): Current system level OMP_NUM_THREADS setting for local PET: 1
+20261129 084031.479 INFO             PET3     LUMO Advance(): Current system level OMP_NUM_PROCS setting for local PET: 8
+20261129 084031.479 INFO             PET3     LUMO Advance(): ESMF level logical PET->PE association (but consider system level affinity pinning!):
+20261129 084031.479 INFO             PET3     LUMO Advance(): PET=0 lpid=0 tid=0 pid=0 peCount=1 accCount=0
+20261129 084031.479 INFO             PET3     LUMO Advance():  PE=0 SSI=0 SSIPE=0
+20261129 084031.479 INFO             PET3     LUMO Advance(): PET=1 lpid=1 tid=0 pid=1 peCount=1 accCount=0
+20261129 084031.479 INFO             PET3     LUMO Advance():  PE=1 SSI=0 SSIPE=1
+20261129 084031.479 INFO             PET3     LUMO Advance(): PET=2 lpid=2 tid=0 pid=3 peCount=1 accCount=0
+20261129 084031.479 INFO             PET3     LUMO Advance():  PE=3 SSI=0 SSIPE=3
+20261129 084031.480 INFO             PET3     LUMO Advance(): --- VMK::log() end ---------------------------------------
+20261129 084031.480 INFO             PET3     LUMO: localPet=   2   thread_num=   0   currentSsiPe=  -1   num_threads=   1   max_threads=   1   num_procs=   8
+20261129 084031.480 INFO             PET3     ------>Advancing LUMO from: 2012 10 24 18 50  0   0
+20261129 084031.480 INFO             PET3     ---------------------> to: 2012 10 24 18 55  0   0
+20261129 084031.480 INFO             PET3     LUMO Advance(): --- VMK::log() start -------------------------------------
+20261129 084031.480 INFO             PET3     LUMO Advance(): vm located at: 0x99d1d9880
+20261129 084031.480 INFO             PET3     LUMO Advance(): mpionly=1 threadsflag=0
+20261129 084031.480 INFO             PET3     LUMO Advance(): ssiCount=1 localSsi=0
+20261129 084031.480 INFO             PET3     LUMO Advance(): devCount=0 ssiLocalDevCount=0
+20261129 084031.480 INFO             PET3     LUMO Advance(): petCount=3 ssiLocalPetCount=3
+20261129 084031.480 INFO             PET3     LUMO Advance(): localPet=2 mypthid=0x1fb24e180 ssiLocalPet=2 currentSsiPe=-1
+20261129 084031.480 INFO             PET3     LUMO Advance(): Current system level OMP_NUM_THREADS setting for local PET: 1
+20261129 084031.480 INFO             PET3     LUMO Advance(): Current system level OMP_NUM_PROCS setting for local PET: 8
+20261129 084031.480 INFO             PET3     LUMO Advance(): ESMF level logical PET->PE association (but consider system level affinity pinning!):
+20261129 084031.480 INFO             PET3     LUMO Advance(): PET=0 lpid=0 tid=0 pid=0 peCount=1 accCount=0
+20261129 084031.480 INFO             PET3     LUMO Advance():  PE=0 SSI=0 SSIPE=0
+20261129 084031.480 INFO             PET3     LUMO Advance(): PET=1 lpid=1 tid=0 pid=1 peCount=1 accCount=0
+20261129 084031.480 INFO             PET3     LUMO Advance():  PE=1 SSI=0 SSIPE=1
+20261129 084031.480 INFO             PET3     LUMO Advance(): PET=2 lpid=2 tid=0 pid=3 peCount=1 accCount=0
+20261129 084031.480 INFO             PET3     LUMO Advance():  PE=3 SSI=0 SSIPE=3
+20261129 084031.480 INFO             PET3     LUMO Advance(): --- VMK::log() end ---------------------------------------
+20261129 084031.480 INFO             PET3     LUMO: localPet=   2   thread_num=   0   currentSsiPe=  -1   num_threads=   1   max_threads=   1   num_procs=   8
+20261129 084031.480 INFO             PET3     ------>Advancing LUMO from: 2012 10 24 18 55  0   0
+20261129 084031.480 INFO             PET3     ---------------------> to: 2012 10 24 19  0  0   0
+20261129 084031.480 INFO             PET3     <<<OCN: leaving Run (phase=RunPhase1) with current time: 2012 10 24 19  0  0   0
+20261129 084031.480 INFO             PET3   OCN: Run extro.
+20261129 084031.480 INFO             PET3   <<<ESMX_Driver: leaving Run (phase=RunPhase1) with current time: 2012 10 24 19  0  0   0
+20261129 084031.480 INFO             PET3 ESMX_Driver: Run extro.
+20261129 084031.480 INFO             PET3 ESMX_Driver: Finalize intro.
+20261129 084031.480 INFO             PET3   >>>ESMX_Driver: entered Finalize (phase=FinalizePhase1) with current time: 2012 10 24 19  0  0   0
+20261129 084031.480 INFO             PET3   Calling Finalize phase 1 for connectorComp: ATM-TO-OCN
+20261129 084031.480 INFO             PET3   ATM-TO-OCN: Finalize intro.
+20261129 084031.480 INFO             PET3   ATM-TO-OCN: Finalize extro.
+20261129 084031.480 INFO             PET3   Calling Finalize phase 1 for connectorComp: OCN-TO-ATM
+20261129 084031.480 INFO             PET3   OCN-TO-ATM: Finalize intro.
+20261129 084031.480 INFO             PET3   OCN-TO-ATM: Finalize extro.
+20261129 084031.480 INFO             PET3   Calling Finalize phase 1 for modelComp: ATM
+20261129 084031.485 INFO             PET3   ATM: Finalize intro.
+20261129 084031.485 INFO             PET3     >>>ATM: entered Finalize (phase=FinalizePhase1) with current time: 2012 10 24 19  0  0   0
+20261129 084031.485 INFO             PET3     <<<ATM: leaving Finalize (phase=FinalizePhase1) with current time: 2012 10 24 19  0  0   0
+20261129 084031.486 INFO             PET3   ATM: Finalize extro.
+20261129 084031.492 INFO             PET3   Calling Finalize phase 1 for modelComp: OCN
+20261129 084031.494 INFO             PET3   OCN: Finalize intro.
+20261129 084031.494 INFO             PET3     >>>OCN: entered Finalize (phase=FinalizePhase1) with current time: 2012 10 24 19  0  0   0
+20261129 084031.494 INFO             PET3     <<<OCN: leaving Finalize (phase=FinalizePhase1) with current time: 2012 10 24 19  0  0   0
+20261129 084031.494 INFO             PET3   OCN: Finalize extro.
+20261129 084031.494 INFO             PET3   Delete modelComp: ATM
+20261129 084031.494 INFO             PET3   Delete modelComp: OCN
+20261129 084031.494 INFO             PET3   Delete connectorComp: ATM-TO-OCN
+20261129 084031.494 INFO             PET3   Delete connectorComp: OCN-TO-ATM
+20261129 084031.494 INFO             PET3   <<<ESMX_Driver: leaving Finalize (phase=FinalizePhase1) with current time: 2012 10 24 19  0  0   0
+20261129 084031.494 INFO             PET3 ESMX_Driver: Finalize extro.
+20261129 084031.494 INFO             PET3 =============================================
+20261129 084031.494 INFO             PET3 ESMX (Earth System Model eXecutable) FINISHED
+20261129 084031.494 INFO             PET3 =============================================
+20261129 084031.494 INFO             PET3  Finalizing ESMF

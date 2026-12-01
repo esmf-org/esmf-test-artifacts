@@ -1,4 +1,14 @@
-2026-11-30 03:28:55
+2026-12-01 03:24:25
+Beginning Test, file ESMC_ArrayUTest.c, line 46
+Beginning Test, file ESMC_ArrayUTest.c, line 46NUMBER_OF_PROCESSORS 4
+PASS ArraySpecSet, ESMC_ArrayUTest.c, line 55
+PASS Set up minIndex, ESMC_ArrayUTest.c, line 65
+PASS Set up maxIndex, ESMC_ArrayUTest.c, line 76
+Beginning Test, file ESMC_ArrayUTest.c, line 46
+Beginning Test, file ESMC_ArrayUTest.c, line 46NUMBER_OF_PROCESSORS 4
+PASS ArraySpecSet, ESMC_ArrayUTest.c, line 55
+PASS Set up minIndex, ESMC_ArrayUTest.c, line 65
+PASS Set up maxIndex, ESMC_ArrayUTest.c, line 76
 Beginning Test, file ESMC_ArrayUTest.c, line 46
 Beginning Test, file ESMC_ArrayUTest.c, line 46NUMBER_OF_PROCESSORS 4
 PASS ArraySpecSet, ESMC_ArrayUTest.c, line 55
@@ -10,26 +20,9 @@ PASS ArraySpecSet, ESMC_ArrayUTest.c, line 55
 PASS Set up minIndex, ESMC_ArrayUTest.c, line 65
 PASS Set up maxIndex, ESMC_ArrayUTest.c, line 76
 PASS Create 5 x 10 ESMC_DistGrid object, ESMC_ArrayUTest.c, line 84
-Beginning Test, file ESMC_ArrayUTest.c, line 46
-Beginning Test, file ESMC_ArrayUTest.c, line 46NUMBER_OF_PROCESSORS 4
-PASS ArraySpecSet, ESMC_ArrayUTest.c, line 55
-PASS Set up minIndex, ESMC_ArrayUTest.c, line 65
-PASS Set up maxIndex, ESMC_ArrayUTest.c, line 76
-Beginning Test, file ESMC_ArrayUTest.c, line 46
-Beginning Test, file ESMC_ArrayUTest.c, line 46NUMBER_OF_PROCESSORS 4
-PASS ArraySpecSet, ESMC_ArrayUTest.c, line 55
-PASS Set up minIndex, ESMC_ArrayUTest.c, line 65
-PASS Set up maxIndex, ESMC_ArrayUTest.c, line 76
 PASS Create 5 x 10 ESMC_DistGrid object, ESMC_ArrayUTest.c, line 84
 PASS Create 5 x 10 ESMC_DistGrid object, ESMC_ArrayUTest.c, line 84
 PASS Create 5 x 10 ESMC_DistGrid object, ESMC_ArrayUTest.c, line 84
-PASS Create ESMC_Array object, ESMC_ArrayUTest.c, line 96
-PASS Get localDECount from ESMC_Array object, ESMC_ArrayUTest.c, line 105
---- ESMCI::Array::print start ---
- Base name    = array1
- Status: Base = Ready,  object = Ready
- Proxy        = no
- Root Info (Attributes):
 PASS Create ESMC_Array object, ESMC_ArrayUTest.c, line 96
 PASS Get localDECount from ESMC_Array object, ESMC_ArrayUTest.c, line 105
 PASS Create ESMC_Array object, ESMC_ArrayUTest.c, line 96
@@ -39,14 +32,6 @@ PASS Get localDECount from ESMC_Array object, ESMC_ArrayUTest.c, line 105
  Status: Base = Ready,  object = Ready
  Proxy        = no
  Root Info (Attributes):
-{
-  "ESMF": {
-    "Instance": {
-      "NamedAliasCount": 0
-    }
-  }
-PASS Create ESMC_Array object, ESMC_ArrayUTest.c, line 96
-PASS Get localDECount from ESMC_Array object, ESMC_ArrayUTest.c, line 105
 --- ESMCI::Array::print start ---
  Base name    = array1
  Status: Base = Ready,  object = Ready
@@ -64,6 +49,15 @@ PASS Get localDECount from ESMC_Array object, ESMC_ArrayUTest.c, line 105
       "NamedAliasCount": 0
     }
   }
+PASS Create ESMC_Array object, ESMC_ArrayUTest.c, line 96
+PASS Get localDECount from ESMC_Array object, ESMC_ArrayUTest.c, line 105
+PASS Create ESMC_Array object, ESMC_ArrayUTest.c, line 96
+PASS Get localDECount from ESMC_Array object, ESMC_ArrayUTest.c, line 105
+--- ESMCI::Array::print start ---
+ Base name    = array1
+ Status: Base = Ready,  object = Ready
+ Proxy        = no
+ Root Info (Attributes):
 PASS Print ESMC_Array object, ESMC_ArrayUTest.c, line 113
 PASS Destroy ESMC_DistGrid object, ESMC_ArrayUTest.c, line 121
 --- ESMCI::Array::print start ---
@@ -80,13 +74,19 @@ PASS Destroy ESMC_DistGrid object, ESMC_ArrayUTest.c, line 121
 PASS Print ESMC_Array object, ESMC_ArrayUTest.c, line 113
 PASS Destroy ESMC_DistGrid object, ESMC_ArrayUTest.c, line 121
 PASS Destroy ESMC_Array object, ESMC_ArrayUTest.c, line 129
-PASS Print ESMC_Array object, ESMC_ArrayUTest.c, line 113
-PASS Destroy ESMC_DistGrid object, ESMC_ArrayUTest.c, line 121
+{
+  "ESMF": {
+    "Instance": {
+      "NamedAliasCount": 0
+    }
+  }
 PASS Destroy ESMC_Array object, ESMC_ArrayUTest.c, line 129
 Ending Test, file ESMC_ArrayUTest.c, line 133
+Ending Test, file ESMC_ArrayUTest.c, line 133
 PASS Print ESMC_Array object, ESMC_ArrayUTest.c, line 113
 PASS Destroy ESMC_DistGrid object, ESMC_ArrayUTest.c, line 121
-Ending Test, file ESMC_ArrayUTest.c, line 133
+PASS Print ESMC_Array object, ESMC_ArrayUTest.c, line 113
+PASS Destroy ESMC_DistGrid object, ESMC_ArrayUTest.c, line 121
 PASS Destroy ESMC_Array object, ESMC_ArrayUTest.c, line 129
 Ending Test, file ESMC_ArrayUTest.c, line 133
 PASS Destroy ESMC_Array object, ESMC_ArrayUTest.c, line 129
@@ -96,9 +96,53 @@ Ending Test, file ESMC_ArrayUTest.c, line 133
 DistGrid dimCount = 2
 deCount = 4
 localDeCount = 1
+~ local data in LocalArray for DE 1 ~
+LocalArrayPrint: Array at address 0x57f970:
+            rank = 2, typekind = 3, base_addr = 0x7f99e72bbd00
+            dim[0] = 1  dim[1] = 10  
+  Integer, *4, Dim 2, Data values:
+( 1, 1) =  -416564032
+( 1, 2) =  32665
+( 1, 3) =  544240928
+( 1, 4) =  1232626029
+( 1, 5) =  2019910766
+( 1, 6) =  1397039148
+( 1, 7) =  1096762189
+( 1, 8) =  2036429426
+( 1, 9) =  1936020565
+( 1,10) =  744697460
+--- ESMCI::Array::print end ---
+Ending Test, file ESMC_ArrayUTest.c, line 133 PET 1 Test Elapsed Time 1.022 msec.
+}Array typekind/rank: Integer*4 / 2 
+~ lower class' values ~
+DistGrid dimCount = 2
+deCount = 4
+localDeCount = 1
+~ local data in LocalArray for DE 3 ~
+LocalArrayPrint: Array at address 0x57f970:
+            rank = 2, typekind = 3, base_addr = 0x7f2075c33d00
+            dim[0] = 1  dim[1] = 10  
+  Integer, *4, Dim 2, Data values:
+( 1, 1) =  1975729344
+( 1, 2) =  32544
+( 1, 3) =  544240928
+( 1, 4) =  1232626029
+( 1, 5) =  2019910766
+( 1, 6) =  1397039148
+( 1, 7) =  1096762189
+( 1, 8) =  2036429426
+( 1, 9) =  1936020565
+( 1,10) =  744697460
+--- ESMCI::Array::print end ---
+Ending Test, file ESMC_ArrayUTest.c, line 133 PET 3 Test Elapsed Time 1.01 msec.
+}Array typekind/rank: Integer*4 / 2 
+~ lower class' values ~
+DistGrid dimCount = 2
+deCount = 4
+localDeCount = 1
 ~ local data in LocalArray for DE 0 ~
 LocalArrayPrint: Array at address 0x580130:
-            rank = 2, typekind = 3, base_addr = 0x7fe7ac483fa0
+            rank = 2, typekind = 3, base_addr = 0x7fd86fcf3fa0
             dim[0] = 2  dim[1] = 10  
   Integer, *4, Dim 2, Data values:
 ( 1, 1) =  1397965136
@@ -122,7 +166,7 @@ LocalArrayPrint: Array at address 0x580130:
 ( 1,10) =  1718448997
 ( 2,10) =  0
 --- ESMCI::Array::print end ---
-Ending Test, file ESMC_ArrayUTest.c, line 133 PET 0 Test Elapsed Time 1.019 msec.
+Ending Test, file ESMC_ArrayUTest.c, line 133 PET 0 Test Elapsed Time 0.976 msec.
 }Array typekind/rank: Integer*4 / 2 
 ~ lower class' values ~
 DistGrid dimCount = 2
@@ -130,11 +174,11 @@ deCount = 4
 localDeCount = 1
 ~ local data in LocalArray for DE 2 ~
 LocalArrayPrint: Array at address 0x57fb80:
-            rank = 2, typekind = 3, base_addr = 0x7fcb5e86bd00
+            rank = 2, typekind = 3, base_addr = 0x7fc5e910bd00
             dim[0] = 1  dim[1] = 10  
   Integer, *4, Dim 2, Data values:
-( 1, 1) =  1585888448
-( 1, 2) =  32715
+( 1, 1) =  -384779072
+( 1, 2) =  32709
 ( 1, 3) =  544240928
 ( 1, 4) =  1232626029
 ( 1, 5) =  2019910766
@@ -144,48 +188,4 @@ LocalArrayPrint: Array at address 0x57fb80:
 ( 1, 9) =  1936020565
 ( 1,10) =  744697460
 --- ESMCI::Array::print end ---
-Ending Test, file ESMC_ArrayUTest.c, line 133 PET 2 Test Elapsed Time 1.029 msec.
-}Array typekind/rank: Integer*4 / 2 
-~ lower class' values ~
-DistGrid dimCount = 2
-deCount = 4
-localDeCount = 1
-~ local data in LocalArray for DE 3 ~
-LocalArrayPrint: Array at address 0x57f970:
-            rank = 2, typekind = 3, base_addr = 0x7f9bd37f3d00
-            dim[0] = 1  dim[1] = 10  
-  Integer, *4, Dim 2, Data values:
-( 1, 1) =  -746636096
-( 1, 2) =  32667
-( 1, 3) =  544240928
-( 1, 4) =  1232626029
-( 1, 5) =  2019910766
-( 1, 6) =  1397039148
-( 1, 7) =  1096762189
-( 1, 8) =  2036429426
-( 1, 9) =  1936020565
-( 1,10) =  744697460
---- ESMCI::Array::print end ---
-Ending Test, file ESMC_ArrayUTest.c, line 133 PET 3 Test Elapsed Time 1.031 msec.
-}Array typekind/rank: Integer*4 / 2 
-~ lower class' values ~
-DistGrid dimCount = 2
-deCount = 4
-localDeCount = 1
-~ local data in LocalArray for DE 1 ~
-LocalArrayPrint: Array at address 0x57f970:
-            rank = 2, typekind = 3, base_addr = 0x7f3ba52abd00
-            dim[0] = 1  dim[1] = 10  
-  Integer, *4, Dim 2, Data values:
-( 1, 1) =  -1523925824
-( 1, 2) =  32571
-( 1, 3) =  544240928
-( 1, 4) =  1232626029
-( 1, 5) =  2019910766
-( 1, 6) =  1397039148
-( 1, 7) =  1096762189
-( 1, 8) =  2036429426
-( 1, 9) =  1936020565
-( 1,10) =  744697460
---- ESMCI::Array::print end ---
-Ending Test, file ESMC_ArrayUTest.c, line 133 PET 1 Test Elapsed Time 1.356 msec.
+Ending Test, file ESMC_ArrayUTest.c, line 133 PET 2 Test Elapsed Time 1.221 msec.

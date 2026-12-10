@@ -1,0 +1,32 @@
+2026-12-09 22:23:38
+  Beginning Test, file ESMF_FieldStressUTest.F90, line 51
+  NUMBER_OF_PROCESSORS           1
+  PASS  Create a simple Field, repeat 10 times, ESMF_FieldStressUTest.F90, line 61
+  PASS  Create a simple Field, repeat 100 times, ESMF_FieldStressUTest.F90, line 69
+  PASS  Create a simple Field, repeat 1000 times, ESMF_FieldStressUTest.F90, line 77
+  PASS  Create a simple Field, repeat 10000 times, ESMF_FieldStressUTest.F90, line 85
+  Ending Test, file ESMF_FieldStressUTest.F90, line 88
+[cgdm-green:20411] *** Process received signal ***
+[cgdm-green:20411] Signal: Segmentation fault: 11 (11)
+[cgdm-green:20411] Signal code: Invalid permissions (2)
+[cgdm-green:20411] Failing at address: 0x0
+[cgdm-green:20411] [ 0] 0   libsystem_platform.dylib            0x0000000188182744 _sigtramp + 56
+[cgdm-green:20411] [ 1] 0   libpmix.2.dylib                     0x0000000104e79648 PMIx_Finalize + 2180
+[cgdm-green:20411] [ 2] 0   libmpi.40.dylib                     0x000000010482db8c ompi_rte_finalize + 328
+[cgdm-green:20411] [ 3] 0   libmpi.40.dylib                     0x0000000104830b44 ompi_mpi_instance_finalize_common + 1196
+[cgdm-green:20411] [ 4] 0   libmpi.40.dylib                     0x0000000104830e7c ompi_mpi_instance_finalize + 156
+[cgdm-green:20411] [ 5] 0   libmpi.40.dylib                     0x000000010482a7e8 ompi_mpi_finalize + 776
+[cgdm-green:20411] [ 6] 0   libesmf.dylib                       0x00000001089ff394 _ZN5ESMCI3VMK8finalizeEi + 1260
+[cgdm-green:20411] [ 7] 0   libesmf.dylib                       0x00000001089f26f0 _ZN5ESMCI2VM8finalizeEP12ESMC_LogicalPi + 4712
+[cgdm-green:20411] [ 8] 0   libesmf.dylib                       0x0000000108a26a98 c_esmc_vmfinalize_ + 104
+[cgdm-green:20411] [ 9] 0   libesmf.dylib                       0x000000010986e944 __esmf_vmmod_MOD_esmf_vmfinalize + 64
+[cgdm-green:20411] [10] 0   libesmf.dylib                       0x000000010959d8a4 __esmf_initmod_MOD_esmf_finalize + 1844
+[cgdm-green:20411] [11] 0   libesmf.dylib                       0x0000000109816208 __esmf_testmod_MOD_esmf_testend + 792
+[cgdm-green:20411] [12] 0   ESMF_FieldStressUTest               0x0000000104065a84 MAIN__ + 1384
+[cgdm-green:20411] [13] 0   ESMF_FieldStressUTest               0x0000000104065ac8 main + 48
+[cgdm-green:20411] [14] 0   dyld                                0x0000000187dad4e4 start + 6992
+[cgdm-green:20411] *** End of error message ***
+--------------------------------------------------------------------------
+prterun noticed that process rank 0 with PID 20411 on node cgdm-green exited on
+signal 11 (Segmentation fault: 11).
+--------------------------------------------------------------------------

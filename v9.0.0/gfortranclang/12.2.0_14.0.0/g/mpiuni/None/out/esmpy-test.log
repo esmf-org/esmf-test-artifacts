@@ -1,0 +1,8 @@
+find . -name "*ESMF_LogFile*" -exec rm -f {} \; || :
+find . -name "*.report.json" -exec rm -rf {} \; || :
+find . -name "*-summary.json" -exec rm -rf {} \; || :
+find . -name "*.test" -exec rm -rf {} \; || :
+bash src/esmpy/test/test_all.bash "/Users/sacks/projects/scratch/esmf-testing/gfortranclang_12.2.0_14.0.0_mpiuni_g_v9.0.0/esmf/src/Infrastructure/stubs/mpiuni/mpirun"
+Testing ESMPy 9.0.0
+/Users/sacks/projects/scratch/esmf-testing/gfortranclang_12.2.0_14.0.0_mpiuni_g_v9.0.0/esmf/src/Infrastructure/stubs/mpiuni/mpirun -np 1 python3 -m pytest -vs --json-report --json-report-summary --json-report-file esmpy9.0.0-petx1-summary.json > esmpy9.0.0-petx1.test 2>&1
+Report is in esmpy9.0.0-petx1.test

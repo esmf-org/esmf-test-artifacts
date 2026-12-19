@@ -1,8 +1,9 @@
-2026-12-18 03:07:20
+2026-12-19 03:27:03
   Beginning Test, file ESMF_VMGatherUTest.F90, line 67
   NUMBER_OF_PROCESSORS           4
   PASS  Gather() Test for Integer, ESMF_VMGatherUTest.F90, line 109
   PASS  Verifying array1 data after Gather() Test for Integer, ESMF_VMGatherUTest.F90, line 126
+ Contents after gather (should be 1,2,... at localPet=petCount-1 , 0 elsewhere), :
   Beginning Test, file ESMF_VMGatherUTest.F90, line 67
   NUMBER_OF_PROCESSORS           4
   PASS  Gather() Test for Integer, ESMF_VMGatherUTest.F90, line 109
@@ -17,6 +18,7 @@
            1  array1:            0
            1  array1:            0
   PASS  Verifying array2 data after Gather() Test for Integer, ESMF_VMGatherUTest.F90, line 143
+  PASS  Gather() Test for ESMF_KIND_R8, ESMF_VMGatherUTest.F90, line 154
   Beginning Test, file ESMF_VMGatherUTest.F90, line 67
   NUMBER_OF_PROCESSORS           4
   PASS  Gather() Test for Integer, ESMF_VMGatherUTest.F90, line 109
@@ -33,6 +35,7 @@
   PASS  Verifying array2 data after Gather() Test for Integer, ESMF_VMGatherUTest.F90, line 143
   PASS  Gather() Test for ESMF_KIND_R8, ESMF_VMGatherUTest.F90, line 154
   PASS  Verifying farray1 data after Gather() Test for ESMF_KIND_R8, ESMF_VMGatherUTest.F90, line 171
+ contents after gather (should be 1.,2.,... at localPet=petCount-1 , 0. elsewhere), :
   Beginning Test, file ESMF_VMGatherUTest.F90, line 67
   NUMBER_OF_PROCESSORS           4
   PASS  Gather() Test for Integer, ESMF_VMGatherUTest.F90, line 109
@@ -47,7 +50,9 @@
            3  array1:            7
            3  array1:            8
   PASS  Verifying array2 data after Gather() Test for Integer, ESMF_VMGatherUTest.F90, line 143
- Contents after gather (should be 1,2,... at localPet=petCount-1 , 0 elsewhere), :
+  PASS  Gather() Test for ESMF_KIND_R8, ESMF_VMGatherUTest.F90, line 154
+  PASS  Verifying farray1 data after Gather() Test for ESMF_KIND_R8, ESMF_VMGatherUTest.F90, line 171
+ contents after gather (should be 1.,2.,... at localPet=petCount-1 , 0. elsewhere), :
            0  array1:            0
            0  array1:            0
            0  array1:            0
@@ -67,10 +72,25 @@
            0  farray1:    0.0000000000000000     
            0  farray1:    0.0000000000000000     
            0  farray1:    0.0000000000000000     
-  PASS  Gather() Test for ESMF_KIND_R8, ESMF_VMGatherUTest.F90, line 154
+           0  farray1:    0.0000000000000000     
+ contents after gather (should be localPet*2+1, localPet*2+2):
+           0  farray2:    1.0000000000000000     
+           0  farray2:    2.0000000000000000     
+  PASS  Verifying farray2 data after Gather() Test for ESMF_KIND_R8, ESMF_VMGatherUTest.F90, line 193
   PASS  Verifying farray1 data after Gather() Test for ESMF_KIND_R8, ESMF_VMGatherUTest.F90, line 171
  contents after gather (should be 1.,2.,... at localPet=petCount-1 , 0. elsewhere), :
- contents after gather (should be 1.,2.,... at localPet=petCount-1 , 0. elsewhere), :
+           1  farray1:    0.0000000000000000     
+           1  farray1:    0.0000000000000000     
+           1  farray1:    0.0000000000000000     
+           1  farray1:    0.0000000000000000     
+           1  farray1:    0.0000000000000000     
+           1  farray1:    0.0000000000000000     
+           1  farray1:    0.0000000000000000     
+           1  farray1:    0.0000000000000000     
+ contents after gather (should be localPet*2+1, localPet*2+2):
+           1  farray2:    3.0000000000000000     
+           1  farray2:    4.0000000000000000     
+  PASS  Verifying farray2 data after Gather() Test for ESMF_KIND_R8, ESMF_VMGatherUTest.F90, line 193
            2  farray1:    0.0000000000000000     
            2  farray1:    0.0000000000000000     
            2  farray1:    0.0000000000000000     
@@ -83,18 +103,19 @@
            2  farray2:    5.0000000000000000     
            2  farray2:    6.0000000000000000     
   PASS  Verifying farray2 data after Gather() Test for ESMF_KIND_R8, ESMF_VMGatherUTest.F90, line 193
-  PASS  Gather() Test for ESMF_KIND_R8, ESMF_VMGatherUTest.F90, line 154
-  PASS  Verifying farray1 data after Gather() Test for ESMF_KIND_R8, ESMF_VMGatherUTest.F90, line 171
- contents after gather (should be 1.,2.,... at localPet=petCount-1 , 0. elsewhere), :
+  PASS  Gather() Test for ESMF_KIND_R4, ESMF_VMGatherUTest.F90, line 204
+  PASS  Verifying f4array1 data after Gather() Test for ESMF_KIND_R4, ESMF_VMGatherUTest.F90, line 221
            3  farray1:    1.0000000000000000     
            3  farray1:    2.0000000000000000     
            3  farray1:    3.0000000000000000     
            3  farray1:    4.0000000000000000     
            3  farray1:    5.0000000000000000     
-           0  farray1:    0.0000000000000000     
+           3  farray1:    6.0000000000000000     
+           3  farray1:    7.0000000000000000     
+           3  farray1:    8.0000000000000000     
  contents after gather (should be localPet*2+1, localPet*2+2):
-           0  farray2:    1.0000000000000000     
-           0  farray2:    2.0000000000000000     
+           3  farray2:    7.0000000000000000     
+           3  farray2:    8.0000000000000000     
   PASS  Verifying farray2 data after Gather() Test for ESMF_KIND_R8, ESMF_VMGatherUTest.F90, line 193
   PASS  Gather() Test for ESMF_KIND_R4, ESMF_VMGatherUTest.F90, line 204
   PASS  Verifying f4array1 data after Gather() Test for ESMF_KIND_R4, ESMF_VMGatherUTest.F90, line 221
@@ -120,18 +141,9 @@
            0  array1:            0
            0  array1:            0
            0  array1:            0
-           1  farray1:    0.0000000000000000     
-           1  farray1:    0.0000000000000000     
-           1  farray1:    0.0000000000000000     
-           1  farray1:    0.0000000000000000     
-           1  farray1:    0.0000000000000000     
-           1  farray1:    0.0000000000000000     
-           1  farray1:    0.0000000000000000     
-           1  farray1:    0.0000000000000000     
- contents after gather (should be localPet*2+1, localPet*2+2):
-           1  farray2:    3.0000000000000000     
-           1  farray2:    4.0000000000000000     
-  PASS  Verifying farray2 data after Gather() Test for ESMF_KIND_R8, ESMF_VMGatherUTest.F90, line 193
+           0  array1:            0
+           0  array1:            0
+  PASS  Verifying array2 data after GatherV() Test for Integer, ESMF_VMGatherUTest.F90, line 319
   PASS  Gather() Test for ESMF_KIND_R4, ESMF_VMGatherUTest.F90, line 204
   PASS  Verifying f4array1 data after Gather() Test for ESMF_KIND_R4, ESMF_VMGatherUTest.F90, line 221
  contents after gather (should be 1.,2.,... at localPet=petCount-1 , 0. elsewhere), :
@@ -148,8 +160,12 @@
            1  f4array2:    4.00000000    
   PASS  Verifying f4array2 data after Gather() Test for ESMF_KIND_R4, ESMF_VMGatherUTest.F90, line 243
   PASS  GatherV() Test for Integer, ESMF_VMGatherUTest.F90, line 285
-  PASS  Gather() Test for ESMF_KIND_R4, ESMF_VMGatherUTest.F90, line 204
-  PASS  Verifying f4array1 data after Gather() Test for ESMF_KIND_R4, ESMF_VMGatherUTest.F90, line 221
+  PASS  Verifying array1 data after GatherV() Test for Integer, ESMF_VMGatherUTest.F90, line 302
+ Contents after gather (should be 1,2,... at localPet=petCount-1 , 0 elsewhere), :
+           1  array1:            0
+           1  array1:            0
+           1  array1:            0
+           1  array1:            0
  contents after gather (should be 1.,2.,... at localPet=petCount-1 , 0. elsewhere), :
            2  f4array1:    0.00000000    
            2  f4array1:    0.00000000    
@@ -177,13 +193,10 @@
   PASS  Verifying array2 data after GatherV() Test for Integer, ESMF_VMGatherUTest.F90, line 319
   PASS  GatherV() Test for ESMF_KIND_R8, ESMF_VMGatherUTest.F90, line 330
   PASS  Verifying farray1 data after GatherV() Test for ESMF_KIND_R8, ESMF_VMGatherUTest.F90, line 347
-           3  farray1:    6.0000000000000000     
-           3  farray1:    7.0000000000000000     
-           3  farray1:    8.0000000000000000     
- contents after gather (should be localPet*2+1, localPet*2+2):
-           3  farray2:    7.0000000000000000     
-           3  farray2:    8.0000000000000000     
-  PASS  Verifying farray2 data after Gather() Test for ESMF_KIND_R8, ESMF_VMGatherUTest.F90, line 193
+ contents after gather (should be 1.,2.,... at localPet=petCount-1 , 0. elsewhere), :
+           2  farray1:    0.0000000000000000     
+           2  farray1:    0.0000000000000000     
+           2  farray1:    0.0000000000000000     
   PASS  Gather() Test for ESMF_KIND_R4, ESMF_VMGatherUTest.F90, line 204
   PASS  Verifying f4array1 data after Gather() Test for ESMF_KIND_R4, ESMF_VMGatherUTest.F90, line 221
  contents after gather (should be 1.,2.,... at localPet=petCount-1 , 0. elsewhere), :
@@ -210,8 +223,6 @@
            3  array1:            6
            3  array1:            7
            3  array1:            8
-           0  array1:            0
-           0  array1:            0
   PASS  Verifying array2 data after GatherV() Test for Integer, ESMF_VMGatherUTest.F90, line 319
   PASS  GatherV() Test for ESMF_KIND_R8, ESMF_VMGatherUTest.F90, line 330
   PASS  Verifying farray1 data after GatherV() Test for ESMF_KIND_R8, ESMF_VMGatherUTest.F90, line 347
@@ -228,12 +239,6 @@
            0  farray2:    1.0000000000000000     
            0  farray2:    2.0000000000000000     
   PASS  Verifying farray2 data after GatherV() Test for ESMF_KIND_R8, ESMF_VMGatherUTest.F90, line 369
-  PASS  Verifying array1 data after GatherV() Test for Integer, ESMF_VMGatherUTest.F90, line 302
- Contents after gather (should be 1,2,... at localPet=petCount-1 , 0 elsewhere), :
-           1  array1:            0
-           1  array1:            0
-           1  array1:            0
-           1  array1:            0
            1  array1:            0
            1  array1:            0
            1  array1:            0
@@ -243,10 +248,11 @@
   PASS  Verifying farray1 data after GatherV() Test for ESMF_KIND_R8, ESMF_VMGatherUTest.F90, line 347
  contents after gather (should be 1.,2.,... at localPet=petCount-1 , 0. elsewhere), :
            1  farray1:    0.0000000000000000     
- contents after gather (should be 1.,2.,... at localPet=petCount-1 , 0. elsewhere), :
-           2  farray1:    0.0000000000000000     
-           2  farray1:    0.0000000000000000     
-           2  farray1:    0.0000000000000000     
+           1  farray1:    0.0000000000000000     
+           1  farray1:    0.0000000000000000     
+           1  farray1:    0.0000000000000000     
+           1  farray1:    0.0000000000000000     
+           1  farray1:    0.0000000000000000     
            2  farray1:    0.0000000000000000     
            2  farray1:    0.0000000000000000     
            2  farray1:    0.0000000000000000     
@@ -258,7 +264,9 @@
   PASS  Verifying farray2 data after GatherV() Test for ESMF_KIND_R8, ESMF_VMGatherUTest.F90, line 369
   PASS  GatherV() Test for ESMF_KIND_R4, ESMF_VMGatherUTest.F90, line 380
   PASS  Verifying f4array1 data after GatherV() Test for ESMF_KIND_R4, ESMF_VMGatherUTest.F90, line 397
-  PASS  Verifying array2 data after GatherV() Test for Integer, ESMF_VMGatherUTest.F90, line 319
+ contents after gather (should be 1.,2.,... at localPet=petCount-1 , 0. elsewhere), :
+           2  f4array1:    0.00000000    
+           2  f4array1:    0.00000000    
   PASS  GatherV() Test for ESMF_KIND_R8, ESMF_VMGatherUTest.F90, line 330
   PASS  Verifying farray1 data after GatherV() Test for ESMF_KIND_R8, ESMF_VMGatherUTest.F90, line 347
  contents after gather (should be 1.,2.,... at localPet=petCount-1 , 0. elsewhere), :
@@ -269,6 +277,9 @@
            3  farray1:    5.0000000000000000     
            3  farray1:    6.0000000000000000     
            3  farray1:    7.0000000000000000     
+           3  farray1:    8.0000000000000000     
+ contents after gather (should be localPet*2+1, localPet*2+2):
+           3  farray2:    7.0000000000000000     
   PASS  GatherV() Test for ESMF_KIND_R4, ESMF_VMGatherUTest.F90, line 380
   PASS  Verifying f4array1 data after GatherV() Test for ESMF_KIND_R4, ESMF_VMGatherUTest.F90, line 397
  contents after gather (should be 1.,2.,... at localPet=petCount-1 , 0. elsewhere), :
@@ -282,11 +293,8 @@
            0  f4array1:    0.00000000    
  contents after gather (should be localPet*2+1, localPet*2+2):
            0  f4array2:    1.00000000    
-           1  farray1:    0.0000000000000000     
-           1  farray1:    0.0000000000000000     
-           1  farray1:    0.0000000000000000     
-           1  farray1:    0.0000000000000000     
-           1  farray1:    0.0000000000000000     
+           0  f4array2:    2.00000000    
+  PASS  Verifying f4array2 data after GatherV() Test for ESMF_KIND_R4, ESMF_VMGatherUTest.F90, line 419
            1  farray1:    0.0000000000000000     
            1  farray1:    0.0000000000000000     
  contents after gather (should be localPet*2+1, localPet*2+2):
@@ -294,9 +302,7 @@
            1  farray2:    4.0000000000000000     
   PASS  Verifying farray2 data after GatherV() Test for ESMF_KIND_R8, ESMF_VMGatherUTest.F90, line 369
   PASS  GatherV() Test for ESMF_KIND_R4, ESMF_VMGatherUTest.F90, line 380
- contents after gather (should be 1.,2.,... at localPet=petCount-1 , 0. elsewhere), :
-           2  f4array1:    0.00000000    
-           2  f4array1:    0.00000000    
+  PASS  Verifying f4array1 data after GatherV() Test for ESMF_KIND_R4, ESMF_VMGatherUTest.F90, line 397
            2  f4array1:    0.00000000    
            2  f4array1:    0.00000000    
            2  f4array1:    0.00000000    
@@ -308,17 +314,11 @@
            2  f4array2:    6.00000000    
   PASS  Verifying f4array2 data after GatherV() Test for ESMF_KIND_R4, ESMF_VMGatherUTest.F90, line 419
   Ending Test, file ESMF_VMGatherUTest.F90, line 432
-           3  farray1:    8.0000000000000000     
- contents after gather (should be localPet*2+1, localPet*2+2):
-           3  farray2:    7.0000000000000000     
            3  farray2:    8.0000000000000000     
   PASS  Verifying farray2 data after GatherV() Test for ESMF_KIND_R8, ESMF_VMGatherUTest.F90, line 369
   PASS  GatherV() Test for ESMF_KIND_R4, ESMF_VMGatherUTest.F90, line 380
   PASS  Verifying f4array1 data after GatherV() Test for ESMF_KIND_R4, ESMF_VMGatherUTest.F90, line 397
-           0  f4array2:    2.00000000    
-  PASS  Verifying f4array2 data after GatherV() Test for ESMF_KIND_R4, ESMF_VMGatherUTest.F90, line 419
   Ending Test, file ESMF_VMGatherUTest.F90, line 432
-  PASS  Verifying f4array1 data after GatherV() Test for ESMF_KIND_R4, ESMF_VMGatherUTest.F90, line 397
  contents after gather (should be 1.,2.,... at localPet=petCount-1 , 0. elsewhere), :
            1  f4array1:    0.00000000    
            1  f4array1:    0.00000000    
@@ -330,6 +330,8 @@
            1  f4array1:    0.00000000    
  contents after gather (should be localPet*2+1, localPet*2+2):
            1  f4array2:    3.00000000    
+           1  f4array2:    4.00000000    
+  PASS  Verifying f4array2 data after GatherV() Test for ESMF_KIND_R4, ESMF_VMGatherUTest.F90, line 419
  contents after gather (should be 1.,2.,... at localPet=petCount-1 , 0. elsewhere), :
            3  f4array1:    1.00000000    
            3  f4array1:    2.00000000    
@@ -339,15 +341,13 @@
            3  f4array1:    6.00000000    
            3  f4array1:    7.00000000    
            3  f4array1:    8.00000000    
-           1  f4array2:    4.00000000    
-  PASS  Verifying f4array2 data after GatherV() Test for ESMF_KIND_R4, ESMF_VMGatherUTest.F90, line 419
-  Ending Test, file ESMF_VMGatherUTest.F90, line 432
  contents after gather (should be localPet*2+1, localPet*2+2):
            3  f4array2:    7.00000000    
+  Ending Test, file ESMF_VMGatherUTest.F90, line 432
            3  f4array2:    8.00000000    
   PASS  Verifying f4array2 data after GatherV() Test for ESMF_KIND_R4, ESMF_VMGatherUTest.F90, line 419
   Ending Test, file ESMF_VMGatherUTest.F90, line 432
-  PET           0  Test Elapsed Time   0.90800000000000258       msec.
-  PET           2  Test Elapsed Time   0.90799999999999903       msec.
-  PET           3  Test Elapsed Time   0.85800000000000110       msec.
-  PET           1  Test Elapsed Time    1.1219999999999981       msec.
+  PET           2  Test Elapsed Time   0.88500000000000034       msec.
+  PET           0  Test Elapsed Time   0.93500000000000183       msec.
+  PET           1  Test Elapsed Time   0.94100000000000084       msec.
+  PET           3  Test Elapsed Time    1.1830000000000001       msec.
